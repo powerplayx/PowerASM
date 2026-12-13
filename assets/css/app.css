@@ -7016,6 +7016,17 @@ body.app-body {
     gap: 6px;
 }
 
+.auction-area-tools input[type="search"] {
+    width: 210px;
+    height: 30px;
+    padding: 3px 8px;
+    font-size: 12.5px;
+}
+
+.auction-area-option.is-filtered-out {
+    display: none;
+}
+
 .auction-selected-count {
     margin-bottom: 8px;
 }

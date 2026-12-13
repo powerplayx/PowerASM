@@ -55,6 +55,8 @@ page_head('Create auction', 'Set up a lucky-draw round and choose every area tha
                 </div>
                 <?php if ($shapes !== []): ?>
                     <div class="auction-area-tools">
+                        <input id="auction-area-filter" type="search" autocomplete="off"
+                               placeholder="Filter areas by name or owner…" aria-label="Filter ready areas">
                         <button type="button" class="btn btn--ghost btn--xs" data-select-all-areas>Select all</button>
                         <button type="button" class="btn btn--ghost btn--xs" data-clear-areas>Clear</button>
                     </div>
@@ -90,6 +92,7 @@ page_head('Create auction', 'Set up a lucky-draw round and choose every area tha
                             </label>
                         <?php endforeach; ?>
                     </div>
+                    <p class="auction-empty-note" data-area-filter-empty hidden>No ready areas match that filter.</p>
                 <?php endif; ?>
             </div>
         </section>
