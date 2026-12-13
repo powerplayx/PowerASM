@@ -232,6 +232,94 @@ final class Auction
         Database::delete('auction_entries', 'id = ? AND auction_id = ?', [$entryId, $auctionId]);
     }
 
+    /**
+     * Declare the winning Auction No. for this round.
+     *
+     * The winner must already be on the round's list. The ready areas are then
+     * assigned to that customer (the area owner changes) and the previous
+     * winner, if any, returns to the waiting list.
+     *
+     * @return array{entry: array<string, mixed>, company: string, areas: int}
+     */
+    public static function setWinner(int $auctionId, string $auctionNo, int $userId): array
+    {
+        $auctionNo = trim($auctionNo);
+        if ($auctionNo === '') {
+            throw new \DomainException('Enter the winning Auction No.');
+        }
+
+        return Database::transaction(function () use ($auctionId, $auctionNo): array {
+            $auction = Database::fetch('SELECT id, code, name FROM auctions WHERE id = ? LIMIT 1', [$auctionId]);
+            if ($auction === null) {
+                throw new \DomainException('That auction round does not exist.');
+            }
+
+            $entry = Database::fetch(
+                'SELECT * FROM auction_entries WHERE auction_id = ? AND auction_no = ? LIMIT 1',
+                [$auctionId, $auctionNo]
+            );
+            if ($entry === null) {
+                throw new \DomainException('Auction No. "' . $auctionNo . '" is not on this list. Check the customer in first.');
+            }
+
+            $customerId = (int) ($entry['customer_registration_id'] ?? 0);
+            if ($customerId <= 0) {
+                throw new \DomainException('That entry is not linked to a customer record.');
+            }
+
+            $company = trim((string) $entry['company_name']);
+            if ($company === '') {
+                $customer = self::customerByAuctionNo($auctionNo);
+                $company = trim((string) ($customer['company_name_en'] ?? ''));
+            }
+
+            // One winner per round: return any previous winner to the list.
+            Database::update(
+                'auction_entries',
+                ['status' => 'waiting', 'drawn_at' => null],
+                'auction_id = ? AND status = ?',
+                [$auctionId, 'winner']
+            );
+            Database::update(
+                'auction_entries',
+                ['status' => 'winner', 'drawn_at' => now()],
+                'id = ?',
+                [(int) $entry['id']]
+            );
+
+            $areasChanged = 0;
+            foreach (self::areas($auctionId) as $area) {
+                $shapeId = (int) ($area['shape_id'] ?? 0);
+                if ($shapeId <= 0) {
+                    continue;
+                }
+
+                Database::update(
+                    'floorplan_shapes',
+                    ['customer_registration_id' => $customerId, 'updated_at' => now()],
+                    'id = ?',
+                    [$shapeId]
+                );
+                Database::update(
+                    'auction_areas',
+                    [
+                        'owner_customer_id' => $customerId,
+                        'owner_name' => mb_substr($company, 0, 190),
+                    ],
+                    'id = ?',
+                    [(int) $area['id']]
+                );
+                $areasChanged++;
+            }
+
+            return [
+                'entry' => Database::fetch('SELECT * FROM auction_entries WHERE id = ? LIMIT 1', [(int) $entry['id']]) ?? $entry,
+                'company' => $company,
+                'areas' => $areasChanged,
+            ];
+        });
+    }
+
     public static function setStatus(int $auctionId, string $status): void
     {
         if (!isset(self::STATUSES[$status])) {

@@ -55,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.8` (`config/config.php`) |
+| Version | `0.5.9` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -287,7 +287,10 @@ Logos are stored under `storage/customer-logos/` and served through the authenti
 ## Auctions and lucky draw
 
 **Auctions** (`auctions.php`, under *Reservations* → *Auctions*) manages lucky-draw
-rounds. Create a round, select one or more floor-plan areas that are ready for auction,
+rounds. **Declare winner** accepts the winning Auction No. after a confirmation prompt and
+assigns the round's ready areas to that customer — this changes the area owner, so the
+confirmation is required. The winner must already be on the lucky-draw list; the previous
+winner, if any, returns to the waiting list. Create a round, select one or more floor-plan areas that are ready for auction,
 then check customers in by entering their **Auction No.** The customer must already
 exist in Customer records. Each round keeps its own waiting list, prevents the same
 Auction No. from being added twice, and can be closed or reopened. **Stage view** opens a
@@ -781,4 +784,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.8 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.9 · Built for the local `local_ASM` MariaDB instance.

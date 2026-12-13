@@ -11,8 +11,17 @@ declare(strict_types=1);
 /** @var list<int> $selectedShapeIds */
 /** @var string|null $entryError */
 /** @var string $entryAuctionNo */
+/** @var string|null $winnerError */
+/** @var string $winnerAuctionNo */
 
 $isOpen = (string) $auction['status'] === 'open';
+$winnerEntry = null;
+foreach ($entries as $entry) {
+    if ((string) $entry['status'] === 'winner') {
+        $winnerEntry = $entry;
+        break;
+    }
+}
 $headActions = '<a class="btn btn--ghost" href="' . e(url('auctions.php')) . '">'
     . icon('arrow-left', 17) . '<span>All auctions</span></a>'
     . '<a class="btn btn--secondary" href="' . e(url('auction-stage.php?id=' . (int) $auction['id'])) . '" target="_blank" rel="noopener">'
@@ -130,6 +139,56 @@ page_head((string) $auction['name'], (string) $auction['code'] . ' · lucky-draw
             </div>
         </section>
 
+        <section class="card" id="winner">
+            <header class="card__head">
+                <div>
+                    <h2>Declare winner</h2>
+                    <p>Enter the winning Auction No. The customer must already be on the list — their ready areas change owner to this customer.</p>
+                </div>
+            </header>
+            <div class="card__body">
+                <?php if ($winnerError !== null): ?>
+                    <div class="alert alert--error" role="alert">
+                        <span class="alert__icon"><?= icon('alert-triangle', 20) ?></span>
+                        <p><?= e($winnerError) ?></p>
+                    </div>
+                <?php endif; ?>
+
+                <?php if ($winnerEntry !== null): ?>
+                    <div class="auction-winner-banner">
+                        <span class="auction-winner-banner__badge"><?= icon('check', 14) ?> Winner</span>
+                        <div>
+                            <strong><?= e((string) $winnerEntry['company_name']) ?></strong>
+                            <small>
+                                Auction No. <?= e((string) $winnerEntry['auction_no']) ?>
+                                <?php if (($winnerEntry['drawn_at'] ?? null) !== null): ?>
+                                    · drawn <?= e(fmt_date((string) $winnerEntry['drawn_at'], 'd M Y H:i')) ?>
+                                <?php endif; ?>
+                                · <?= count($areas) ?> <?= count($areas) === 1 ? 'area' : 'areas' ?> assigned
+                            </small>
+                        </div>
+                    </div>
+                <?php else: ?>
+                    <p class="field__hint">No winner declared yet. Declaring one assigns the ready areas to that customer.</p>
+                <?php endif; ?>
+
+                <form method="post" action="<?= e(url('auction.php?id=' . (int) $auction['id'])) ?>" class="auction-checkin-form"
+                      data-confirm="Declare this Auction No. as the winner? The ready areas will change owner to the winning customer.">
+                    <?= csrf_field() ?>
+                    <input type="hidden" name="action" value="set_winner">
+                    <div class="field">
+                        <label for="winner-auction-no">Winner Auction No.</label>
+                        <input id="winner-auction-no" name="winner_auction_no" type="text" maxlength="64" required
+                               value="<?= e($winnerAuctionNo) ?>" placeholder="e.g. 229">
+                        <p class="field__hint">Numbers not on the lucky-draw list are rejected. The current owner is replaced on every ready area.</p>
+                    </div>
+                    <button type="submit" class="btn btn--primary">
+                        <?= icon('check', 17) ?><span>Set winner…</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+
         <section class="card" id="entries">
             <header class="card__head">
                 <div>
@@ -165,7 +224,8 @@ page_head((string) $auction['name'], (string) $auction['code'] . ' · lucky-draw
                         </thead>
                         <tbody>
                             <?php foreach ($entries as $index => $entry): ?>
-                                <tr>
+                                <?php $entryStatus = (string) $entry['status']; ?>
+                                <tr<?= $entryStatus === 'winner' ? ' class="is-winner"' : '' ?>>
                                     <td data-label="#"><?= $index + 1 ?></td>
                                     <td data-label="Auction No."><strong><?= e((string) $entry['auction_no']) ?></strong></td>
                                     <td data-label="Customer" class="cell-primary"><?= e((string) $entry['company_name']) ?></td>
@@ -174,7 +234,18 @@ page_head((string) $auction['name'], (string) $auction['code'] . ' · lucky-draw
                                         <?= e(fmt_date((string) $entry['entered_at'], 'd M Y')) ?>
                                         <span class="table-sub"><?= e(fmt_time((string) $entry['entered_at'])) ?></span>
                                     </td>
-                                    <td data-label="Status"><span class="badge badge--warning">Waiting for draw</span></td>
+                                    <td data-label="Status">
+                                        <?php if ($entryStatus === 'winner'): ?>
+                                            <span class="badge badge--teal">Winner</span>
+                                            <?php if (($entry['drawn_at'] ?? null) !== null): ?>
+                                                <span class="table-sub"><?= e(fmt_date((string) $entry['drawn_at'], 'd M Y H:i')) ?></span>
+                                            <?php endif; ?>
+                                        <?php elseif ($entryStatus === 'void'): ?>
+                                            <span class="badge badge--muted">Void</span>
+                                        <?php else: ?>
+                                            <span class="badge badge--warning">Waiting for draw</span>
+                                        <?php endif; ?>
+                                    </td>
                                     <td data-label="Actions" class="actions-col">
                                         <form method="post" action="<?= e(url('auction.php?id=' . (int) $auction['id'])) ?>"
                                               data-confirm="Remove <?= e((string) $entry['auction_no']) ?> from this auction list?">
@@ -202,6 +273,7 @@ page_head((string) $auction['name'], (string) $auction['code'] . ' · lucky-draw
                 <div><span>Status</span><strong><span class="badge badge--<?= $isOpen ? 'teal' : 'muted' ?>"><?= $isOpen ? 'Open' : 'Closed' ?></span></strong></div>
                 <div><span>Ready areas</span><strong><?= count($areas) ?></strong></div>
                 <div><span>On list</span><strong><?= count($entries) ?></strong></div>
+                <div><span>Winner</span><strong><?= $winnerEntry !== null ? e((string) $winnerEntry['auction_no']) : '—' ?></strong></div>
                 <div><span>Created by</span><strong><?= e((string) $auction['created_by_name']) ?></strong></div>
                 <div><span>Created</span><strong><?= e(fmt_date((string) $auction['created_at'], 'd M Y H:i')) ?></strong></div>
             </div>

@@ -25,6 +25,8 @@ $floorplan = Floorplan::current();
 $shapes = $floorplan !== null ? Floorplan::shapes((int) $floorplan['id']) : [];
 $entryError = null;
 $entryAuctionNo = '';
+$winnerError = null;
+$winnerAuctionNo = '';
 
 if (is_post()) {
     csrf_verify();
@@ -70,6 +72,25 @@ if (is_post()) {
                 flash('success', 'Customer removed from the auction list.');
                 redirect('auction.php?id=' . $id . '#entries');
 
+            case 'set_winner':
+                $winnerAuctionNo = trim((string) ($_POST['winner_auction_no'] ?? ''));
+                $result = Auction::setWinner($id, $winnerAuctionNo, (int) $user['id']);
+                Audit::log(
+                    'auction.winner',
+                    'Declared Auction No. ' . $winnerAuctionNo . ' the winner; '
+                        . $result['areas'] . ' area(s) assigned to ' . $result['company'],
+                    'auction',
+                    $id
+                );
+                flash(
+                    'success',
+                    'Winner: Auction No. ' . $winnerAuctionNo . ' — ' . $result['company']
+                        . ($result['areas'] > 0
+                            ? '. ' . $result['areas'] . ' ' . ($result['areas'] === 1 ? 'area is' : 'areas are') . ' now owned by this customer.'
+                            : '.')
+                );
+                redirect('auction.php?id=' . $id . '#winner');
+
             case 'set_status':
                 $status = (string) ($_POST['status'] ?? '');
                 Auction::setStatus($id, $status);
@@ -86,6 +107,8 @@ if (is_post()) {
     } catch (DomainException $e) {
         if ($action === 'add_entry') {
             $entryError = $e->getMessage();
+        } elseif ($action === 'set_winner') {
+            $winnerError = $e->getMessage();
         } else {
             flash('error', $e->getMessage());
             redirect('auction.php?id=' . $id);
@@ -93,6 +116,8 @@ if (is_post()) {
     } catch (Throwable $e) {
         if ($action === 'add_entry') {
             $entryError = $e->getMessage();
+        } elseif ($action === 'set_winner') {
+            $winnerError = 'The winner could not be saved.';
         } else {
             flash('error', 'The auction could not be updated.');
             redirect('auction.php?id=' . $id);
@@ -119,4 +144,6 @@ $selectedShapeIds = array_values(array_filter($selectedShapeIds));
     'selectedShapeIds' => $selectedShapeIds,
     'entryError' => $entryError,
     'entryAuctionNo' => $entryAuctionNo,
+    'winnerError' => $winnerError,
+    'winnerAuctionNo' => $winnerAuctionNo,
 ]);
