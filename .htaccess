@@ -1,0 +1,20 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set Referrer-Policy "same-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+# Never serve internal application files or uploaded floor plans directly.
+RedirectMatch 404 ^/(app|config|database|scripts|storage|tests|views)(/|$)
+
+<FilesMatch "^(\.|README\.md$|router\.php$|composer\.(json|lock)$)">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "\.(sql|ini|md|log|sh)$">
+    Require all denied
+</FilesMatch>

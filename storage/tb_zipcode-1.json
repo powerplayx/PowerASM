@@ -1,0 +1,7002 @@
+[
+   {
+      "location_code": "100101",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระนคร",
+      "tambol": "พระบรมมหาราชวัง",
+      "zipcode": "10200"
+   },
+   {
+      "location_code": "100102",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระนคร",
+      "tambol": "วังบูรพาภิรมย์",
+      "zipcode": "10200"
+   },
+   {
+      "location_code": "100103",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระนคร",
+      "tambol": "วัดราชบพิธ",
+      "zipcode": "10200"
+   },
+   {
+      "location_code": "100104",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระนคร",
+      "tambol": "สำราญราษฎร์",
+      "zipcode": "10200"
+   },
+   {
+      "location_code": "100105",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระนคร",
+      "tambol": "ศาลเจ้าพ่อเสือ",
+      "zipcode": "10200"
+   },
+   {
+      "location_code": "100106",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระนคร",
+      "tambol": "เสาชิงช้า",
+      "zipcode": "10200"
+   },
+   {
+      "location_code": "100107",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระนคร",
+      "tambol": "บวรนิเวศ",
+      "zipcode": "10200"
+   },
+   {
+      "location_code": "100108",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระนคร",
+      "tambol": "ตลาดยอด",
+      "zipcode": "10200"
+   },
+   {
+      "location_code": "100109",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระนคร",
+      "tambol": "ชนะสงคราม",
+      "zipcode": "10200"
+   },
+   {
+      "location_code": "100110",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระนคร",
+      "tambol": "บ้านพานถม",
+      "zipcode": "10200"
+   },
+   {
+      "location_code": "100111",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระนคร",
+      "tambol": "บางขุนพรหม",
+      "zipcode": "10200"
+   },
+   {
+      "location_code": "100112",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระนคร",
+      "tambol": "วัดสามพระยา",
+      "zipcode": "10200"
+   },
+   {
+      "location_code": "100201",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ดุสิต",
+      "tambol": "ดุสิต",
+      "zipcode": "10300"
+   },
+   {
+      "location_code": "100202",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ดุสิต",
+      "tambol": "วชิรพยาบาล",
+      "zipcode": "10300"
+   },
+   {
+      "location_code": "100203",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ดุสิต",
+      "tambol": "สวนจิตรลดา",
+      "zipcode": "10300"
+   },
+   {
+      "location_code": "100204",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ดุสิต",
+      "tambol": "สี่แยกมหานาค",
+      "zipcode": "10300"
+   },
+   {
+      "location_code": "100206",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ดุสิต",
+      "tambol": "ถนนนครไชยศรี",
+      "zipcode": "10300"
+   },
+   {
+      "location_code": "100301",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "หนองจอก",
+      "tambol": "กระทุ่มราย",
+      "zipcode": "10530"
+   },
+   {
+      "location_code": "100302",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "หนองจอก",
+      "tambol": "หนองจอก",
+      "zipcode": "10530"
+   },
+   {
+      "location_code": "100303",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "หนองจอก",
+      "tambol": "คลองสิบ",
+      "zipcode": "10530"
+   },
+   {
+      "location_code": "100304",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "หนองจอก",
+      "tambol": "คลองสิบสอง",
+      "zipcode": "10530"
+   },
+   {
+      "location_code": "100305",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "หนองจอก",
+      "tambol": "โคกแฝด",
+      "zipcode": "10530"
+   },
+   {
+      "location_code": "100306",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "หนองจอก",
+      "tambol": "คู้ฝั่งเหนือ",
+      "zipcode": "10530"
+   },
+   {
+      "location_code": "100307",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "หนองจอก",
+      "tambol": "ลำผักชี",
+      "zipcode": "10530"
+   },
+   {
+      "location_code": "100308",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "หนองจอก",
+      "tambol": "ลำต้อยติ่ง",
+      "zipcode": "10530"
+   },
+   {
+      "location_code": "100401",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางรัก",
+      "tambol": "มหาพฤฒาราม",
+      "zipcode": "10500"
+   },
+   {
+      "location_code": "100402",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางรัก",
+      "tambol": "สีลม",
+      "zipcode": "10500"
+   },
+   {
+      "location_code": "100403",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางรัก",
+      "tambol": "สุริยวงศ์",
+      "zipcode": "10500"
+   },
+   {
+      "location_code": "100404",
+      "province": "กรุง��ทพมหานคร",
+      "amphur": "บางรัก",
+      "tambol": "บางรัก",
+      "zipcode": "10500"
+   },
+   {
+      "location_code": "100405",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางรัก",
+      "tambol": "สี่พระยา",
+      "zipcode": "10500"
+   },
+   {
+      "location_code": "100502",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางเขน",
+      "tambol": "อนุสาวรีย์",
+      "zipcode": "10220"
+   },
+   {
+      "location_code": "100508",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางเขน",
+      "tambol": "ท่าแร้ง",
+      "zipcode": "10220"
+   },
+   {
+      "location_code": "100601",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางกะปิ",
+      "tambol": "คลองจั่น",
+      "zipcode": "10240"
+   },
+   {
+      "location_code": "100608",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางกะปิ",
+      "tambol": "หัวหมาก",
+      "zipcode": "10240"
+   },
+   {
+      "location_code": "100701",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ปทุมวัน",
+      "tambol": "รองเมือง",
+      "zipcode": "10330"
+   },
+   {
+      "location_code": "100702",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ปทุมวัน",
+      "tambol": "วังใหม่",
+      "zipcode": "10330"
+   },
+   {
+      "location_code": "100703",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ปทุมวัน",
+      "tambol": "ปทุมวัน",
+      "zipcode": "10330"
+   },
+   {
+      "location_code": "100704",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ปทุมวัน",
+      "tambol": "ลุมพินี",
+      "zipcode": "10330"
+   },
+   {
+      "location_code": "100801",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ป้อมปราบศัตรูพ่าย",
+      "tambol": "ป้อมปราบ",
+      "zipcode": "10100"
+   },
+   {
+      "location_code": "100802",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ป้อมปราบศัตรูพ่าย",
+      "tambol": "วัดเทพศิรินทร์",
+      "zipcode": "10100"
+   },
+   {
+      "location_code": "100803",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ป้อมปราบศัตรูพ่าย",
+      "tambol": "คลองมหานาค",
+      "zipcode": "10100"
+   },
+   {
+      "location_code": "100804",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ป้อมปราบศัตรูพ่าย",
+      "tambol": "บ้านบาตร",
+      "zipcode": "10100"
+   },
+   {
+      "location_code": "100805",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ป้อมปราบศัตรูพ่าย",
+      "tambol": "วัดโสมนัส",
+      "zipcode": "10100"
+   },
+   {
+      "location_code": "100905",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พระโขนง",
+      "tambol": "บางจาก",
+      "zipcode": "10260"
+   },
+   {
+      "location_code": "101001",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "มีนบุรี",
+      "tambol": "มีนบุรี",
+      "zipcode": "10510"
+   },
+   {
+      "location_code": "101002",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "มีนบุรี",
+      "tambol": "แสนแสบ",
+      "zipcode": "10510"
+   },
+   {
+      "location_code": "101101",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ลาดกระบัง",
+      "tambol": "ลาดกระบัง",
+      "zipcode": "10520"
+   },
+   {
+      "location_code": "101102",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ลาดกระบัง",
+      "tambol": "คลองสองต้นนุ่น",
+      "zipcode": "10520"
+   },
+   {
+      "location_code": "101103",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ลาดกระบัง",
+      "tambol": "คลองสามประเวศ",
+      "zipcode": "10520"
+   },
+   {
+      "location_code": "101104",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ลาดกระบัง",
+      "tambol": "ลำปลาทิว",
+      "zipcode": "10520"
+   },
+   {
+      "location_code": "101105",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ลาดกระบัง",
+      "tambol": "ทับยาว",
+      "zipcode": "10520"
+   },
+   {
+      "location_code": "101106",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ลาดกระบัง",
+      "tambol": "ขุมทอง",
+      "zipcode": "10520"
+   },
+   {
+      "location_code": "101203",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ยานนาวา",
+      "tambol": "ช่องนนทรี",
+      "zipcode": "10120"
+   },
+   {
+      "location_code": "101204",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ยานนาวา",
+      "tambol": "บางโพงพาง",
+      "zipcode": "10120"
+   },
+   {
+      "location_code": "101301",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "สัมพันธวงศ์",
+      "tambol": "จักรวรรดิ",
+      "zipcode": "10100"
+   },
+   {
+      "location_code": "101302",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "สัมพันธวงศ์",
+      "tambol": "สัมพันธวงศ์",
+      "zipcode": "10100"
+   },
+   {
+      "location_code": "101303",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "สัมพันธวงศ์",
+      "tambol": "ตลาดน้อย",
+      "zipcode": "10100"
+   },
+   {
+      "location_code": "101401",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "พญาไท",
+      "tambol": "สามเสนใน",
+      "zipcode": "10400"
+   },
+   {
+      "location_code": "101501",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ธนบุรี",
+      "tambol": "วัดกัลยาณ์",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101502",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ธนบุรี",
+      "tambol": "หิรัญรูจี",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101503",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ธนบุรี",
+      "tambol": "บางยี่เ��ือ",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101504",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ธนบุรี",
+      "tambol": "บุคคโล",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101505",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ธนบุรี",
+      "tambol": "ตลาดพลู",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101506",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ธนบุรี",
+      "tambol": "ดาวคะนอง",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101507",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ธนบุรี",
+      "tambol": "สำเหร่",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101601",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางกอกใหญ่",
+      "tambol": "วัดอรุณ",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101602",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางกอกใหญ่",
+      "tambol": "วัดท่าพระ",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101701",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ห้วยขวาง",
+      "tambol": "ห้วยขวาง",
+      "zipcode": "10310"
+   },
+   {
+      "location_code": "101702",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ห้วยขวาง",
+      "tambol": "บางกะปิ",
+      "zipcode": "10310"
+   },
+   {
+      "location_code": "101704",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ห้วยขวาง",
+      "tambol": "สามเสนนอก",
+      "zipcode": "10310"
+   },
+   {
+      "location_code": "101801",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองสาน",
+      "tambol": "สมเด็จเจ้าพระยา",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101802",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองสาน",
+      "tambol": "คลองสาน",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101803",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองสาน",
+      "tambol": "บางลำภูล่าง",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101804",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองสาน",
+      "tambol": "คลองต้นไทร",
+      "zipcode": "10600"
+   },
+   {
+      "location_code": "101901",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ตลิ่งชัน",
+      "tambol": "คลองชักพระ",
+      "zipcode": "10170"
+   },
+   {
+      "location_code": "101902",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ตลิ่งชัน",
+      "tambol": "ตลิ่งชัน",
+      "zipcode": "10170"
+   },
+   {
+      "location_code": "101903",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ตลิ่งชัน",
+      "tambol": "ฉิมพลี",
+      "zipcode": "10170"
+   },
+   {
+      "location_code": "101904",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ตลิ่งชัน",
+      "tambol": "บางพรม",
+      "zipcode": "10170"
+   },
+   {
+      "location_code": "101905",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ตลิ่งชัน",
+      "tambol": "บางระมาด",
+      "zipcode": "10170"
+   },
+   {
+      "location_code": "101907",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ตลิ่งชัน",
+      "tambol": "บางเชือกหนัง",
+      "zipcode": "10170"
+   },
+   {
+      "location_code": "102004",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางกอกน้อย",
+      "tambol": "ศิริราช",
+      "zipcode": "10700"
+   },
+   {
+      "location_code": "102005",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางกอกน้อย",
+      "tambol": "บ้านช่างหล่อ",
+      "zipcode": "10700"
+   },
+   {
+      "location_code": "102006",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางกอกน้อย",
+      "tambol": "บางขุนนนท์",
+      "zipcode": "10700"
+   },
+   {
+      "location_code": "102007",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางกอกน้อย",
+      "tambol": "บางขุนศรี",
+      "zipcode": "10700"
+   },
+   {
+      "location_code": "102009",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางกอกน้อย",
+      "tambol": "อรุณอมรินทร์",
+      "zipcode": "10700"
+   },
+   {
+      "location_code": "102105",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางขุนเทียน",
+      "tambol": "ท่าข้าม",
+      "zipcode": "10150"
+   },
+   {
+      "location_code": "102107",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางขุนเทียน",
+      "tambol": "แสมดำ",
+      "zipcode": "10150"
+   },
+   {
+      "location_code": "102201",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ภาษีเจริญ",
+      "tambol": "บางหว้า",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "102202",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ภาษีเจริญ",
+      "tambol": "บางด้วน",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "102203",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ภาษีเจริญ",
+      "tambol": "บางแค",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "102204",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ภาษีเจริญ",
+      "tambol": "บางแคเหนือ",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "102205",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ภาษีเจริญ",
+      "tambol": "บางไผ่",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "102206",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ภาษีเจริญ",
+      "tambol": "บางจาก",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "102207",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ภาษีเจริญ",
+      "tambol": "บางแวก",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "102208",
+      "province": "กรุ���เทพมหานคร",
+      "amphur": "ภาษีเจริญ",
+      "tambol": "คลองขวาง",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "102209",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ภาษีเจริญ",
+      "tambol": "ปากคลองภาษีเจริญ",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "102210",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ภาษีเจริญ",
+      "tambol": "คูหาสวรรค์",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "102302",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "หนองแขม",
+      "tambol": "หนองแขม",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "102303",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "หนองแขม",
+      "tambol": "หนองค้างพลู",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "102401",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ราษฎร์บูรณะ",
+      "tambol": "ราษฎร์บูรณะ",
+      "zipcode": "10140"
+   },
+   {
+      "location_code": "102402",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ราษฎร์บูรณะ",
+      "tambol": "บางปะกอก",
+      "zipcode": "10140"
+   },
+   {
+      "location_code": "102403",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ราษฎร์บูรณะ",
+      "tambol": "บางมด",
+      "zipcode": "10140"
+   },
+   {
+      "location_code": "102404",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ราษฎร์บูรณะ",
+      "tambol": "ทุ่งครุ",
+      "zipcode": "10140"
+   },
+   {
+      "location_code": "102501",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางพลัด",
+      "tambol": "บางพลัด",
+      "zipcode": "10700"
+   },
+   {
+      "location_code": "102502",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางพลัด",
+      "tambol": "บางอ้อ",
+      "zipcode": "10700"
+   },
+   {
+      "location_code": "102503",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางพลัด",
+      "tambol": "บางบำหรุ",
+      "zipcode": "10700"
+   },
+   {
+      "location_code": "102504",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางพลัด",
+      "tambol": "บางยี่ขัน",
+      "zipcode": "10700"
+   },
+   {
+      "location_code": "102601",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ดินแดง",
+      "tambol": "ดินแดง",
+      "zipcode": "10400"
+   },
+   {
+      "location_code": "102701",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บึงกุ่ม",
+      "tambol": "คลองกุ่ม",
+      "zipcode": "10240"
+   },
+   {
+      "location_code": "102702",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บึงกุ่ม",
+      "tambol": "สะพานสูง",
+      "zipcode": "10240"
+   },
+   {
+      "location_code": "102703",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บึงกุ่ม",
+      "tambol": "คันนายาว",
+      "zipcode": "10240"
+   },
+   {
+      "location_code": "102801",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "สาทร",
+      "tambol": "ทุ่งวัดดอน",
+      "zipcode": "10120"
+   },
+   {
+      "location_code": "102802",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "สาทร",
+      "tambol": "ยานนาวา",
+      "zipcode": "10120"
+   },
+   {
+      "location_code": "102803",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "สาทร",
+      "tambol": "ทุ่งมหาเมฆ",
+      "zipcode": "10120"
+   },
+   {
+      "location_code": "102901",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางซื่อ",
+      "tambol": "บางซื่อ",
+      "zipcode": "10800"
+   },
+   {
+      "location_code": "103001",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "จตุจักร",
+      "tambol": "ลาดยาว",
+      "zipcode": "10900"
+   },
+   {
+      "location_code": "103002",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "จตุจักร",
+      "tambol": "เสนานิคม",
+      "zipcode": "10900"
+   },
+   {
+      "location_code": "103003",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "จตุจักร",
+      "tambol": "จันทรเกษม",
+      "zipcode": "10900"
+   },
+   {
+      "location_code": "103004",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "จตุจักร",
+      "tambol": "จอมพล",
+      "zipcode": "10900"
+   },
+   {
+      "location_code": "103005",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "จตุจักร",
+      "tambol": "จตุจักร",
+      "zipcode": "10900"
+   },
+   {
+      "location_code": "103101",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางคอแหลม",
+      "tambol": "บางคอแหลม",
+      "zipcode": "10120"
+   },
+   {
+      "location_code": "103102",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางคอแหลม",
+      "tambol": "วัดพระยาไกร",
+      "zipcode": "10120"
+   },
+   {
+      "location_code": "103103",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางคอแหลม",
+      "tambol": "บางโคล่",
+      "zipcode": "10120"
+   },
+   {
+      "location_code": "103201",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ประเวศ",
+      "tambol": "ประเวศ",
+      "zipcode": "10250"
+   },
+   {
+      "location_code": "103202",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ประเวศ",
+      "tambol": "หนองบอน",
+      "zipcode": "10250"
+   },
+   {
+      "location_code": "103203",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ประเวศ",
+      "tambol": "ดอกไม้",
+      "zipcode": "10250"
+   },
+   {
+      "location_code": "103204",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ประเวศ",
+      "tambol": "สวนหลวง",
+      "zipcode": "10250"
+   },
+   {
+      "location_code": "103301",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองเตย",
+      "tambol": "คลองเตย",
+      "zipcode": "10110"
+   },
+   {
+      "location_code": "103302",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองเตย",
+      "tambol": "คลองตัน",
+      "zipcode": "10110"
+   },
+   {
+      "location_code": "103303",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองเตย",
+      "tambol": "พระโขนง",
+      "zipcode": "10110"
+   },
+   {
+      "location_code": "103304",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองเตย",
+      "tambol": "คลองเตยเหนือ",
+      "zipcode": "10110"
+   },
+   {
+      "location_code": "103305",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองเตย",
+      "tambol": "คลองตันเหนือ",
+      "zipcode": "10110"
+   },
+   {
+      "location_code": "103306",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองเตย",
+      "tambol": "พระโขนงเหนือ",
+      "zipcode": "10110"
+   },
+   {
+      "location_code": "103401",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "สวนหลวง",
+      "tambol": "สวนหลวง",
+      "zipcode": "10250"
+   },
+   {
+      "location_code": "103501",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "จอมทอง",
+      "tambol": "บางขุนเทียน",
+      "zipcode": "10150"
+   },
+   {
+      "location_code": "103502",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "จอมทอง",
+      "tambol": "บางค้อ",
+      "zipcode": "10150"
+   },
+   {
+      "location_code": "103503",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "จอมทอง",
+      "tambol": "บางมด",
+      "zipcode": "10150"
+   },
+   {
+      "location_code": "103504",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "จอมทอง",
+      "tambol": "จอมทอง",
+      "zipcode": "10150"
+   },
+   {
+      "location_code": "103602",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ดอนเมือง",
+      "tambol": "สีกัน",
+      "zipcode": "10210"
+   },
+   {
+      "location_code": "103701",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ราชเทวี",
+      "tambol": "ทุ่งพญาไท",
+      "zipcode": "10400"
+   },
+   {
+      "location_code": "103702",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ราชเทวี",
+      "tambol": "ถนนพญาไท",
+      "zipcode": "10400"
+   },
+   {
+      "location_code": "103703",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ราชเทวี",
+      "tambol": "ถนนเพชรบุรี",
+      "zipcode": "10400"
+   },
+   {
+      "location_code": "103704",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ราชเทวี",
+      "tambol": "มักกะสัน",
+      "zipcode": "10400"
+   },
+   {
+      "location_code": "103801",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ลาดพร้าว",
+      "tambol": "ลาดพร้าว",
+      "zipcode": "10230"
+   },
+   {
+      "location_code": "103802",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ลาดพร้าว",
+      "tambol": "จรเข้บัว",
+      "zipcode": "10230"
+   },
+   {
+      "location_code": "103901",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "วัฒนา",
+      "tambol": "คลองเตยเหนือ",
+      "zipcode": "10110"
+   },
+   {
+      "location_code": "103902",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "วัฒนา",
+      "tambol": "คลองตันเหนือ",
+      "zipcode": "10110"
+   },
+   {
+      "location_code": "103903",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "วัฒนา",
+      "tambol": "พระโขนงเหนือ",
+      "zipcode": "10110"
+   },
+   {
+      "location_code": "104001",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางแค",
+      "tambol": "บางแค",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "104002",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางแค",
+      "tambol": "บางแคเหนือ",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "104003",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางแค",
+      "tambol": "บางไผ่",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "104004",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางแค",
+      "tambol": "หลักสอง",
+      "zipcode": "10160"
+   },
+   {
+      "location_code": "104101",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "หลักสี่",
+      "tambol": "ทุ่งสองห้อง",
+      "zipcode": "10210"
+   },
+   {
+      "location_code": "104102",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "หลักสี่",
+      "tambol": "ตลาดบางเขน",
+      "zipcode": "10210"
+   },
+   {
+      "location_code": "104201",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "สายไหม",
+      "tambol": "สายไหม",
+      "zipcode": "10220"
+   },
+   {
+      "location_code": "104202",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "สายไหม",
+      "tambol": "ออเงิน",
+      "zipcode": "10220"
+   },
+   {
+      "location_code": "104203",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "สายไหม",
+      "tambol": "คลองถนน",
+      "zipcode": "10220"
+   },
+   {
+      "location_code": "104301",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คันนายาว",
+      "tambol": "คันนายาว",
+      "zipcode": "10230"
+   },
+   {
+      "location_code": "104401",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "สะพานสูง",
+      "tambol": "สะพานสูง",
+      "zipcode": "10240"
+   },
+   {
+      "location_code": "104501",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "วังทองหลาง",
+      "tambol": "วังทองหลาง",
+      "zipcode": "10310"
+   },
+   {
+      "location_code": "104601",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองสามวา",
+      "tambol": "สามวาตะวันตก",
+      "zipcode": "10510"
+   },
+   {
+      "location_code": "104602",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองสามวา",
+      "tambol": "สามวาตะวันออก",
+      "zipcode": "10510"
+   },
+   {
+      "location_code": "104603",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองสามวา",
+      "tambol": "บางช��น",
+      "zipcode": "10510"
+   },
+   {
+      "location_code": "104604",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองสามวา",
+      "tambol": "ทรายกองดิน",
+      "zipcode": "10510"
+   },
+   {
+      "location_code": "104605",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "คลองสามวา",
+      "tambol": "ทรายกองดินใต้",
+      "zipcode": "10510"
+   },
+   {
+      "location_code": "104701",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางนา",
+      "tambol": "บางนา",
+      "zipcode": "10260"
+   },
+   {
+      "location_code": "104801",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ทวีวัฒนา",
+      "tambol": "ทวีวัฒนา",
+      "zipcode": "10170"
+   },
+   {
+      "location_code": "104802",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ทวีวัฒนา",
+      "tambol": "ศาลาธรรมสพน์",
+      "zipcode": "10170"
+   },
+   {
+      "location_code": "104901",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ทุ่งครุ",
+      "tambol": "บางมด",
+      "zipcode": "10140"
+   },
+   {
+      "location_code": "104902",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "ทุ่งครุ",
+      "tambol": "ทุ่งครุ",
+      "zipcode": "10140"
+   },
+   {
+      "location_code": "105001",
+      "province": "กรุงเทพมหานคร",
+      "amphur": "บางบอน",
+      "tambol": "บางบอน",
+      "zipcode": "10150"
+   },
+   {
+      "location_code": "110101",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "ปากน้ำ",
+      "zipcode": "10270"
+   },
+   {
+      "location_code": "110102",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "สำโรงเหนือ",
+      "zipcode": "10270"
+   },
+   {
+      "location_code": "110103",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "บางเมือง",
+      "zipcode": "10270"
+   },
+   {
+      "location_code": "110104",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "ท้ายบ้าน",
+      "zipcode": "10280"
+   },
+   {
+      "location_code": "110108",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "บางปูใหม่",
+      "zipcode": "10280"
+   },
+   {
+      "location_code": "110110",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "แพรกษา",
+      "zipcode": "10280"
+   },
+   {
+      "location_code": "110111",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "บางโปรง",
+      "zipcode": "10270"
+   },
+   {
+      "location_code": "110112",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "บางปู",
+      "zipcode": "10270"
+   },
+   {
+      "location_code": "110113",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "บางด้วน",
+      "zipcode": "10270"
+   },
+   {
+      "location_code": "110114",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "บางเมืองใหม่",
+      "zipcode": "10270"
+   },
+   {
+      "location_code": "110115",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "เทพารักษ์",
+      "zipcode": "10270"
+   },
+   {
+      "location_code": "110116",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "ท้ายบ้านใหม่",
+      "zipcode": "10280"
+   },
+   {
+      "location_code": "110117",
+      "province": "สมุทรปราการ",
+      "amphur": "เมืองสมุทรปราการ",
+      "tambol": "แพรกษาใหม่",
+      "zipcode": "10280"
+   },
+   {
+      "location_code": "110201",
+      "province": "สมุทรปราการ",
+      "amphur": "บางบ่อ",
+      "tambol": "บางบ่อ",
+      "zipcode": "10560"
+   },
+   {
+      "location_code": "110202",
+      "province": "สมุทรปราการ",
+      "amphur": "บางบ่อ",
+      "tambol": "บ้านระกาศ",
+      "zipcode": "10560"
+   },
+   {
+      "location_code": "110203",
+      "province": "สมุทรปราการ",
+      "amphur": "บางบ่อ",
+      "tambol": "บางพลีน้อย",
+      "zipcode": "10560"
+   },
+   {
+      "location_code": "110204",
+      "province": "สมุทรปราการ",
+      "amphur": "บางบ่อ",
+      "tambol": "บางเพรียง",
+      "zipcode": "10560"
+   },
+   {
+      "location_code": "110205",
+      "province": "สมุทรปราการ",
+      "amphur": "บางบ่อ",
+      "tambol": "คลองด่าน",
+      "zipcode": "10550"
+   },
+   {
+      "location_code": "110206",
+      "province": "สมุทรปราการ",
+      "amphur": "บางบ่อ",
+      "tambol": "คลองสวน",
+      "zipcode": "10560"
+   },
+   {
+      "location_code": "110207",
+      "province": "สมุทรปราการ",
+      "amphur": "บางบ่อ",
+      "tambol": "เปร็ง",
+      "zipcode": "10560"
+   },
+   {
+      "location_code": "110208",
+      "province": "สมุทรปราการ",
+      "amphur": "บางบ่อ",
+      "tambol": "คลองนิยมยาตรา",
+      "zipcode": "10560"
+   },
+   {
+      "location_code": "110301",
+      "province": "สมุทรปราการ",
+      "amphur": "บางพลี",
+      "tambol": "บางพลีใหญ่",
+      "zipcode": "10540"
+   },
+   {
+      "location_code": "110302",
+      "province": "สมุทรปราการ",
+      "amphur": "บางพลี",
+      "tambol": "บางแก้ว",
+      "zipcode": "10540"
+   },
+   {
+      "location_code": "110303",
+      "province": "สมุทรปราการ",
+      "amphur": "บางพลี",
+      "tambol": "บางปลา",
+      "zipcode": "10540"
+   },
+   {
+      "location_code": "110304",
+      "province": "สมุทรปราการ",
+      "amphur": "บางพลี",
+      "tambol": "บางโฉลง",
+      "zipcode": "10540"
+   },
+   {
+      "location_code": "110308",
+      "province": "สมุทรปราการ",
+      "amphur": "บางพลี",
+      "tambol": "ราชาเทวะ",
+      "zipcode": "10540"
+   },
+   {
+      "location_code": "110309",
+      "province": "สมุทรปราการ",
+      "amphur": "บางพลี",
+      "tambol": "หนองปรือ",
+      "zipcode": "10540"
+   },
+   {
+      "location_code": "110401",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "ตลาด",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110402",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "บางพึ่ง",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110403",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "บางจาก",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110404",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "บางครุ",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110405",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "บางหญ้าแพรก",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110406",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "บางหัวเสือ",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110407",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "สำโรงใต้",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110408",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "บางยอ",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110409",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "บางกะเจ้า",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110410",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "บางน้ำผึ้ง",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110411",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "บางกระสอบ",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110412",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "บางกอบัว",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110413",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "ทรงคนอง",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110414",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "สำโรง",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110415",
+      "province": "สมุทรปราการ",
+      "amphur": "พระประแดง",
+      "tambol": "สำโรงกลาง",
+      "zipcode": "10130"
+   },
+   {
+      "location_code": "110501",
+      "province": "สมุทรปราการ",
+      "amphur": "พระสมุทรเจดีย์",
+      "tambol": "นาเกลือ",
+      "zipcode": "10290"
+   },
+   {
+      "location_code": "110502",
+      "province": "สมุทรปราการ",
+      "amphur": "พระสมุทรเจดีย์",
+      "tambol": "บ้านคลองสวน",
+      "zipcode": "10290"
+   },
+   {
+      "location_code": "110503",
+      "province": "สมุทรปราการ",
+      "amphur": "พระสมุทรเจดีย์",
+      "tambol": "แหลมฟ้าผ่า",
+      "zipcode": "10290"
+   },
+   {
+      "location_code": "110504",
+      "province": "สมุทรปราการ",
+      "amphur": "พระสมุทรเจดีย์",
+      "tambol": "ปากคลองบางปลากด",
+      "zipcode": "10290"
+   },
+   {
+      "location_code": "110505",
+      "province": "สมุทรปราการ",
+      "amphur": "พระสมุทรเจดีย์",
+      "tambol": "ในคลองบางปลากด",
+      "zipcode": "10290"
+   },
+   {
+      "location_code": "110601",
+      "province": "สมุทรปราการ",
+      "amphur": "บางเสาธง",
+      "tambol": "บางเสาธง",
+      "zipcode": "10540"
+   },
+   {
+      "location_code": "110602",
+      "province": "สมุทรปราการ",
+      "amphur": "บางเสาธง",
+      "tambol": "ศีรษะจรเข้น้อย",
+      "zipcode": "10540"
+   },
+   {
+      "location_code": "110603",
+      "province": "สมุทรปราการ",
+      "amphur": "บางเสาธง",
+      "tambol": "ศีรษะจรเข้ใหญ่",
+      "zipcode": "10540"
+   },
+   {
+      "location_code": "120101",
+      "province": "นนทบุรี",
+      "amphur": "เมืองนนทบุรี",
+      "tambol": "สวนใหญ่",
+      "zipcode": "11000"
+   },
+   {
+      "location_code": "120102",
+      "province": "นนทบุรี",
+      "amphur": "เมืองนนทบุรี",
+      "tambol": "ตลาดขวัญ",
+      "zipcode": "11000"
+   },
+   {
+      "location_code": "120103",
+      "province": "นนทบุรี",
+      "amphur": "เมืองนนทบุรี",
+      "tambol": "บางเขน",
+      "zipcode": "11000"
+   },
+   {
+      "location_code": "120104",
+      "province": "นนทบุรี",
+      "amphur": "เมืองนนทบุรี",
+      "tambol": "บางกระสอ",
+      "zipcode": "11000"
+   },
+   {
+      "location_code": "120105",
+      "province": "นนทบุรี",
+      "amphur": "เมืองนนทบุรี",
+      "tambol": "ท่าทราย",
+      "zipcode": "11000"
+   },
+   {
+      "location_code": "120106",
+      "province": "นนทบุรี",
+      "amphur": "เมืองนนทบุรี",
+      "tambol": "บางไผ่",
+      "zipcode": "11000"
+   },
+   {
+      "location_code": "120107",
+      "province": "นนทบุรี",
+      "amphur": "เมืองนนทบุรี",
+      "tambol": "บางศรีเมือง",
+      "zipcode": "11000"
+   },
+   {
+      "location_code": "120108",
+      "province": "นนทบุรี",
+      "amphur": "เมืองนนทบุรี",
+      "tambol": "บางกร่าง",
+      "zipcode": "11000"
+   },
+   {
+      "location_code": "120109",
+      "province": "นนทบุรี",
+      "amphur": "เมืองนนทบุรี",
+      "tambol": "ไทรม้า",
+      "zipcode": "11000"
+   },
+   {
+      "location_code": "120110",
+      "province": "นนทบุรี",
+      "amphur": "เมืองนนทบุรี",
+      "tambol": "บางรักน้อย",
+      "zipcode": "11000"
+   },
+   {
+      "location_code": "120201",
+      "province": "นนทบุรี",
+      "amphur": "บางกรวย",
+      "tambol": "วัดชลอ",
+      "zipcode": "11130"
+   },
+   {
+      "location_code": "120202",
+      "province": "นนทบุรี",
+      "amphur": "บางกรวย",
+      "tambol": "บางกรวย",
+      "zipcode": "11130"
+   },
+   {
+      "location_code": "120203",
+      "province": "นนทบุรี",
+      "amphur": "บางกรวย",
+      "tambol": "บางสีทอง",
+      "zipcode": "11130"
+   },
+   {
+      "location_code": "120204",
+      "province": "นนทบุรี",
+      "amphur": "บางกรวย",
+      "tambol": "บางขนุน",
+      "zipcode": "11130"
+   },
+   {
+      "location_code": "120205",
+      "province": "นนทบุรี",
+      "amphur": "บางกรวย",
+      "tambol": "บางขุนกอง",
+      "zipcode": "11130"
+   },
+   {
+      "location_code": "120206",
+      "province": "นนทบุรี",
+      "amphur": "บางกรวย",
+      "tambol": "บางคูเวียง",
+      "zipcode": "11130"
+   },
+   {
+      "location_code": "120207",
+      "province": "นนทบุรี",
+      "amphur": "บางกรวย",
+      "tambol": "มหาสวัสดิ์",
+      "zipcode": "11130"
+   },
+   {
+      "location_code": "120208",
+      "province": "นนทบุรี",
+      "amphur": "บางกรวย",
+      "tambol": "ปลายบาง",
+      "zipcode": "11130"
+   },
+   {
+      "location_code": "120209",
+      "province": "นนทบุรี",
+      "amphur": "บางกรวย",
+      "tambol": "ศาลากลาง",
+      "zipcode": "11130"
+   },
+   {
+      "location_code": "120301",
+      "province": "นนทบุรี",
+      "amphur": "บางใหญ่",
+      "tambol": "บางม่วง",
+      "zipcode": "11140"
+   },
+   {
+      "location_code": "120302",
+      "province": "นนทบุรี",
+      "amphur": "บางใหญ่",
+      "tambol": "บางแม่นาง",
+      "zipcode": "11140"
+   },
+   {
+      "location_code": "120303",
+      "province": "นนทบุรี",
+      "amphur": "บางใหญ่",
+      "tambol": "บางเลน",
+      "zipcode": "11140"
+   },
+   {
+      "location_code": "120304",
+      "province": "นนทบุรี",
+      "amphur": "บางใหญ่",
+      "tambol": "เสาธงหิน",
+      "zipcode": "11140"
+   },
+   {
+      "location_code": "120305",
+      "province": "นนทบุรี",
+      "amphur": "บางใหญ่",
+      "tambol": "บางใหญ่",
+      "zipcode": "11140"
+   },
+   {
+      "location_code": "120306",
+      "province": "นนทบุรี",
+      "amphur": "บางใหญ่",
+      "tambol": "บ้านใหม่",
+      "zipcode": "11140"
+   },
+   {
+      "location_code": "120401",
+      "province": "นนทบุรี",
+      "amphur": "บางบัวทอง",
+      "tambol": "โสนลอย",
+      "zipcode": "11110"
+   },
+   {
+      "location_code": "120402",
+      "province": "นนทบุรี",
+      "amphur": "บางบัวทอง",
+      "tambol": "บางบัวทอง",
+      "zipcode": "11110"
+   },
+   {
+      "location_code": "120403",
+      "province": "นนทบุรี",
+      "amphur": "บางบัวทอง",
+      "tambol": "บางรักใหญ่",
+      "zipcode": "11110"
+   },
+   {
+      "location_code": "120404",
+      "province": "นนทบุรี",
+      "amphur": "บางบัวทอง",
+      "tambol": "บางคูรัด",
+      "zipcode": "11110"
+   },
+   {
+      "location_code": "120405",
+      "province": "นนทบุรี",
+      "amphur": "บางบัวทอง",
+      "tambol": "ละหาร",
+      "zipcode": "11110"
+   },
+   {
+      "location_code": "120406",
+      "province": "นนทบุรี",
+      "amphur": "บางบัวทอง",
+      "tambol": "ลำโพ",
+      "zipcode": "11110"
+   },
+   {
+      "location_code": "120407",
+      "province": "นนทบุรี",
+      "amphur": "บางบัวทอง",
+      "tambol": "พิมลราช",
+      "zipcode": "11110"
+   },
+   {
+      "location_code": "120408",
+      "province": "นนทบุรี",
+      "amphur": "บางบัวทอง",
+      "tambol": "บางรักพัฒนา",
+      "zipcode": "11110"
+   },
+   {
+      "location_code": "120501",
+      "province": "นนทบุรี",
+      "amphur": "ไทรน้อย",
+      "tambol": "ไทรน้อย",
+      "zipcode": "11150"
+   },
+   {
+      "location_code": "120502",
+      "province": "นนทบุรี",
+      "amphur": "ไทรน้อย",
+      "tambol": "ราษฎร์นิยม",
+      "zipcode": "11150"
+   },
+   {
+      "location_code": "120503",
+      "province": "นนทบุรี",
+      "amphur": "ไทรน้อย",
+      "tambol": "หนองเพรางาย",
+      "zipcode": "11150"
+   },
+   {
+      "location_code": "120504",
+      "province": "นนทบุรี",
+      "amphur": "ไทรน้อย",
+      "tambol": "ไทรใหญ่",
+      "zipcode": "11150"
+   },
+   {
+      "location_code": "120505",
+      "province": "นนทบุรี",
+      "amphur": "ไทรน้อย",
+      "tambol": "ขุนศรี",
+      "zipcode": "11150"
+   },
+   {
+      "location_code": "120506",
+      "province": "นนทบุรี",
+      "amphur": "ไทรน้อย",
+      "tambol": "คลองขวาง",
+      "zipcode": "11150"
+   },
+   {
+      "location_code": "120507",
+      "province": "นนทบุรี",
+      "amphur": "ไทรน้อย",
+      "tambol": "ทวีวัฒนา",
+      "zipcode": "11150"
+   },
+   {
+      "location_code": "120601",
+      "province": "นนทบุรี",
+      "amphur": "ปากเกร็ด",
+      "tambol": "ปากเกร็ด",
+      "zipcode": "11120"
+   },
+   {
+      "location_code": "120602",
+      "province": "นนทบุรี",
+      "amphur": "ปากเกร็ด",
+      "tambol": "บางตลาด",
+      "zipcode": "11120"
+   },
+   {
+      "location_code": "120603",
+      "province": "นนทบุรี",
+      "amphur": "ปากเกร็ด",
+      "tambol": "บ้านใหม่",
+      "zipcode": "11120"
+   },
+   {
+      "location_code": "120604",
+      "province": "นนทบุรี",
+      "amphur": "ปากเกร็ด",
+      "tambol": "บางพูด",
+      "zipcode": "11120"
+   },
+   {
+      "location_code": "120605",
+      "province": "นนทบุรี",
+      "amphur": "ปากเกร็ด",
+      "tambol": "บางตะไนย์",
+      "zipcode": "11120"
+   },
+   {
+      "location_code": "120606",
+      "province": "นนทบุรี",
+      "amphur": "ปากเกร็ด",
+      "tambol": "คลองพระอุดม",
+      "zipcode": "11120"
+   },
+   {
+      "location_code": "120607",
+      "province": "นนทบุรี",
+      "amphur": "ปากเกร็ด",
+      "tambol": "ท่าอิฐ",
+      "zipcode": "11120"
+   },
+   {
+      "location_code": "120608",
+      "province": "นนทบุรี",
+      "amphur": "ปากเกร็ด",
+      "tambol": "เกาะเกร็ด",
+      "zipcode": "11120"
+   },
+   {
+      "location_code": "120609",
+      "province": "นนทบุรี",
+      "amphur": "ปากเกร็ด",
+      "tambol": "อ้อมเกร็ด",
+      "zipcode": "11120"
+   },
+   {
+      "location_code": "120610",
+      "province": "นนทบุรี",
+      "amphur": "ปากเกร็ด",
+      "tambol": "คลองข่อย",
+      "zipcode": "11120"
+   },
+   {
+      "location_code": "120611",
+      "province": "นนทบุรี",
+      "amphur": "ปากเกร็ด",
+      "tambol": "บางพลับ",
+      "zipcode": "11120"
+   },
+   {
+      "location_code": "120612",
+      "province": "นนทบุรี",
+      "amphur": "ปากเกร็ด",
+      "tambol": "คลองเกลือ",
+      "zipcode": "11120"
+   },
+   {
+      "location_code": "130101",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "บางปรอก",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130102",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "บ้านใหม่",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130103",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "บ้านกลาง",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130104",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "บ้านฉาง",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130105",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "บ้านกระแชง",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130106",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "บางขะแยง",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130107",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "บางคูวัด",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130108",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "บางหลวง",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130109",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "บางเดื่อ",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130110",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "บางพูด",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130111",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "บางพูน",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130112",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "บางกะดี",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130113",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "สวนพริกไทย",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130114",
+      "province": "ปทุมธานี",
+      "amphur": "เมืองปทุมธานี",
+      "tambol": "หลักหก",
+      "zipcode": "12000"
+   },
+   {
+      "location_code": "130201",
+      "province": "ปทุมธานี",
+      "amphur": "คลองหลวง",
+      "tambol": "คลองหนึ่ง",
+      "zipcode": "12120"
+   },
+   {
+      "location_code": "130202",
+      "province": "ปทุมธานี",
+      "amphur": "คลองหลวง",
+      "tambol": "คลองสอง",
+      "zipcode": "12120"
+   },
+   {
+      "location_code": "130203",
+      "province": "ปทุมธานี",
+      "amphur": "คลองหลวง",
+      "tambol": "คลองสาม",
+      "zipcode": "12120"
+   },
+   {
+      "location_code": "130204",
+      "province": "ปทุมธานี",
+      "amphur": "คลองหลวง",
+      "tambol": "คลองสี่",
+      "zipcode": "12120"
+   },
+   {
+      "location_code": "130205",
+      "province": "ปทุมธานี",
+      "amphur": "คลองหลวง",
+      "tambol": "คลองห้า",
+      "zipcode": "12120"
+   },
+   {
+      "location_code": "130206",
+      "province": "ปทุมธานี",
+      "amphur": "คลองหลวง",
+      "tambol": "คลองหก",
+      "zipcode": "12120"
+   },
+   {
+      "location_code": "130207",
+      "province": "ปทุมธานี",
+      "amphur": "คลองหลวง",
+      "tambol": "คลองเจ็ด",
+      "zipcode": "12120"
+   },
+   {
+      "location_code": "130301",
+      "province": "ปทุมธานี",
+      "amphur": "ธัญบุรี",
+      "tambol": "ประชาธิปัตย์",
+      "zipcode": "12130"
+   },
+   {
+      "location_code": "130302",
+      "province": "ปทุมธานี",
+      "amphur": "ธัญบุรี",
+      "tambol": "บึงยี่โถ",
+      "zipcode": "12130"
+   },
+   {
+      "location_code": "130303",
+      "province": "ปทุมธานี",
+      "amphur": "ธัญบุรี",
+      "tambol": "รังสิต",
+      "zipcode": "12110"
+   },
+   {
+      "location_code": "130304",
+      "province": "ปทุมธานี",
+      "amphur": "ธัญบุรี",
+      "tambol": "ลำผักกูด",
+      "zipcode": "12110"
+   },
+   {
+      "location_code": "130305",
+      "province": "ปทุมธานี",
+      "amphur": "ธัญบุรี",
+      "tambol": "บึงสนั่น",
+      "zipcode": "12110"
+   },
+   {
+      "location_code": "130306",
+      "province": "ปทุมธานี",
+      "amphur": "ธัญบุรี",
+      "tambol": "บึงน้ำรักษ์",
+      "zipcode": "12110"
+   },
+   {
+      "location_code": "130401",
+      "province": "ปทุมธานี",
+      "amphur": "หนองเสือ",
+      "tambol": "บึงบา",
+      "zipcode": "12170"
+   },
+   {
+      "location_code": "130402",
+      "province": "ปทุมธานี",
+      "amphur": "หนองเสือ",
+      "tambol": "บึงบอน",
+      "zipcode": "12170"
+   },
+   {
+      "location_code": "130403",
+      "province": "ปทุมธานี",
+      "amphur": "หนองเสือ",
+      "tambol": "บึงกาสาม",
+      "zipcode": "12170"
+   },
+   {
+      "location_code": "130404",
+      "province": "ปทุมธานี",
+      "amphur": "หนองเสือ",
+      "tambol": "บึงชำอ้อ",
+      "zipcode": "12170"
+   },
+   {
+      "location_code": "130405",
+      "province": "ปทุมธานี",
+      "amphur": "หนองเสือ",
+      "tambol": "หนองสามวัง",
+      "zipcode": "12170"
+   },
+   {
+      "location_code": "130406",
+      "province": "ปทุมธานี",
+      "amphur": "หนองเสือ",
+      "tambol": "ศาลาครุ",
+      "zipcode": "12170"
+   },
+   {
+      "location_code": "130407",
+      "province": "ปทุมธานี",
+      "amphur": "หนองเสือ",
+      "tambol": "นพรัตน์",
+      "zipcode": "12170"
+   },
+   {
+      "location_code": "130501",
+      "province": "ปทุมธาน���",
+      "amphur": "ลาดหลุมแก้ว",
+      "tambol": "ระแหง",
+      "zipcode": "12140"
+   },
+   {
+      "location_code": "130502",
+      "province": "ปทุมธานี",
+      "amphur": "ลาดหลุมแก้ว",
+      "tambol": "ลาดหลุมแก้ว",
+      "zipcode": "12140"
+   },
+   {
+      "location_code": "130503",
+      "province": "ปทุมธานี",
+      "amphur": "ลาดหลุมแก้ว",
+      "tambol": "คูบางหลวง",
+      "zipcode": "12140"
+   },
+   {
+      "location_code": "130504",
+      "province": "ปทุมธานี",
+      "amphur": "ลาดหลุมแก้ว",
+      "tambol": "คูขวาง",
+      "zipcode": "12140"
+   },
+   {
+      "location_code": "130505",
+      "province": "ปทุมธานี",
+      "amphur": "ลาดหลุมแก้ว",
+      "tambol": "คลองพระอุดม",
+      "zipcode": "12140"
+   },
+   {
+      "location_code": "130506",
+      "province": "ปทุมธานี",
+      "amphur": "ลาดหลุมแก้ว",
+      "tambol": "บ่อเงิน",
+      "zipcode": "12140"
+   },
+   {
+      "location_code": "130507",
+      "province": "ปทุมธานี",
+      "amphur": "ลาดหลุมแก้ว",
+      "tambol": "หน้าไม้",
+      "zipcode": "12140"
+   },
+   {
+      "location_code": "130601",
+      "province": "ปทุมธานี",
+      "amphur": "ลำลูกกา",
+      "tambol": "คูคต",
+      "zipcode": "12130"
+   },
+   {
+      "location_code": "130602",
+      "province": "ปทุมธานี",
+      "amphur": "ลำลูกกา",
+      "tambol": "ลาดสวาย",
+      "zipcode": "12150"
+   },
+   {
+      "location_code": "130603",
+      "province": "ปทุมธานี",
+      "amphur": "ลำลูกกา",
+      "tambol": "บึงคำพร้อย",
+      "zipcode": "12150"
+   },
+   {
+      "location_code": "130604",
+      "province": "ปทุมธานี",
+      "amphur": "ลำลูกกา",
+      "tambol": "ลำลูกกา",
+      "zipcode": "12150"
+   },
+   {
+      "location_code": "130605",
+      "province": "ปทุมธานี",
+      "amphur": "ลำลูกกา",
+      "tambol": "บึงทองหลาง",
+      "zipcode": "12150"
+   },
+   {
+      "location_code": "130606",
+      "province": "ปทุมธานี",
+      "amphur": "ลำลูกกา",
+      "tambol": "ลำไทร",
+      "zipcode": "12150"
+   },
+   {
+      "location_code": "130607",
+      "province": "ปทุมธานี",
+      "amphur": "ลำลูกกา",
+      "tambol": "บึงคอไห",
+      "zipcode": "12150"
+   },
+   {
+      "location_code": "130608",
+      "province": "ปทุมธานี",
+      "amphur": "ลำลูกกา",
+      "tambol": "พืชอุดม",
+      "zipcode": "12150"
+   },
+   {
+      "location_code": "130701",
+      "province": "ปทุมธานี",
+      "amphur": "สามโคก",
+      "tambol": "บางเตย",
+      "zipcode": "12160"
+   },
+   {
+      "location_code": "130702",
+      "province": "ปทุมธานี",
+      "amphur": "สามโคก",
+      "tambol": "คลองควาย",
+      "zipcode": "12160"
+   },
+   {
+      "location_code": "130703",
+      "province": "ปทุมธานี",
+      "amphur": "สามโคก",
+      "tambol": "สามโคก",
+      "zipcode": "12160"
+   },
+   {
+      "location_code": "130704",
+      "province": "ปทุมธานี",
+      "amphur": "สามโคก",
+      "tambol": "กระแชง",
+      "zipcode": "12160"
+   },
+   {
+      "location_code": "130705",
+      "province": "ปทุมธานี",
+      "amphur": "สามโคก",
+      "tambol": "บางโพธิ์เหนือ",
+      "zipcode": "12160"
+   },
+   {
+      "location_code": "130706",
+      "province": "ปทุมธานี",
+      "amphur": "สามโคก",
+      "tambol": "เชียงรากใหญ่",
+      "zipcode": "12160"
+   },
+   {
+      "location_code": "130707",
+      "province": "ปทุมธานี",
+      "amphur": "สามโคก",
+      "tambol": "บ้านปทุม",
+      "zipcode": "12160"
+   },
+   {
+      "location_code": "130708",
+      "province": "ปทุมธานี",
+      "amphur": "สามโคก",
+      "tambol": "บ้านงิ้ว",
+      "zipcode": "12160"
+   },
+   {
+      "location_code": "130709",
+      "province": "ปทุมธานี",
+      "amphur": "สามโคก",
+      "tambol": "เชียงรากน้อย",
+      "zipcode": "12160"
+   },
+   {
+      "location_code": "130710",
+      "province": "ปทุมธานี",
+      "amphur": "สามโคก",
+      "tambol": "บางกระบือ",
+      "zipcode": "12160"
+   },
+   {
+      "location_code": "130711",
+      "province": "ปทุมธานี",
+      "amphur": "สามโคก",
+      "tambol": "ท้ายเกาะ",
+      "zipcode": "12160"
+   },
+   {
+      "location_code": "140101",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "ประตูชัย",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140102",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "กะมัง",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140103",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "หอรัตนไชย",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140104",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "หัวรอ",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140105",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "ท่าวาสุกรี",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140106",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "ไผ่ลิง",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140107",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "ปากกราน",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140108",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "ภูเขาทอง",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140109",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "สำเภาล่ม",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140110",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศ��ีอยุธยา",
+      "tambol": "สวนพริก",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140111",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "คลองตะเคียน",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140112",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "วัดตูม",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140113",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "หันตรา",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140114",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "ลุมพลี",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140115",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "บ้านใหม่",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140116",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "บ้านเกาะ",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140117",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "คลองสวนพลู",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140118",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "คลองสระบัว",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140119",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "เกาะเรียน",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140120",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "บ้านป้อม",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140121",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "พระนครศรีอยุธยา",
+      "tambol": "บ้านรุน",
+      "zipcode": "13000"
+   },
+   {
+      "location_code": "140201",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ท่าเรือ",
+      "tambol": "ท่าเรือ",
+      "zipcode": "13130"
+   },
+   {
+      "location_code": "140202",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ท่าเรือ",
+      "tambol": "จำปา",
+      "zipcode": "13130"
+   },
+   {
+      "location_code": "140203",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ท่าเรือ",
+      "tambol": "ท่าหลวง",
+      "zipcode": "13130"
+   },
+   {
+      "location_code": "140204",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ท่าเรือ",
+      "tambol": "บ้านร่อม",
+      "zipcode": "13130"
+   },
+   {
+      "location_code": "140205",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ท่าเรือ",
+      "tambol": "ศาลาลอย",
+      "zipcode": "13130"
+   },
+   {
+      "location_code": "140206",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ท่าเรือ",
+      "tambol": "วังแดง",
+      "zipcode": "13130"
+   },
+   {
+      "location_code": "140207",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ท่าเรือ",
+      "tambol": "โพธิ์เอน",
+      "zipcode": "13130"
+   },
+   {
+      "location_code": "140208",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ท่าเรือ",
+      "tambol": "ปากท่า",
+      "zipcode": "13130"
+   },
+   {
+      "location_code": "140209",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ท่าเรือ",
+      "tambol": "หนองขนาก",
+      "zipcode": "13130"
+   },
+   {
+      "location_code": "140210",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ท่าเรือ",
+      "tambol": "ท่าเจ้าสนุก",
+      "zipcode": "13130"
+   },
+   {
+      "location_code": "140301",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "นครหลวง",
+      "tambol": "นครหลวง",
+      "zipcode": "13260"
+   },
+   {
+      "location_code": "140302",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "นครหลวง",
+      "tambol": "ท่าช้าง",
+      "zipcode": "13260"
+   },
+   {
+      "location_code": "140303",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "นครหลวง",
+      "tambol": "บ่อโพง",
+      "zipcode": "13260"
+   },
+   {
+      "location_code": "140304",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "นครหลวง",
+      "tambol": "บ้านชุ้ง",
+      "zipcode": "13260"
+   },
+   {
+      "location_code": "140305",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "นครหลวง",
+      "tambol": "ปากจั่น",
+      "zipcode": "13260"
+   },
+   {
+      "location_code": "140306",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "นครหลวง",
+      "tambol": "บางระกำ",
+      "zipcode": "13260"
+   },
+   {
+      "location_code": "140307",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "นครหลวง",
+      "tambol": "บางพระครู",
+      "zipcode": "13260"
+   },
+   {
+      "location_code": "140308",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "นครหลวง",
+      "tambol": "แม่ลา",
+      "zipcode": "13260"
+   },
+   {
+      "location_code": "140309",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "นครหลวง",
+      "tambol": "หนองปลิง",
+      "zipcode": "13260"
+   },
+   {
+      "location_code": "140310",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "นครหลวง",
+      "tambol": "คลอ���สะแก",
+      "zipcode": "13260"
+   },
+   {
+      "location_code": "140311",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "นครหลวง",
+      "tambol": "สามไถ",
+      "zipcode": "13260"
+   },
+   {
+      "location_code": "140312",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "นครหลวง",
+      "tambol": "พระนอน",
+      "zipcode": "13260"
+   },
+   {
+      "location_code": "140401",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "บางไทร",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140402",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "บางพลี",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140403",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "สนามชัย",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140404",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "บ้านแป้ง",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140405",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "หน้าไม้",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140406",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "บางยี่โท",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140407",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "แคออก",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140408",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "แคตก",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140409",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "ช่างเหล็ก",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140410",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "กระแชง",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140411",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "บ้านกลึง",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140412",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "ช้างน้อย",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140413",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "ห่อหมก",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140414",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "ไผ่พระ",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140415",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "กกแก้วบูรพา",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140416",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "ไม้ตรา",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140417",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "บ้านม้า",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140418",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "บ้านเกาะ",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140419",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "ราชคราม",
+      "zipcode": "13290"
+   },
+   {
+      "location_code": "140420",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "ช้างใหญ่",
+      "zipcode": "13290"
+   },
+   {
+      "location_code": "140421",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "โพแตง",
+      "zipcode": "13290"
+   },
+   {
+      "location_code": "140422",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "เชียงรากน้อย",
+      "zipcode": "13290"
+   },
+   {
+      "location_code": "140423",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางไทร",
+      "tambol": "โคกช้าง",
+      "zipcode": "13190"
+   },
+   {
+      "location_code": "140501",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "บางบาล",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140502",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "วัดยม",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140503",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "ไทรน้อย",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140504",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "สะพานไทย",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140505",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "มหาพราหมณ์",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140506",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "กบเจา",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140507",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "บ้านคลัง",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140508",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "พระขาว",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140509",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "น้ำเต้า",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140510",
+      "province": "พระนครศรีอยุ��ยา",
+      "amphur": "บางบาล",
+      "tambol": "ทางช้าง",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140511",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "วัดตะกู",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140512",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "บางหลวง",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140513",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "บางหลวงโดด",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140514",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "บางหัก",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140515",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "บางชะนี",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140516",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางบาล",
+      "tambol": "บ้านกุ่ม",
+      "zipcode": "13250"
+   },
+   {
+      "location_code": "140601",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "บ้านเลน",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140602",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "เชียงรากน้อย",
+      "zipcode": "13180"
+   },
+   {
+      "location_code": "140603",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "บ้านโพ",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140604",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "บ้านกรด",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140605",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "บางกระสั้น",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140606",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "คลองจิก",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140607",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "บ้านหว้า",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140608",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "วัดยม",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140609",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "บางประแดง",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140610",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "สามเรือน",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140611",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "เกาะเกิด",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140612",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "บ้านพลับ",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140613",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "บ้านแป้ง",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140614",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "คุ้งลาน",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140615",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "ตลิ่งชัน",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140616",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "บ้านสร้าง",
+      "zipcode": "13170"
+   },
+   {
+      "location_code": "140617",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "ตลาดเกรียบ",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140618",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะอิน",
+      "tambol": "ขนอนหลวง",
+      "zipcode": "13160"
+   },
+   {
+      "location_code": "140701",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "บางปะหัน",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140702",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "ขยาย",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140703",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "บางเดื่อ",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140704",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "เสาธง",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140705",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "ทางกลาง",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140706",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "บางเพลิง",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140707",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "หันสัง",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140708",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "บางนางร้า",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140709",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "ตานิม",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140710",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "ทับน้ำ",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140711",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "บ้านม้า",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140712",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "ขวัญเมือง",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140713",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "บ้านลี่",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140714",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "โพธิ์สามต้น",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140715",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "พุทเลา",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140716",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "ตาลเอน",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140717",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางปะหัน",
+      "tambol": "บ้านขล้อ",
+      "zipcode": "13220"
+   },
+   {
+      "location_code": "140801",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "ผักไห่",
+      "zipcode": "13120"
+   },
+   {
+      "location_code": "140802",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "อมฤต",
+      "zipcode": "13120"
+   },
+   {
+      "location_code": "140803",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "บ้านแค",
+      "zipcode": "13120"
+   },
+   {
+      "location_code": "140804",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "ลาดน้ำเค็ม",
+      "zipcode": "13120"
+   },
+   {
+      "location_code": "140805",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "ตาลาน",
+      "zipcode": "13120"
+   },
+   {
+      "location_code": "140806",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "ท่าดินแดง",
+      "zipcode": "13120"
+   },
+   {
+      "location_code": "140807",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "ดอนลาน",
+      "zipcode": "13280"
+   },
+   {
+      "location_code": "140808",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "นาคู",
+      "zipcode": "13280"
+   },
+   {
+      "location_code": "140809",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "กุฎี",
+      "zipcode": "13120"
+   },
+   {
+      "location_code": "140810",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "ลำตะเคียน",
+      "zipcode": "13280"
+   },
+   {
+      "location_code": "140811",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "โคกช้าง",
+      "zipcode": "13120"
+   },
+   {
+      "location_code": "140812",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "จักราช",
+      "zipcode": "13280"
+   },
+   {
+      "location_code": "140813",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "หนองน้ำใหญ่",
+      "zipcode": "13280"
+   },
+   {
+      "location_code": "140814",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "ลาดชิด",
+      "zipcode": "13120"
+   },
+   {
+      "location_code": "140815",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "หน้าโคก",
+      "zipcode": "13120"
+   },
+   {
+      "location_code": "140816",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ผักไห่",
+      "tambol": "บ้านใหญ่",
+      "zipcode": "13120"
+   },
+   {
+      "location_code": "140901",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ภาชี",
+      "tambol": "ภาชี",
+      "zipcode": "13140"
+   },
+   {
+      "location_code": "140902",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ภาชี",
+      "tambol": "โคกม่วง",
+      "zipcode": "13140"
+   },
+   {
+      "location_code": "140903",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ภาชี",
+      "tambol": "ระโสม",
+      "zipcode": "13140"
+   },
+   {
+      "location_code": "140904",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ภาชี",
+      "tambol": "หนองน้ำใส",
+      "zipcode": "13140"
+   },
+   {
+      "location_code": "140905",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ภาชี",
+      "tambol": "ดอนหญ้านาง",
+      "zipcode": "13140"
+   },
+   {
+      "location_code": "140906",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ภาชี",
+      "tambol": "ไผ่ล้อม",
+      "zipcode": "13140"
+   },
+   {
+      "location_code": "140907",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ภาชี",
+      "tambol": "กระจิว",
+      "zipcode": "13140"
+   },
+   {
+      "location_code": "140908",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ภาชี",
+      "tambol": "พระแก้ว",
+      "zipcode": "13140"
+   },
+   {
+      "location_code": "141001",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ลาดบัวหลวง",
+      "tambol": "ลาดบัวหลวง",
+      "zipcode": "13230"
+   },
+   {
+      "location_code": "141002",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ลาดบัวหลวง",
+      "tambol": "ห���ักชัย",
+      "zipcode": "13230"
+   },
+   {
+      "location_code": "141003",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ลาดบัวหลวง",
+      "tambol": "สามเมือง",
+      "zipcode": "13230"
+   },
+   {
+      "location_code": "141004",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ลาดบัวหลวง",
+      "tambol": "พระยาบันลือ",
+      "zipcode": "13230"
+   },
+   {
+      "location_code": "141005",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ลาดบัวหลวง",
+      "tambol": "สิงหนาท",
+      "zipcode": "13230"
+   },
+   {
+      "location_code": "141006",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ลาดบัวหลวง",
+      "tambol": "คู้สลอด",
+      "zipcode": "13230"
+   },
+   {
+      "location_code": "141007",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "ลาดบัวหลวง",
+      "tambol": "คลองพระยาบันลือ",
+      "zipcode": "13230"
+   },
+   {
+      "location_code": "141101",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "วังน้อย",
+      "tambol": "ลำตาเสา",
+      "zipcode": "13170"
+   },
+   {
+      "location_code": "141102",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "วังน้อย",
+      "tambol": "บ่อตาโล่",
+      "zipcode": "13170"
+   },
+   {
+      "location_code": "141103",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "วังน้อย",
+      "tambol": "วังน้อย",
+      "zipcode": "13170"
+   },
+   {
+      "location_code": "141104",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "วังน้อย",
+      "tambol": "ลำไทร",
+      "zipcode": "13170"
+   },
+   {
+      "location_code": "141105",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "วังน้อย",
+      "tambol": "สนับทึบ",
+      "zipcode": "13170"
+   },
+   {
+      "location_code": "141106",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "วังน้อย",
+      "tambol": "พยอม",
+      "zipcode": "13170"
+   },
+   {
+      "location_code": "141107",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "วังน้อย",
+      "tambol": "หันตะเภา",
+      "zipcode": "13170"
+   },
+   {
+      "location_code": "141108",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "วังน้อย",
+      "tambol": "วังจุฬา",
+      "zipcode": "13170"
+   },
+   {
+      "location_code": "141109",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "วังน้อย",
+      "tambol": "ข้าวงาม",
+      "zipcode": "13170"
+   },
+   {
+      "location_code": "141110",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "วังน้อย",
+      "tambol": "ชะแมบ",
+      "zipcode": "13170"
+   },
+   {
+      "location_code": "141201",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "เสนา",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141202",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "บ้านแพน",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141203",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "เจ้าเจ็ด",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141204",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "สามกอ",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141205",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "บางนมโค",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141206",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "หัวเวียง",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141207",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "มารวิชัย",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141208",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "บ้านโพธิ์",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141209",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "รางจรเข้",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141210",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "บ้านกระทุ่ม",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141211",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "บ้านแถว",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141212",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "ชายนา",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141213",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "สามตุ่ม",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141214",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "ลาดงา",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141215",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "ดอนทอง",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141216",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "บ้านหลวง",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141217",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "เสนา",
+      "tambol": "เจ้าเสด็จ",
+      "zipcode": "13110"
+   },
+   {
+      "location_code": "141301",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางซ้าย",
+      "tambol": "บางซ้าย",
+      "zipcode": "13270"
+   },
+   {
+      "location_code": "141302",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางซ้าย",
+      "tambol": "แก้วฟ้า",
+      "zipcode": "13270"
+   },
+   {
+      "location_code": "141303",
+      "province": "พระน��รศรีอยุธยา",
+      "amphur": "บางซ้าย",
+      "tambol": "เต่าเล่า",
+      "zipcode": "13270"
+   },
+   {
+      "location_code": "141304",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางซ้าย",
+      "tambol": "ปลายกลัด",
+      "zipcode": "13270"
+   },
+   {
+      "location_code": "141305",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางซ้าย",
+      "tambol": "เทพมงคล",
+      "zipcode": "13270"
+   },
+   {
+      "location_code": "141306",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บางซ้าย",
+      "tambol": "วังพัฒนา",
+      "zipcode": "13270"
+   },
+   {
+      "location_code": "141401",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "อุทัย",
+      "tambol": "คานหาม",
+      "zipcode": "13210"
+   },
+   {
+      "location_code": "141402",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "อุทัย",
+      "tambol": "บ้านช้าง",
+      "zipcode": "13210"
+   },
+   {
+      "location_code": "141403",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "อุทัย",
+      "tambol": "สามบัณฑิต",
+      "zipcode": "13210"
+   },
+   {
+      "location_code": "141404",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "อุทัย",
+      "tambol": "บ้านหีบ",
+      "zipcode": "13210"
+   },
+   {
+      "location_code": "141405",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "อุทัย",
+      "tambol": "หนองไม้ซุง",
+      "zipcode": "13210"
+   },
+   {
+      "location_code": "141406",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "อุทัย",
+      "tambol": "อุทัย",
+      "zipcode": "13210"
+   },
+   {
+      "location_code": "141407",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "อุทัย",
+      "tambol": "เสนา",
+      "zipcode": "13210"
+   },
+   {
+      "location_code": "141408",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "อุทัย",
+      "tambol": "หนองน้ำส้ม",
+      "zipcode": "13210"
+   },
+   {
+      "location_code": "141409",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "อุทัย",
+      "tambol": "โพสาวหาญ",
+      "zipcode": "13210"
+   },
+   {
+      "location_code": "141410",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "อุทัย",
+      "tambol": "ธนู",
+      "zipcode": "13210"
+   },
+   {
+      "location_code": "141411",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "อุทัย",
+      "tambol": "ข้าวเม่า",
+      "zipcode": "13210"
+   },
+   {
+      "location_code": "141501",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "มหาราช",
+      "tambol": "หัวไผ่",
+      "zipcode": "13150"
+   },
+   {
+      "location_code": "141502",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "มหาราช",
+      "tambol": "กะทุ่ม",
+      "zipcode": "13150"
+   },
+   {
+      "location_code": "141503",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "มหาราช",
+      "tambol": "มหาราช",
+      "zipcode": "13150"
+   },
+   {
+      "location_code": "141504",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "มหาราช",
+      "tambol": "น้ำเต้า",
+      "zipcode": "13150"
+   },
+   {
+      "location_code": "141505",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "มหาราช",
+      "tambol": "บางนา",
+      "zipcode": "13150"
+   },
+   {
+      "location_code": "141506",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "มหาราช",
+      "tambol": "โรงช้าง",
+      "zipcode": "13150"
+   },
+   {
+      "location_code": "141507",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "มหาราช",
+      "tambol": "เจ้าปลุก",
+      "zipcode": "13150"
+   },
+   {
+      "location_code": "141508",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "มหาราช",
+      "tambol": "พิตเพียน",
+      "zipcode": "13150"
+   },
+   {
+      "location_code": "141509",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "มหาราช",
+      "tambol": "บ้านนา",
+      "zipcode": "13150"
+   },
+   {
+      "location_code": "141510",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "มหาราช",
+      "tambol": "บ้านขวาง",
+      "zipcode": "13150"
+   },
+   {
+      "location_code": "141511",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "มหาราช",
+      "tambol": "ท่าตอ",
+      "zipcode": "13150"
+   },
+   {
+      "location_code": "141512",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "มหาราช",
+      "tambol": "บ้านใหม่",
+      "zipcode": "13150"
+   },
+   {
+      "location_code": "141601",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บ้านแพรก",
+      "tambol": "บ้านแพรก",
+      "zipcode": "13240"
+   },
+   {
+      "location_code": "141602",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บ้านแพรก",
+      "tambol": "บ้านใหม่",
+      "zipcode": "13240"
+   },
+   {
+      "location_code": "141603",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บ้านแพรก",
+      "tambol": "สำพะเนียง",
+      "zipcode": "13240"
+   },
+   {
+      "location_code": "141604",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บ้านแพรก",
+      "tambol": "คลองน้อย",
+      "zipcode": "13240"
+   },
+   {
+      "location_code": "141605",
+      "province": "พระนครศรีอยุธยา",
+      "amphur": "บ้านแพรก",
+      "tambol": "สองห้อง",
+      "zipcode": "13240"
+   },
+   {
+      "location_code": "150101",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "ตลาดหลวง",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150102",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "บางแก้ว",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150103",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "ศาลาแดง",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150104",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "ป่างิ้ว",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150105",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "บ้านแห",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150106",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "ตลาดกรวด",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150107",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "มหาดไทย",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150108",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "บ้านอิฐ",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150109",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "หัวไผ่",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150110",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "จำปาหล่อ",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150111",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "โพสะ",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150112",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "บ้านรี",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150113",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "คลองวัว",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150114",
+      "province": "อ่างทอง",
+      "amphur": "เมืองอ่างทอง",
+      "tambol": "ย่านซื่อ",
+      "zipcode": "14000"
+   },
+   {
+      "location_code": "150201",
+      "province": "อ่างทอง",
+      "amphur": "ไชโย",
+      "tambol": "จรเข้ร้อง",
+      "zipcode": "14140"
+   },
+   {
+      "location_code": "150202",
+      "province": "อ่างทอง",
+      "amphur": "ไชโย",
+      "tambol": "ไชยภูมิ",
+      "zipcode": "14140"
+   },
+   {
+      "location_code": "150203",
+      "province": "อ่างทอง",
+      "amphur": "ไชโย",
+      "tambol": "ชัยฤทธิ์",
+      "zipcode": "14140"
+   },
+   {
+      "location_code": "150204",
+      "province": "อ่างทอง",
+      "amphur": "ไชโย",
+      "tambol": "เทวราช",
+      "zipcode": "14140"
+   },
+   {
+      "location_code": "150205",
+      "province": "อ่างทอง",
+      "amphur": "ไชโย",
+      "tambol": "ราชสถิตย์",
+      "zipcode": "14140"
+   },
+   {
+      "location_code": "150206",
+      "province": "อ่างทอง",
+      "amphur": "ไชโย",
+      "tambol": "ไชโย",
+      "zipcode": "14140"
+   },
+   {
+      "location_code": "150207",
+      "province": "อ่างทอง",
+      "amphur": "ไชโย",
+      "tambol": "หลักฟ้า",
+      "zipcode": "14140"
+   },
+   {
+      "location_code": "150208",
+      "province": "อ่างทอง",
+      "amphur": "ไชโย",
+      "tambol": "ชะไว",
+      "zipcode": "14140"
+   },
+   {
+      "location_code": "150209",
+      "province": "อ่างทอง",
+      "amphur": "ไชโย",
+      "tambol": "ตรีณรงค์",
+      "zipcode": "14140"
+   },
+   {
+      "location_code": "150301",
+      "province": "อ่างทอง",
+      "amphur": "ป่าโมก",
+      "tambol": "บางปลากด",
+      "zipcode": "14130"
+   },
+   {
+      "location_code": "150302",
+      "province": "อ่างทอง",
+      "amphur": "ป่าโมก",
+      "tambol": "ป่าโมก",
+      "zipcode": "14130"
+   },
+   {
+      "location_code": "150303",
+      "province": "อ่างทอง",
+      "amphur": "ป่าโมก",
+      "tambol": "สายทอง",
+      "zipcode": "14130"
+   },
+   {
+      "location_code": "150304",
+      "province": "อ่างทอง",
+      "amphur": "ป่าโมก",
+      "tambol": "โรงช้าง",
+      "zipcode": "14130"
+   },
+   {
+      "location_code": "150305",
+      "province": "อ่างทอง",
+      "amphur": "ป่าโมก",
+      "tambol": "บางเสด็จ",
+      "zipcode": "14130"
+   },
+   {
+      "location_code": "150306",
+      "province": "อ่างทอง",
+      "amphur": "ป่าโมก",
+      "tambol": "นรสิงห์",
+      "zipcode": "14130"
+   },
+   {
+      "location_code": "150307",
+      "province": "อ่างทอง",
+      "amphur": "ป่าโมก",
+      "tambol": "เอกราช",
+      "zipcode": "14130"
+   },
+   {
+      "location_code": "150308",
+      "province": "อ่างทอง",
+      "amphur": "ป่าโมก",
+      "tambol": "โผงเผง",
+      "zipcode": "14130"
+   },
+   {
+      "location_code": "150401",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "อ่างแก้ว",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150402",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "อินทประมูล",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150403",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "บางพลับ",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150404",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "หนองแม่ไก่",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150405",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "รำมะสัก",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150406",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "บางระกำ",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150407",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "โพธิ์รังนก",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150408",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "องครักษ์",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150409",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "โคกพุทรา",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150410",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "ยางช้าย",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150411",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "บ่อแร่",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150412",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "ทางพระ",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150413",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "สามง่าม",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150414",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "บางเจ้าฉ่า",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150415",
+      "province": "อ่างทอง",
+      "amphur": "โพธิ์ทอง",
+      "tambol": "คำหยาด",
+      "zipcode": "14120"
+   },
+   {
+      "location_code": "150501",
+      "province": "อ่างทอง",
+      "amphur": "แสวงหา",
+      "tambol": "แสวงหา",
+      "zipcode": "14150"
+   },
+   {
+      "location_code": "150502",
+      "province": "อ่างทอง",
+      "amphur": "แสวงหา",
+      "tambol": "ศรีพราน",
+      "zipcode": "14150"
+   },
+   {
+      "location_code": "150503",
+      "province": "อ่างทอง",
+      "amphur": "แสวงหา",
+      "tambol": "บ้านพราน",
+      "zipcode": "14150"
+   },
+   {
+      "location_code": "150504",
+      "province": "อ่างทอง",
+      "amphur": "แสวงหา",
+      "tambol": "วังน้ำเย็น",
+      "zipcode": "14150"
+   },
+   {
+      "location_code": "150505",
+      "province": "อ่างทอง",
+      "amphur": "แสวงหา",
+      "tambol": "สีบัวทอง",
+      "zipcode": "14150"
+   },
+   {
+      "location_code": "150506",
+      "province": "อ่างทอง",
+      "amphur": "แสวงหา",
+      "tambol": "ห้วยไผ่",
+      "zipcode": "14150"
+   },
+   {
+      "location_code": "150507",
+      "province": "อ่างทอง",
+      "amphur": "แสวงหา",
+      "tambol": "จำลอง",
+      "zipcode": "14150"
+   },
+   {
+      "location_code": "150601",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "ไผ่จำศิล",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150602",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "ศาลเจ้าโรงทอง",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150603",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "ไผ่ดำพัฒนา",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150604",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "สาวร้องไห้",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150605",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "ท่าช้าง",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150606",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "ยี่ล้น",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150607",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "บางจัก",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150608",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "ห้วยคันแหลน",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150609",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "คลองขนาก",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150610",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "ไผ่วง",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150611",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "สี่ร้อย",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150612",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "ม่วงเตี้ย",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150613",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "หัวตะพาน",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150614",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "หลักแก้ว",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150615",
+      "province": "อ่างทอง",
+      "amphur": "วิเศษชัยชาญ",
+      "tambol": "ตลาดใหม่",
+      "zipcode": "14110"
+   },
+   {
+      "location_code": "150701",
+      "province": "อ่างทอง",
+      "amphur": "สามโก้",
+      "tambol": "สามโก้",
+      "zipcode": "14160"
+   },
+   {
+      "location_code": "150702",
+      "province": "อ่างทอง",
+      "amphur": "สามโก้",
+      "tambol": "ราษฎรพัฒนา",
+      "zipcode": "14160"
+   },
+   {
+      "location_code": "150703",
+      "province": "อ่างทอง",
+      "amphur": "สามโก้",
+      "tambol": "อบทม",
+      "zipcode": "14160"
+   },
+   {
+      "location_code": "150704",
+      "province": "อ่างทอง",
+      "amphur": "สามโก้",
+      "tambol": "โพธิ์ม่วงพันธ์",
+      "zipcode": "14160"
+   },
+   {
+      "location_code": "150705",
+      "province": "อ่างทอง",
+      "amphur": "สามโก้",
+      "tambol": "มงคลธรรมนิมิต",
+      "zipcode": "14160"
+   },
+   {
+      "location_code": "160101",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "ทะเลชุบศร",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160102",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "ท่าหิน",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160103",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "กกโก",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160104",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "โก่งธนู",
+      "zipcode": "13240"
+   },
+   {
+      "location_code": "160105",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "เขาพระงาม",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160106",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "เขาสามยอด",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160107",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "โคกกะเทียม",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160108",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "โคกลำพาน",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160109",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "โคกตูม",
+      "zipcode": "15210"
+   },
+   {
+      "location_code": "160110",
+      "province": "ลพบุรี",
+      "amphur": "เมือง���พบุรี",
+      "tambol": "งิ้วราย",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160111",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "ดอนโพธิ์",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160112",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "ตะลุง",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160114",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "ท่าแค",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160115",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "ท่าศาลา",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160116",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "นิคมสร้างตนเอง",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160117",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "บางขันหมาก",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160118",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "บ้านข่อย",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160119",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "ท้ายตลาด",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160120",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "ป่าตาล",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160121",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "พรหมมาสตร์",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160122",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "โพธิ์เก้าต้น",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160123",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "โพธิ์ตรุ",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160124",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "สี่คลอง",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160125",
+      "province": "ลพบุรี",
+      "amphur": "เมืองลพบุรี",
+      "tambol": "ถนนใหญ่",
+      "zipcode": "15000"
+   },
+   {
+      "location_code": "160201",
+      "province": "ลพบุรี",
+      "amphur": "พัฒนานิคม",
+      "tambol": "พัฒนานิคม",
+      "zipcode": "15140"
+   },
+   {
+      "location_code": "160202",
+      "province": "ลพบุรี",
+      "amphur": "พัฒนานิคม",
+      "tambol": "ช่องสาริกา",
+      "zipcode": "15220"
+   },
+   {
+      "location_code": "160203",
+      "province": "ลพบุรี",
+      "amphur": "พัฒนานิคม",
+      "tambol": "มะนาวหวาน",
+      "zipcode": "15140"
+   },
+   {
+      "location_code": "160204",
+      "province": "ลพบุรี",
+      "amphur": "พัฒนานิคม",
+      "tambol": "ดีลัง",
+      "zipcode": "15220"
+   },
+   {
+      "location_code": "160205",
+      "province": "ลพบุรี",
+      "amphur": "พัฒนานิคม",
+      "tambol": "โคกสลุง",
+      "zipcode": "15140"
+   },
+   {
+      "location_code": "160206",
+      "province": "ลพบุรี",
+      "amphur": "พัฒนานิคม",
+      "tambol": "ชอนน้อย",
+      "zipcode": "15140"
+   },
+   {
+      "location_code": "160207",
+      "province": "ลพบุรี",
+      "amphur": "พัฒนานิคม",
+      "tambol": "หนองบัว",
+      "zipcode": "15140"
+   },
+   {
+      "location_code": "160208",
+      "province": "ลพบุรี",
+      "amphur": "พัฒนานิคม",
+      "tambol": "ห้วยขุนราม",
+      "zipcode": "18220"
+   },
+   {
+      "location_code": "160209",
+      "province": "ลพบุรี",
+      "amphur": "พัฒนานิคม",
+      "tambol": "น้ำสุด",
+      "zipcode": "15140"
+   },
+   {
+      "location_code": "160301",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "โคกสำโรง",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160302",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "เกาะแก้ว",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160303",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "ถลุงเหล็ก",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160304",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "หลุมข้าว",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160305",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "ห้วยโป่ง",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160306",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "คลองเกตุ",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160307",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "สะแกราบ",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160308",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "เพนียด",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160309",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "วังเพลิง",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160310",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "ดงมะรุม",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160318",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "วังขอนขว้าง",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160320",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "วังจั่น",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160322",
+      "province": "ลพบุรี",
+      "amphur": "โคกสำโรง",
+      "tambol": "หนองแขม",
+      "zipcode": "15120"
+   },
+   {
+      "location_code": "160401",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "ลำนารายณ์",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160402",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "ชัยนารายณ์",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160403",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "ศิลาทิ���ย์",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160404",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "ห้วยหิน",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160405",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "ม่วงค่อม",
+      "zipcode": "15230"
+   },
+   {
+      "location_code": "160406",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "บัวชุม",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160407",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "ท่าดินดำ",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160408",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "มะกอกหวาน",
+      "zipcode": "15230"
+   },
+   {
+      "location_code": "160409",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "ซับตะเคียน",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160410",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "นาโสม",
+      "zipcode": "15190"
+   },
+   {
+      "location_code": "160411",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "หนองยายโต๊ะ",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160412",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "เกาะรัง",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160414",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "ท่ามะนาว",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160417",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "นิคมลำนารายณ์",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160418",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "ชัยบาดาล",
+      "zipcode": "15230"
+   },
+   {
+      "location_code": "160419",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "บ้านใหม่สามัคคี",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160422",
+      "province": "ลพบุรี",
+      "amphur": "ชัยบาดาล",
+      "tambol": "เขาแหลม",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "160501",
+      "province": "ลพบุรี",
+      "amphur": "ท่าวุ้ง",
+      "tambol": "ท่าวุ้ง",
+      "zipcode": "15150"
+   },
+   {
+      "location_code": "160502",
+      "province": "ลพบุรี",
+      "amphur": "ท่าวุ้ง",
+      "tambol": "บางคู้",
+      "zipcode": "15150"
+   },
+   {
+      "location_code": "160503",
+      "province": "ลพบุรี",
+      "amphur": "ท่าวุ้ง",
+      "tambol": "โพตลาดแก้ว",
+      "zipcode": "15150"
+   },
+   {
+      "location_code": "160504",
+      "province": "ลพบุรี",
+      "amphur": "ท่าวุ้ง",
+      "tambol": "บางลี่",
+      "zipcode": "15150"
+   },
+   {
+      "location_code": "160505",
+      "province": "ลพบุรี",
+      "amphur": "ท่าวุ้ง",
+      "tambol": "บางงา",
+      "zipcode": "15150"
+   },
+   {
+      "location_code": "160506",
+      "province": "ลพบุรี",
+      "amphur": "ท่าวุ้ง",
+      "tambol": "โคกสลุด",
+      "zipcode": "15150"
+   },
+   {
+      "location_code": "160507",
+      "province": "ลพบุรี",
+      "amphur": "ท่าวุ้ง",
+      "tambol": "เขาสมอคอน",
+      "zipcode": "15180"
+   },
+   {
+      "location_code": "160508",
+      "province": "ลพบุรี",
+      "amphur": "ท่าวุ้ง",
+      "tambol": "หัวสำโรง",
+      "zipcode": "15150"
+   },
+   {
+      "location_code": "160509",
+      "province": "ลพบุรี",
+      "amphur": "ท่าวุ้ง",
+      "tambol": "ลาดสาลี่",
+      "zipcode": "15150"
+   },
+   {
+      "location_code": "160510",
+      "province": "ลพบุรี",
+      "amphur": "ท่าวุ้ง",
+      "tambol": "บ้านเบิก",
+      "zipcode": "15150"
+   },
+   {
+      "location_code": "160511",
+      "province": "ลพบุรี",
+      "amphur": "ท่าวุ้ง",
+      "tambol": "มุจลินท์",
+      "zipcode": "15150"
+   },
+   {
+      "location_code": "160601",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "ไผ่ใหญ่",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160602",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "บ้านทราย",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160603",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "บ้านกล้วย",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160604",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "ดงพลับ",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160605",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "บ้านชี",
+      "zipcode": "15180"
+   },
+   {
+      "location_code": "160606",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "พุคา",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160607",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "หินปัก",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160608",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "บางพึ่ง",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160609",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "หนองทรายขาว",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160610",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "บางกะพี้",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160611",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "หนองเต่า",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160612",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "โพนทอง",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160613",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "บางขาม",
+      "zipcode": "15180"
+   },
+   {
+      "location_code": "160614",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "ดอนดึง",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160615",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "ชอนม่วง",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160616",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "หนองกระเบียน",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160617",
+      "province": "ลพบุร���",
+      "amphur": "บ้านหมี่",
+      "tambol": "สายห้วยแก้ว",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160618",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "มหาสอน",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160619",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "บ้านหมี่",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160620",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "เชียงงา",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160621",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "หนองเมือง",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160622",
+      "province": "ลพบุรี",
+      "amphur": "บ้านหมี่",
+      "tambol": "สนามแจง",
+      "zipcode": "15110"
+   },
+   {
+      "location_code": "160701",
+      "province": "ลพบุรี",
+      "amphur": "ท่าหลวง",
+      "tambol": "ท่าหลวง",
+      "zipcode": "15230"
+   },
+   {
+      "location_code": "160702",
+      "province": "ลพบุรี",
+      "amphur": "ท่าหลวง",
+      "tambol": "แก่งผักกูด",
+      "zipcode": "15230"
+   },
+   {
+      "location_code": "160703",
+      "province": "ลพบุรี",
+      "amphur": "ท่าหลวง",
+      "tambol": "ซับจำปา",
+      "zipcode": "15230"
+   },
+   {
+      "location_code": "160704",
+      "province": "ลพบุรี",
+      "amphur": "ท่าหลวง",
+      "tambol": "หนองผักแว่น",
+      "zipcode": "15230"
+   },
+   {
+      "location_code": "160705",
+      "province": "ลพบุรี",
+      "amphur": "ท่าหลวง",
+      "tambol": "ทะเลวังวัด",
+      "zipcode": "15230"
+   },
+   {
+      "location_code": "160706",
+      "province": "ลพบุรี",
+      "amphur": "ท่าหลวง",
+      "tambol": "หัวลำ",
+      "zipcode": "15230"
+   },
+   {
+      "location_code": "160801",
+      "province": "ลพบุรี",
+      "amphur": "สระโบสถ์",
+      "tambol": "สระโบสถ์",
+      "zipcode": "15240"
+   },
+   {
+      "location_code": "160802",
+      "province": "ลพบุรี",
+      "amphur": "สระโบสถ์",
+      "tambol": "มหาโพธิ",
+      "zipcode": "15240"
+   },
+   {
+      "location_code": "160803",
+      "province": "ลพบุรี",
+      "amphur": "สระโบสถ์",
+      "tambol": "ทุ่งท่าช้าง",
+      "zipcode": "15240"
+   },
+   {
+      "location_code": "160804",
+      "province": "ลพบุรี",
+      "amphur": "สระโบสถ์",
+      "tambol": "ห้วยใหญ่",
+      "zipcode": "15240"
+   },
+   {
+      "location_code": "160805",
+      "province": "ลพบุรี",
+      "amphur": "สระโบสถ์",
+      "tambol": "นิยมชัย",
+      "zipcode": "15240"
+   },
+   {
+      "location_code": "160901",
+      "province": "ลพบุรี",
+      "amphur": "โคกเจริญ",
+      "tambol": "โคกเจริญ",
+      "zipcode": "15250"
+   },
+   {
+      "location_code": "160902",
+      "province": "ลพบุรี",
+      "amphur": "โคกเจริญ",
+      "tambol": "ยางราก",
+      "zipcode": "15250"
+   },
+   {
+      "location_code": "160903",
+      "province": "ลพบุรี",
+      "amphur": "โคกเจริญ",
+      "tambol": "หนองมะค่า",
+      "zipcode": "15250"
+   },
+   {
+      "location_code": "160904",
+      "province": "ลพบุรี",
+      "amphur": "โคกเจริญ",
+      "tambol": "วังทอง",
+      "zipcode": "15250"
+   },
+   {
+      "location_code": "160905",
+      "province": "ลพบุรี",
+      "amphur": "โคกเจริญ",
+      "tambol": "โคกแสมสาร",
+      "zipcode": "15250"
+   },
+   {
+      "location_code": "161001",
+      "province": "ลพบุรี",
+      "amphur": "ลำสนธิ",
+      "tambol": "ลำสนธิ",
+      "zipcode": "15190"
+   },
+   {
+      "location_code": "161002",
+      "province": "ลพบุรี",
+      "amphur": "ลำสนธิ",
+      "tambol": "ซับสมบูรณ์",
+      "zipcode": "15190"
+   },
+   {
+      "location_code": "161003",
+      "province": "ลพบุรี",
+      "amphur": "ลำสนธิ",
+      "tambol": "หนองรี",
+      "zipcode": "15190"
+   },
+   {
+      "location_code": "161004",
+      "province": "ลพบุรี",
+      "amphur": "ลำสนธิ",
+      "tambol": "กุดตาเพชร",
+      "zipcode": "15190"
+   },
+   {
+      "location_code": "161005",
+      "province": "ลพบุรี",
+      "amphur": "ลำสนธิ",
+      "tambol": "เขารวก",
+      "zipcode": "15190"
+   },
+   {
+      "location_code": "161006",
+      "province": "ลพบุรี",
+      "amphur": "ลำสนธิ",
+      "tambol": "เขาน้อย",
+      "zipcode": "15130"
+   },
+   {
+      "location_code": "161101",
+      "province": "ลพบุรี",
+      "amphur": "หนองม่วง",
+      "tambol": "หนองม่วง",
+      "zipcode": "15170"
+   },
+   {
+      "location_code": "161102",
+      "province": "ลพบุรี",
+      "amphur": "หนองม่วง",
+      "tambol": "บ่อทอง",
+      "zipcode": "15170"
+   },
+   {
+      "location_code": "161103",
+      "province": "ลพบุรี",
+      "amphur": "หนองม่วง",
+      "tambol": "ดงดินแดง",
+      "zipcode": "15170"
+   },
+   {
+      "location_code": "161104",
+      "province": "ลพบุรี",
+      "amphur": "หนองม่วง",
+      "tambol": "ชอนสมบูรณ์",
+      "zipcode": "15170"
+   },
+   {
+      "location_code": "161105",
+      "province": "ลพบุรี",
+      "amphur": "หนองม่วง",
+      "tambol": "ยางโทน",
+      "zipcode": "15170"
+   },
+   {
+      "location_code": "161106",
+      "province": "ลพบุรี",
+      "amphur": "หนองม่วง",
+      "tambol": "ชอนสารเดช",
+      "zipcode": "15170"
+   },
+   {
+      "location_code": "170101",
+      "province": "สิงห์บุรี",
+      "amphur": "เมืองสิงห์บุรี",
+      "tambol": "บางพุทรา",
+      "zipcode": "16000"
+   },
+   {
+      "location_code": "170102",
+      "province": "สิงห์บุรี",
+      "amphur": "เมืองสิงห์บุรี",
+      "tambol": "บางมัญ",
+      "zipcode": "16000"
+   },
+   {
+      "location_code": "170103",
+      "province": "สิงห์บุรี",
+      "amphur": "เมืองสิงห์บุรี",
+      "tambol": "โพกรวม",
+      "zipcode": "16000"
+   },
+   {
+      "location_code": "170104",
+      "province": "สิงห์บุรี",
+      "amphur": "เมืองสิงห์บุรี",
+      "tambol": "ม่วงหมู่",
+      "zipcode": "16000"
+   },
+   {
+      "location_code": "170105",
+      "province": "สิงห์บุรี",
+      "amphur": "เมืองสิงห์บุรี",
+      "tambol": "หัวไผ่",
+      "zipcode": "16000"
+   },
+   {
+      "location_code": "170106",
+      "province": "สิงห์บุรี",
+      "amphur": "เมืองสิงห์บุรี",
+      "tambol": "ต้นโพธิ์",
+      "zipcode": "16000"
+   },
+   {
+      "location_code": "170107",
+      "province": "สิงห์บุรี",
+      "amphur": "เมืองสิงห์บุรี",
+      "tambol": "จักรสีห์",
+      "zipcode": "16000"
+   },
+   {
+      "location_code": "170108",
+      "province": "สิงห์บุรี",
+      "amphur": "เมืองสิงห์บุรี",
+      "tambol": "บางกระบือ",
+      "zipcode": "16000"
+   },
+   {
+      "location_code": "170201",
+      "province": "สิงห์บุรี",
+      "amphur": "บางระจัน",
+      "tambol": "สิงห์",
+      "zipcode": "16130"
+   },
+   {
+      "location_code": "170202",
+      "province": "สิงห์บุรี",
+      "amphur": "บางระจัน",
+      "tambol": "ไม้ดัด",
+      "zipcode": "16130"
+   },
+   {
+      "location_code": "170203",
+      "province": "สิงห์บุรี",
+      "amphur": "บางระจัน",
+      "tambol": "เชิงกลัด",
+      "zipcode": "16130"
+   },
+   {
+      "location_code": "170204",
+      "province": "สิงห์บุรี",
+      "amphur": "บางระจัน",
+      "tambol": "โพชนไก่",
+      "zipcode": "16130"
+   },
+   {
+      "location_code": "170205",
+      "province": "สิงห์บุรี",
+      "amphur": "บางระจัน",
+      "tambol": "แม่ลา",
+      "zipcode": "16130"
+   },
+   {
+      "location_code": "170206",
+      "province": "สิงห์บุรี",
+      "amphur": "บางระจัน",
+      "tambol": "บ้านจ่า",
+      "zipcode": "16130"
+   },
+   {
+      "location_code": "170207",
+      "province": "สิงห์บุรี",
+      "amphur": "บางระจัน",
+      "tambol": "พักทัน",
+      "zipcode": "16130"
+   },
+   {
+      "location_code": "170208",
+      "province": "สิงห์บุรี",
+      "amphur": "บางระจัน",
+      "tambol": "สระแจง",
+      "zipcode": "16130"
+   },
+   {
+      "location_code": "170301",
+      "province": "สิงห์บุรี",
+      "amphur": "ค่ายบางระจัน",
+      "tambol": "โพทะเล",
+      "zipcode": "16150"
+   },
+   {
+      "location_code": "170302",
+      "province": "สิงห์บุรี",
+      "amphur": "ค่ายบางระจัน",
+      "tambol": "บางระจัน",
+      "zipcode": "16150"
+   },
+   {
+      "location_code": "170303",
+      "province": "สิงห์บุรี",
+      "amphur": "ค่ายบางระจัน",
+      "tambol": "โพสังโฆ",
+      "zipcode": "16150"
+   },
+   {
+      "location_code": "170304",
+      "province": "สิงห์บุรี",
+      "amphur": "ค่ายบางระจัน",
+      "tambol": "ท่าข้าม",
+      "zipcode": "16150"
+   },
+   {
+      "location_code": "170305",
+      "province": "สิงห์บุรี",
+      "amphur": "ค่ายบางระจัน",
+      "tambol": "คอทราย",
+      "zipcode": "16150"
+   },
+   {
+      "location_code": "170306",
+      "province": "สิงห์บุรี",
+      "amphur": "ค่ายบางระจัน",
+      "tambol": "หนองกระทุ่ม",
+      "zipcode": "16150"
+   },
+   {
+      "location_code": "170401",
+      "province": "สิงห์บุรี",
+      "amphur": "พรหมบุรี",
+      "tambol": "พระงาม",
+      "zipcode": "16120"
+   },
+   {
+      "location_code": "170402",
+      "province": "สิงห์บุรี",
+      "amphur": "พรหมบุรี",
+      "tambol": "พรหมบุรี",
+      "zipcode": "16160"
+   },
+   {
+      "location_code": "170403",
+      "province": "สิงห์บุรี",
+      "amphur": "พรหมบุรี",
+      "tambol": "บางน้ำเชี่ยว",
+      "zipcode": "16120"
+   },
+   {
+      "location_code": "170404",
+      "province": "สิงห์บุรี",
+      "amphur": "พรหมบุรี",
+      "tambol": "บ้านหม้อ",
+      "zipcode": "16120"
+   },
+   {
+      "location_code": "170405",
+      "province": "สิงห์บุรี",
+      "amphur": "พรหมบุรี",
+      "tambol": "บ้านแป้ง",
+      "zipcode": "16120"
+   },
+   {
+      "location_code": "170406",
+      "province": "สิงห์บุรี",
+      "amphur": "พรหมบุรี",
+      "tambol": "หัวป่า",
+      "zipcode": "16120"
+   },
+   {
+      "location_code": "170407",
+      "province": "สิงห์บุรี",
+      "amphur": "พรหมบุรี",
+      "tambol": "โรงช้าง",
+      "zipcode": "16120"
+   },
+   {
+      "location_code": "170501",
+      "province": "สิงห์บุรี",
+      "amphur": "ท่าช้าง",
+      "tambol": "ถอนสมอ",
+      "zipcode": "16140"
+   },
+   {
+      "location_code": "170502",
+      "province": "สิงห์บุรี",
+      "amphur": "ท่าช้าง",
+      "tambol": "โพประจักษ์",
+      "zipcode": "16140"
+   },
+   {
+      "location_code": "170503",
+      "province": "สิงห์บุรี",
+      "amphur": "ท่าช้าง",
+      "tambol": "วิหารขาว",
+      "zipcode": "16140"
+   },
+   {
+      "location_code": "170504",
+      "province": "สิงห์บุรี",
+      "amphur": "ท่าช้าง",
+      "tambol": "พิกุลทอง",
+      "zipcode": "16140"
+   },
+   {
+      "location_code": "170601",
+      "province": "สิงห์บุรี",
+      "amphur": "อินทร์บุรี",
+      "tambol": "อินทร์บุรี",
+      "zipcode": "16110"
+   },
+   {
+      "location_code": "170602",
+      "province": "สิงห์บุรี",
+      "amphur": "อินทร์บุรี",
+      "tambol": "ประศุก",
+      "zipcode": "16110"
+   },
+   {
+      "location_code": "170603",
+      "province": "สิงห์บุรี",
+      "amphur": "อินทร์บุรี",
+      "tambol": "ทับยา",
+      "zipcode": "16110"
+   },
+   {
+      "location_code": "170604",
+      "province": "สิงห์บุรี",
+      "amphur": "อินทร์บุรี",
+      "tambol": "งิ้วราย",
+      "zipcode": "16110"
+   },
+   {
+      "location_code": "170605",
+      "province": "สิงห์บุรี",
+      "amphur": "อินทร์บุรี",
+      "tambol": "ชีน้ำร้าย",
+      "zipcode": "16110"
+   },
+   {
+      "location_code": "170606",
+      "province": "สิงห์บุรี",
+      "amphur": "อินทร์บุรี",
+      "tambol": "ท่างาม",
+      "zipcode": "16110"
+   },
+   {
+      "location_code": "170607",
+      "province": "สิงห์บุรี",
+      "amphur": "อินทร์บุรี",
+      "tambol": "น้ำตาล",
+      "zipcode": "16110"
+   },
+   {
+      "location_code": "170608",
+      "province": "สิงห์บุรี",
+      "amphur": "อินทร์บุรี",
+      "tambol": "ทองเอน",
+      "zipcode": "16110"
+   },
+   {
+      "location_code": "170609",
+      "province": "สิงห์บุรี",
+      "amphur": "อินทร์บุรี",
+      "tambol": "ห้วยชัน",
+      "zipcode": "16110"
+   },
+   {
+      "location_code": "170610",
+      "province": "สิงห์บุรี",
+      "amphur": "อินทร์บุรี",
+      "tambol": "โพธิ์ชัย",
+      "zipcode": "16110"
+   },
+   {
+      "location_code": "180101",
+      "province": "ชัยนาท",
+      "amphur": "เมืองชัยนาท",
+      "tambol": "ในเมือง",
+      "zipcode": "17000"
+   },
+   {
+      "location_code": "180102",
+      "province": "ชัยนาท",
+      "amphur": "เมืองชัยนาท",
+      "tambol": "บ้านกล้วย",
+      "zipcode": "17000"
+   },
+   {
+      "location_code": "180103",
+      "province": "ชัยนาท",
+      "amphur": "เมืองชัยนาท",
+      "tambol": "ท่าชัย",
+      "zipcode": "17000"
+   },
+   {
+      "location_code": "180104",
+      "province": "ชัยนาท",
+      "amphur": "เมืองชัยนาท",
+      "tambol": "ชัยนาท",
+      "zipcode": "17000"
+   },
+   {
+      "location_code": "180105",
+      "province": "ชัยนาท",
+      "amphur": "เมืองชัยนาท",
+      "tambol": "เขาท่าพระ",
+      "zipcode": "17000"
+   },
+   {
+      "location_code": "180106",
+      "province": "ชัยนาท",
+      "amphur": "เมืองชัยนาท",
+      "tambol": "หาดท่าเสา",
+      "zipcode": "17000"
+   },
+   {
+      "location_code": "180107",
+      "province": "ชัยนาท",
+      "amphur": "เมืองชัยนาท",
+      "tambol": "ธรรมามูล",
+      "zipcode": "17000"
+   },
+   {
+      "location_code": "180108",
+      "province": "ชัยนาท",
+      "amphur": "เมืองชัยนาท",
+      "tambol": "เสือโฮก",
+      "zipcode": "17000"
+   },
+   {
+      "location_code": "180109",
+      "province": "ชัยนาท",
+      "amphur": "เมืองชัยนาท",
+      "tambol": "นางลือ",
+      "zipcode": "17000"
+   },
+   {
+      "location_code": "180201",
+      "province": "ชัยนาท",
+      "amphur": "มโนรมย์",
+      "tambol": "คุ้งสำเภา",
+      "zipcode": "17110"
+   },
+   {
+      "location_code": "180202",
+      "province": "ชัยนาท",
+      "amphur": "มโนรมย์",
+      "tambol": "วัดโคก",
+      "zipcode": "17110"
+   },
+   {
+      "location_code": "180203",
+      "province": "ชัยนาท",
+      "amphur": "มโนรมย์",
+      "tambol": "ศิลาดาน",
+      "zipcode": "17110"
+   },
+   {
+      "location_code": "180204",
+      "province": "ชัยนาท",
+      "amphur": "มโนรมย์",
+      "tambol": "ท่าฉนวน",
+      "zipcode": "17110"
+   },
+   {
+      "location_code": "180205",
+      "province": "ชัยนาท",
+      "amphur": "มโนรมย์",
+      "tambol": "หางน้ำสาคร",
+      "zipcode": "17170"
+   },
+   {
+      "location_code": "180206",
+      "province": "ชัยนาท",
+      "amphur": "มโนรมย์",
+      "tambol": "ไร่พัฒนา",
+      "zipcode": "17170"
+   },
+   {
+      "location_code": "180207",
+      "province": "ชัยนาท",
+      "amphur": "มโนรมย์",
+      "tambol": "อู่ตะเภา",
+      "zipcode": "17170"
+   },
+   {
+      "location_code": "180301",
+      "province": "ชัยนาท",
+      "amphur": "วัดสิงห์",
+      "tambol": "วัดสิงห์",
+      "zipcode": "17120"
+   },
+   {
+      "location_code": "180302",
+      "province": "ชัยนาท",
+      "amphur": "วัดสิงห์",
+      "tambol": "มะขามเฒ่า",
+      "zipcode": "17120"
+   },
+   {
+      "location_code": "180303",
+      "province": "ชัยนาท",
+      "amphur": "วัดสิงห์",
+      "tambol": "หนองน้อย",
+      "zipcode": "17120"
+   },
+   {
+      "location_code": "180304",
+      "province": "ชัยนาท",
+      "amphur": "วัดสิงห์",
+      "tambol": "หนองบัว",
+      "zipcode": "17120"
+   },
+   {
+      "location_code": "180306",
+      "province": "ชัยนาท",
+      "amphur": "วัดสิงห์",
+      "tambol": "หนองขุ่น",
+      "zipcode": "17120"
+   },
+   {
+      "location_code": "180307",
+      "province": "ชัยนาท",
+      "amphur": "วัดสิงห์",
+      "tambol": "บ่อแร่",
+      "zipcode": "17120"
+   },
+   {
+      "location_code": "180311",
+      "province": "ชัยนาท",
+      "amphur": "วัดสิงห์",
+      "tambol": "วังหมัน",
+      "zipcode": "17120"
+   },
+   {
+      "location_code": "180401",
+      "province": "ชัยนาท",
+      "amphur": "สรรพยา",
+      "tambol": "สรรพยา",
+      "zipcode": "17150"
+   },
+   {
+      "location_code": "180402",
+      "province": "ชัยนาท",
+      "amphur": "สรรพยา",
+      "tambol": "ตลุก",
+      "zipcode": "17150"
+   },
+   {
+      "location_code": "180403",
+      "province": "ชัยนาท",
+      "amphur": "สรรพยา",
+      "tambol": "เขาแก้ว",
+      "zipcode": "17150"
+   },
+   {
+      "location_code": "180404",
+      "province": "ชัยนาท",
+      "amphur": "สรรพยา",
+      "tambol": "โพนางดำตก",
+      "zipcode": "17150"
+   },
+   {
+      "location_code": "180405",
+      "province": "ชัยนาท",
+      "amphur": "สรรพยา",
+      "tambol": "โพนางดำออก",
+      "zipcode": "17150"
+   },
+   {
+      "location_code": "180406",
+      "province": "ชัยนาท",
+      "amphur": "สรรพยา",
+      "tambol": "บางหลวง",
+      "zipcode": "17150"
+   },
+   {
+      "location_code": "180407",
+      "province": "ชัยนาท",
+      "amphur": "สรรพยา",
+      "tambol": "หาดอาษา",
+      "zipcode": "17150"
+   },
+   {
+      "location_code": "180501",
+      "province": "ชัยนาท",
+      "amphur": "สรรคบุรี",
+      "tambol": "แพรกศรีราชา",
+      "zipcode": "17140"
+   },
+   {
+      "location_code": "180502",
+      "province": "ชัยนาท",
+      "amphur": "สรรคบุรี",
+      "tambol": "เที่ยงแท้",
+      "zipcode": "17140"
+   },
+   {
+      "location_code": "180503",
+      "province": "ชัยนาท",
+      "amphur": "สรรคบุรี",
+      "tambol": "ห้วยกรด",
+      "zipcode": "17140"
+   },
+   {
+      "location_code": "180504",
+      "province": "ชัยนาท",
+      "amphur": "สรรคบุรี",
+      "tambol": "โพงาม",
+      "zipcode": "17140"
+   },
+   {
+      "location_code": "180505",
+      "province": "ชัยนาท",
+      "amphur": "สรรคบุรี",
+      "tambol": "บางขุด",
+      "zipcode": "17140"
+   },
+   {
+      "location_code": "180506",
+      "province": "ชัยนาท",
+      "amphur": "สรรคบุรี",
+      "tambol": "ดงคอน",
+      "zipcode": "17140"
+   },
+   {
+      "location_code": "180507",
+      "province": "ชัยนาท",
+      "amphur": "สรรคบุรี",
+      "tambol": "ดอนกำ",
+      "zipcode": "17140"
+   },
+   {
+      "location_code": "180508",
+      "province": "ชัยนาท",
+      "amphur": "สรรคบุรี",
+      "tambol": "ห้วยกรดพัฒนา",
+      "zipcode": "17140"
+   },
+   {
+      "location_code": "180601",
+      "province": "ชัยนาท",
+      "amphur": "หันคา",
+      "tambol": "หันคา",
+      "zipcode": "17130"
+   },
+   {
+      "location_code": "180602",
+      "province": "ชัยนาท",
+      "amphur": "หันคา",
+      "tambol": "บ้านเชี่ยน",
+      "zipcode": "17130"
+   },
+   {
+      "location_code": "180605",
+      "province": "ชัยนาท",
+      "amphur": "หันคา",
+      "tambol": "ไพรนกยูง",
+      "zipcode": "17130"
+   },
+   {
+      "location_code": "180606",
+      "province": "ชัยนาท",
+      "amphur": "หันคา",
+      "tambol": "หนองแซง",
+      "zipcode": "17160"
+   },
+   {
+      "location_code": "180607",
+      "province": "ชัยนาท",
+      "amphur": "หันคา",
+      "tambol": "ห้วยงู",
+      "zipcode": "17160"
+   },
+   {
+      "location_code": "180608",
+      "province": "ชัยนาท",
+      "amphur": "หันคา",
+      "tambol": "วังไก่เถื่อน",
+      "zipcode": "17130"
+   },
+   {
+      "location_code": "180609",
+      "province": "ชัยนาท",
+      "amphur": "หันคา",
+      "tambol": "เด่นใหญ่",
+      "zipcode": "17130"
+   },
+   {
+      "location_code": "180611",
+      "province": "ชัยนาท",
+      "amphur": "หันคา",
+      "tambol": "สามง่ามท่าโบสถ์",
+      "zipcode": "17160"
+   },
+   {
+      "location_code": "180701",
+      "province": "ชัยนาท",
+      "amphur": "หนองมะโมง",
+      "tambol": "หนองมะโมง",
+      "zipcode": "17120"
+   },
+   {
+      "location_code": "180702",
+      "province": "ชัยนาท",
+      "amphur": "หนองมะโมง",
+      "tambol": "วังตะเคียน",
+      "zipcode": "17120"
+   },
+   {
+      "location_code": "180703",
+      "province": "ชัยนาท",
+      "amphur": "หนองมะโมง",
+      "tambol": "สะพานหิน",
+      "zipcode": "17120"
+   },
+   {
+      "location_code": "180704",
+      "province": "ชัยนาท",
+      "amphur": "หนองมะโมง",
+      "tambol": "กุดจอก",
+      "zipcode": "17120"
+   },
+   {
+      "location_code": "180801",
+      "province": "ชัยนาท",
+      "amphur": "เนินขาม",
+      "tambol": "เนินขาม",
+      "zipcode": "17130"
+   },
+   {
+      "location_code": "180802",
+      "province": "ชัยนาท",
+      "amphur": "เนินขาม",
+      "tambol": "กะบกเตี้ย",
+      "zipcode": "17130"
+   },
+   {
+      "location_code": "180803",
+      "province": "ชัยนาท",
+      "amphur": "เนินขาม",
+      "tambol": "สุขเดือนห้า",
+      "zipcode": "17130"
+   },
+   {
+      "location_code": "190101",
+      "province": "สระบุรี",
+      "amphur": "เมืองสระบุรี",
+      "tambol": "ปากเพรียว",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "190105",
+      "province": "สระบุรี",
+      "amphur": "เมืองสระบุรี",
+      "tambol": "ดาวเรือง",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "190106",
+      "province": "สระบุรี",
+      "amphur": "เมืองสระบุรี",
+      "tambol": "นาโฉง",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "190107",
+      "province": "สระบุรี",
+      "amphur": "เมืองสระบุรี",
+      "tambol": "โคกสว่าง",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "190108",
+      "province": "สระบุรี",
+      "amphur": "เมืองสระบุรี",
+      "tambol": "หนองโน",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "190109",
+      "province": "สระบุรี",
+      "amphur": "เมืองสระบุรี",
+      "tambol": "หนองยาว",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "190110",
+      "province": "สระบุรี",
+      "amphur": "เมืองสระบุรี",
+      "tambol": "ปากข้าวสาร",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "190111",
+      "province": "สระบุรี",
+      "amphur": "เมืองสระบุรี",
+      "tambol": "หนองปลาไหล",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "190112",
+      "province": "สระบุรี",
+      "amphur": "เมืองสระบุรี",
+      "tambol": "กุดนกเปล้า",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "190113",
+      "province": "สระบุรี",
+      "amphur": "เมืองสระบุรี",
+      "tambol": "ตลิ่งชัน",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "190114",
+      "province": "สระบุรี",
+      "amphur": "เมืองสระบุรี",
+      "tambol": "ตะกุด",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "190201",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "แก่งคอย",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190202",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "ทับกวาง",
+      "zipcode": "18260"
+   },
+   {
+      "location_code": "190203",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "ตาลเดี่ยว",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190204",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "ห้วยแห้ง",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190205",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "ท่าคล้อ",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190206",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "หินซ้อน",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190207",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "บ้านธาตุ",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190208",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "บ้านป่า",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190209",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "ท่าตูม",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190210",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "ชะอม",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190211",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "สองคอน",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190212",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "เตาปูน",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190213",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "ชำผักแพว",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190215",
+      "province": "สระบุรี",
+      "amphur": "แก่งคอย",
+      "tambol": "ท่ามะปราง",
+      "zipcode": "18110"
+   },
+   {
+      "location_code": "190301",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "หนองแค",
+      "zipcode": "18140"
+   },
+   {
+      "location_code": "190302",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "กุ่มหัก",
+      "zipcode": "18140"
+   },
+   {
+      "location_code": "190303",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "คชสิทธิ์",
+      "zipcode": "18250"
+   },
+   {
+      "location_code": "190304",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "โคกตูม",
+      "zipcode": "18250"
+   },
+   {
+      "location_code": "190305",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "โคกแย้",
+      "zipcode": "18230"
+   },
+   {
+      "location_code": "190306",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "บัวลอย",
+      "zipcode": "18230"
+   },
+   {
+      "location_code": "190307",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "ไผ่ต่ำ",
+      "zipcode": "18140"
+   },
+   {
+      "location_code": "190308",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "โพนทอง",
+      "zipcode": "18250"
+   },
+   {
+      "location_code": "190309",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "ห้วยขมิ้น",
+      "zipcode": "18230"
+   },
+   {
+      "location_code": "190310",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "ห้วยทราย",
+      "zipcode": "18230"
+   },
+   {
+      "location_code": "190311",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "หนองไข่น้ำ",
+      "zipcode": "18140"
+   },
+   {
+      "location_code": "190312",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "หนองแขม",
+      "zipcode": "18140"
+   },
+   {
+      "location_code": "190313",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "หนองจิก",
+      "zipcode": "18230"
+   },
+   {
+      "location_code": "190314",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "หนองจรเข้",
+      "zipcode": "18140"
+   },
+   {
+      "location_code": "190315",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "หนองนาก",
+      "zipcode": "18230"
+   },
+   {
+      "location_code": "190316",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "หนองปลาหมอ",
+      "zipcode": "18140"
+   },
+   {
+      "location_code": "190317",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "หนองปลิง",
+      "zipcode": "18140"
+   },
+   {
+      "location_code": "190318",
+      "province": "สระบุรี",
+      "amphur": "หนองแค",
+      "tambol": "หนองโรง",
+      "zipcode": "18140"
+   },
+   {
+      "location_code": "190401",
+      "province": "สระบุรี",
+      "amphur": "วิหารแดง",
+      "tambol": "หนองหมู",
+      "zipcode": "18150"
+   },
+   {
+      "location_code": "190402",
+      "province": "สระบุรี",
+      "amphur": "วิหารแดง",
+      "tambol": "บ้านลำ",
+      "zipcode": "18150"
+   },
+   {
+      "location_code": "190403",
+      "province": "สระบุรี",
+      "amphur": "วิหารแดง",
+      "tambol": "คลองเรือ",
+      "zipcode": "18150"
+   },
+   {
+      "location_code": "190404",
+      "province": "สระบุรี",
+      "amphur": "วิหารแดง",
+      "tambol": "วิหารแดง",
+      "zipcode": "18150"
+   },
+   {
+      "location_code": "190405",
+      "province": "สระบุรี",
+      "amphur": "วิหารแดง",
+      "tambol": "หนองสรวง",
+      "zipcode": "18150"
+   },
+   {
+      "location_code": "190406",
+      "province": "สระบุรี",
+      "amphur": "วิหารแดง",
+      "tambol": "เจริญธรรม",
+      "zipcode": "18150"
+   },
+   {
+      "location_code": "190501",
+      "province": "สระบุรี",
+      "amphur": "หนองแซง",
+      "tambol": "หนองแซง",
+      "zipcode": "18170"
+   },
+   {
+      "location_code": "190502",
+      "province": "สระบุรี",
+      "amphur": "หนองแซง",
+      "tambol": "หนองควายโซ",
+      "zipcode": "18170"
+   },
+   {
+      "location_code": "190503",
+      "province": "สระบุรี",
+      "amphur": "หนองแซง",
+      "tambol": "หนองหัวโพ",
+      "zipcode": "18170"
+   },
+   {
+      "location_code": "190504",
+      "province": "สระบุรี",
+      "amphur": "หนองแซง",
+      "tambol": "หนองสีดา",
+      "zipcode": "18170"
+   },
+   {
+      "location_code": "190505",
+      "province": "สระบุรี",
+      "amphur": "หนองแซง",
+      "tambol": "หนองกบ",
+      "zipcode": "18170"
+   },
+   {
+      "location_code": "190506",
+      "province": "สระบุรี",
+      "amphur": "หนองแซง",
+      "tambol": "ไก่เส่า",
+      "zipcode": "18170"
+   },
+   {
+      "location_code": "190507",
+      "province": "สระบุรี",
+      "amphur": "หนองแซง",
+      "tambol": "โคกสะอาด",
+      "zipcode": "18170"
+   },
+   {
+      "location_code": "190508",
+      "province": "สระบุรี",
+      "amphur": "หนองแซง",
+      "tambol": "ม่วงหวาน",
+      "zipcode": "18170"
+   },
+   {
+      "location_code": "190509",
+      "province": "สระบุรี",
+      "amphur": "หนองแซง",
+      "tambol": "เขาดิน",
+      "zipcode": "18170"
+   },
+   {
+      "location_code": "190601",
+      "province": "สระบุรี",
+      "amphur": "บ้านหมอ",
+      "tambol": "บ้านหมอ",
+      "zipcode": "18130"
+   },
+   {
+      "location_code": "190602",
+      "province": "สระบุรี",
+      "amphur": "บ้านหมอ",
+      "tambol": "บางโขมด",
+      "zipcode": "18130"
+   },
+   {
+      "location_code": "190603",
+      "province": "สระบุรี",
+      "amphur": "บ้านหมอ",
+      "tambol": "สร่างโศก",
+      "zipcode": "18130"
+   },
+   {
+      "location_code": "190604",
+      "province": "สระบุรี",
+      "amphur": "บ้านหมอ",
+      "tambol": "ตลาดน้อย",
+      "zipcode": "18130"
+   },
+   {
+      "location_code": "190605",
+      "province": "สระบุรี",
+      "amphur": "บ้านหมอ",
+      "tambol": "หรเทพ",
+      "zipcode": "18130"
+   },
+   {
+      "location_code": "190606",
+      "province": "สระบุรี",
+      "amphur": "บ้านหมอ",
+      "tambol": "โคกใหญ่",
+      "zipcode": "18130"
+   },
+   {
+      "location_code": "190607",
+      "province": "สระบุรี",
+      "amphur": "บ้านหมอ",
+      "tambol": "ไผ่ขวาง",
+      "zipcode": "18130"
+   },
+   {
+      "location_code": "190608",
+      "province": "สระบุรี",
+      "amphur": "บ้านหมอ",
+      "tambol": "บ้านครัว",
+      "zipcode": "18270"
+   },
+   {
+      "location_code": "190609",
+      "province": "สระบุรี",
+      "amphur": "บ้านหมอ",
+      "tambol": "หนองบัว",
+      "zipcode": "18130"
+   },
+   {
+      "location_code": "190701",
+      "province": "สระบุรี",
+      "amphur": "ดอนพุด",
+      "tambol": "ดอนพุด",
+      "zipcode": "18210"
+   },
+   {
+      "location_code": "190702",
+      "province": "สระบุรี",
+      "amphur": "ดอนพุด",
+      "tambol": "ไผ่หลิ่ว",
+      "zipcode": "18210"
+   },
+   {
+      "location_code": "190703",
+      "province": "สระบุรี",
+      "amphur": "ดอนพุด",
+      "tambol": "บ้านหลวง",
+      "zipcode": "18210"
+   },
+   {
+      "location_code": "190704",
+      "province": "สระบุรี",
+      "amphur": "ดอนพุด",
+      "tambol": "ดงตะงาว",
+      "zipcode": "18210"
+   },
+   {
+      "location_code": "190801",
+      "province": "สระบุรี",
+      "amphur": "หนองโดน",
+      "tambol": "หนองโดน",
+      "zipcode": "18190"
+   },
+   {
+      "location_code": "190802",
+      "province": "สระบุรี",
+      "amphur": "หนองโดน",
+      "tambol": "บ้านกลับ",
+      "zipcode": "18190"
+   },
+   {
+      "location_code": "190803",
+      "province": "สระบุรี",
+      "amphur": "หนองโดน",
+      "tambol": "ดอนทอง",
+      "zipcode": "18190"
+   },
+   {
+      "location_code": "190804",
+      "province": "สระบุรี",
+      "amphur": "หนองโดน",
+      "tambol": "บ้านโปร่ง",
+      "zipcode": "18190"
+   },
+   {
+      "location_code": "190901",
+      "province": "สระบุรี",
+      "amphur": "พระพุทธบาท",
+      "tambol": "พระพุทธบาท",
+      "zipcode": "18120"
+   },
+   {
+      "location_code": "190902",
+      "province": "สระบุรี",
+      "amphur": "พระพุทธบาท",
+      "tambol": "ขุนโขลน",
+      "zipcode": "18120"
+   },
+   {
+      "location_code": "190903",
+      "province": "สระบุรี",
+      "amphur": "พระพุทธบาท",
+      "tambol": "ธารเกษม",
+      "zipcode": "18120"
+   },
+   {
+      "location_code": "190904",
+      "province": "สระบุรี",
+      "amphur": "พระพุทธบาท",
+      "tambol": "นายาว",
+      "zipcode": "18120"
+   },
+   {
+      "location_code": "190905",
+      "province": "สระบุรี",
+      "amphur": "พระพุทธบาท",
+      "tambol": "พุคำจาน",
+      "zipcode": "18120"
+   },
+   {
+      "location_code": "190906",
+      "province": "สระบุรี",
+      "amphur": "พระพุทธบาท",
+      "tambol": "เขาวง",
+      "zipcode": "18120"
+   },
+   {
+      "location_code": "190907",
+      "province": "สระบุรี",
+      "amphur": "พระพุทธบาท",
+      "tambol": "ห้วยป่าหวาย",
+      "zipcode": "18120"
+   },
+   {
+      "location_code": "190908",
+      "province": "สระบุรี",
+      "amphur": "พระพุทธบาท",
+      "tambol": "พุกร่าง",
+      "zipcode": "18120"
+   },
+   {
+      "location_code": "190909",
+      "province": "สระบุรี",
+      "amphur": "พระพุทธบาท",
+      "tambol": "หนองแก",
+      "zipcode": "18120"
+   },
+   {
+      "location_code": "191001",
+      "province": "สระบุรี",
+      "amphur": "เสาไห้",
+      "tambol": "เสาไห้",
+      "zipcode": "18160"
+   },
+   {
+      "location_code": "191002",
+      "province": "สระบุรี",
+      "amphur": "เสาไห้",
+      "tambol": "บ้านยาง",
+      "zipcode": "18160"
+   },
+   {
+      "location_code": "191003",
+      "province": "สระบุรี",
+      "amphur": "เสาไห้",
+      "tambol": "หัวปลวก",
+      "zipcode": "18160"
+   },
+   {
+      "location_code": "191004",
+      "province": "สระบุรี",
+      "amphur": "เสาไห้",
+      "tambol": "งิ้วงาม",
+      "zipcode": "18160"
+   },
+   {
+      "location_code": "191005",
+      "province": "สระบุรี",
+      "amphur": "เสาไห้",
+      "tambol": "ศาลารีไทย",
+      "zipcode": "18160"
+   },
+   {
+      "location_code": "191006",
+      "province": "สระบุรี",
+      "amphur": "เสาไห้",
+      "tambol": "ต้นตาล",
+      "zipcode": "18160"
+   },
+   {
+      "location_code": "191007",
+      "province": "สระบุรี",
+      "amphur": "เสาไห้",
+      "tambol": "ท่าช้าง",
+      "zipcode": "18160"
+   },
+   {
+      "location_code": "191008",
+      "province": "สระบุรี",
+      "amphur": "เสาไห้",
+      "tambol": "พระยาทด",
+      "zipcode": "18160"
+   },
+   {
+      "location_code": "191009",
+      "province": "สระบุรี",
+      "amphur": "เสาไห้",
+      "tambol": "ม่วงงาม",
+      "zipcode": "18160"
+   },
+   {
+      "location_code": "191010",
+      "province": "สระบุรี",
+      "amphur": "เสาไห้",
+      "tambol": "เริงราง",
+      "zipcode": "18160"
+   },
+   {
+      "location_code": "191011",
+      "province": "สระบุรี",
+      "amphur": "เสาไห้",
+      "tambol": "เมืองเก่า",
+      "zipcode": "18160"
+   },
+   {
+      "location_code": "191012",
+      "province": "สระบุรี",
+      "amphur": "เสาไห้",
+      "tambol": "สวนดอกไม้",
+      "zipcode": "18160"
+   },
+   {
+      "location_code": "191101",
+      "province": "สระบุรี",
+      "amphur": "มวกเหล็ก",
+      "tambol": "มวกเหล็ก",
+      "zipcode": "18180"
+   },
+   {
+      "location_code": "191102",
+      "province": "สระบุรี",
+      "amphur": "มวกเหล็ก",
+      "tambol": "มิตรภาพ",
+      "zipcode": "18180"
+   },
+   {
+      "location_code": "191104",
+      "province": "สระบุรี",
+      "amphur": "มวกเหล็ก",
+      "tambol": "หนองย่างเสือ",
+      "zipcode": "18180"
+   },
+   {
+      "location_code": "191105",
+      "province": "สระบุรี",
+      "amphur": "มวกเหล็ก",
+      "tambol": "ลำสมพุง",
+      "zipcode": "18180"
+   },
+   {
+      "location_code": "191107",
+      "province": "สระบุรี",
+      "amphur": "มวกเหล็ก",
+      "tambol": "ลำพญากลาง",
+      "zipcode": "18180"
+   },
+   {
+      "location_code": "191109",
+      "province": "สระบุรี",
+      "amphur": "มวกเหล็ก",
+      "tambol": "ซับสนุ่น",
+      "zipcode": "18220"
+   },
+   {
+      "location_code": "191201",
+      "province": "สระบุรี",
+      "amphur": "วังม่วง",
+      "tambol": "แสลงพัน",
+      "zipcode": "18220"
+   },
+   {
+      "location_code": "191202",
+      "province": "สระบุรี",
+      "amphur": "วังม่วง",
+      "tambol": "คำพราน",
+      "zipcode": "18220"
+   },
+   {
+      "location_code": "191203",
+      "province": "สระบุรี",
+      "amphur": "วังม่วง",
+      "tambol": "วังม่วง",
+      "zipcode": "18220"
+   },
+   {
+      "location_code": "191301",
+      "province": "สระบุรี",
+      "amphur": "เฉลิมพระเกียรติ",
+      "tambol": "เขาดินพัฒนา",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "191302",
+      "province": "สระบุรี",
+      "amphur": "เฉลิมพระเกียรติ",
+      "tambol": "บ้านแก้ง",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "191303",
+      "province": "สระบุรี",
+      "amphur": "เฉลิมพระเกียรติ",
+      "tambol": "ผึ้งรวง",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "191304",
+      "province": "สระบุรี",
+      "amphur": "เฉลิมพระเกียรติ",
+      "tambol": "พุแค",
+      "zipcode": "18240"
+   },
+   {
+      "location_code": "191305",
+      "province": "สระบุรี",
+      "amphur": "เฉลิมพระเกียรติ",
+      "tambol": "ห้วยบง",
+      "zipcode": "18000"
+   },
+   {
+      "location_code": "191306",
+      "province": "สระบุรี",
+      "amphur": "เฉลิมพระเกียรติ",
+      "tambol": "หน้าพระลาน",
+      "zipcode": "18240"
+   },
+   {
+      "location_code": "200101",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "บางปลาสร้อย",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200102",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "มะขามหย่ง",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200103",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "บ้านโขด",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200104",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "แสนสุข",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200105",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "บ้านสวน",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200106",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "หนองรี",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200107",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "นาป่า",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200108",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "หนองข้างคอก",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200109",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "ดอนหัวฬ่อ",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200110",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "หนองไม้แดง",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200111",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "บางทราย",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200112",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "คลองตำหรุ",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200113",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "เหมือง",
+      "zipcode": "20130"
+   },
+   {
+      "location_code": "200114",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "บ้านปึก",
+      "zipcode": "20130"
+   },
+   {
+      "location_code": "200115",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "ห้วยกะปิ",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200116",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "เสม็ด",
+      "zipcode": "20130"
+   },
+   {
+      "location_code": "200117",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "อ่างศิลา",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200118",
+      "province": "ชลบุรี",
+      "amphur": "เมืองชลบุรี",
+      "tambol": "สำนักบก",
+      "zipcode": "20000"
+   },
+   {
+      "location_code": "200201",
+      "province": "ชลบุรี",
+      "amphur": "บ้านบึง",
+      "tambol": "บ้านบึง",
+      "zipcode": "20170"
+   },
+   {
+      "location_code": "200202",
+      "province": "ชลบุรี",
+      "amphur": "บ้านบึง",
+      "tambol": "คลองกิ่ว",
+      "zipcode": "20220"
+   },
+   {
+      "location_code": "200203",
+      "province": "ชลบุรี",
+      "amphur": "บ้านบึง",
+      "tambol": "มาบไผ่",
+      "zipcode": "20170"
+   },
+   {
+      "location_code": "200204",
+      "province": "ชลบุรี",
+      "amphur": "บ้านบึง",
+      "tambol": "หนองซ้ำซาก",
+      "zipcode": "20170"
+   },
+   {
+      "location_code": "200205",
+      "province": "ชลบุรี",
+      "amphur": "บ้านบึง",
+      "tambol": "หนองบอนแดง",
+      "zipcode": "20170"
+   },
+   {
+      "location_code": "200206",
+      "province": "ชลบุรี",
+      "amphur": "บ้านบึง",
+      "tambol": "หนองชาก",
+      "zipcode": "20170"
+   },
+   {
+      "location_code": "200207",
+      "province": "ชลบุรี",
+      "amphur": "บ้านบึง",
+      "tambol": "หนองอิรุณ",
+      "zipcode": "20220"
+   },
+   {
+      "location_code": "200208",
+      "province": "ชลบุรี",
+      "amphur": "บ้านบึง",
+      "tambol": "หนองไผ่แก้ว",
+      "zipcode": "20220"
+   },
+   {
+      "location_code": "200301",
+      "province": "ชลบุรี",
+      "amphur": "หนองใหญ่",
+      "tambol": "หนองใหญ่",
+      "zipcode": "20190"
+   },
+   {
+      "location_code": "200302",
+      "province": "ชลบุรี",
+      "amphur": "หนองใหญ่",
+      "tambol": "คลองพลู",
+      "zipcode": "20190"
+   },
+   {
+      "location_code": "200303",
+      "province": "ชลบุรี",
+      "amphur": "หนองใหญ่",
+      "tambol": "หนองเสือช้าง",
+      "zipcode": "20190"
+   },
+   {
+      "location_code": "200304",
+      "province": "ชลบุรี",
+      "amphur": "หนองใหญ่",
+      "tambol": "ห้างสูง",
+      "zipcode": "20190"
+   },
+   {
+      "location_code": "200305",
+      "province": "ชลบุรี",
+      "amphur": "หนองใหญ่",
+      "tambol": "เขาซก",
+      "zipcode": "20190"
+   },
+   {
+      "location_code": "200401",
+      "province": "ชลบุรี",
+      "amphur": "บางละมุง",
+      "tambol": "บางละมุง",
+      "zipcode": "20150"
+   },
+   {
+      "location_code": "200402",
+      "province": "ชลบุรี",
+      "amphur": "บางละมุง",
+      "tambol": "หนองปรือ",
+      "zipcode": "20150"
+   },
+   {
+      "location_code": "200403",
+      "province": "ชลบุรี",
+      "amphur": "บางละมุง",
+      "tambol": "หนองปลาไหล",
+      "zipcode": "20150"
+   },
+   {
+      "location_code": "200404",
+      "province": "ชลบุรี",
+      "amphur": "บางละมุง",
+      "tambol": "โป่ง",
+      "zipcode": "20150"
+   },
+   {
+      "location_code": "200405",
+      "province": "ชลบุรี",
+      "amphur": "บางละมุง",
+      "tambol": "เขาไม้แก้ว",
+      "zipcode": "20150"
+   },
+   {
+      "location_code": "200406",
+      "province": "ชลบุรี",
+      "amphur": "บางละมุง",
+      "tambol": "ห้วยใหญ่",
+      "zipcode": "20150"
+   },
+   {
+      "location_code": "200407",
+      "province": "ชลบุรี",
+      "amphur": "บางละมุง",
+      "tambol": "ตะเคียนเตี้ย",
+      "zipcode": "20150"
+   },
+   {
+      "location_code": "200408",
+      "province": "ชลบุรี",
+      "amphur": "บางละมุง",
+      "tambol": "นาเกลือ",
+      "zipcode": "20150"
+   },
+   {
+      "location_code": "200501",
+      "province": "���ลบุรี",
+      "amphur": "พานทอง",
+      "tambol": "พานทอง",
+      "zipcode": "20160"
+   },
+   {
+      "location_code": "200502",
+      "province": "ชลบุรี",
+      "amphur": "พานทอง",
+      "tambol": "หนองตำลึง",
+      "zipcode": "20160"
+   },
+   {
+      "location_code": "200503",
+      "province": "ชลบุรี",
+      "amphur": "พานทอง",
+      "tambol": "มาบโป่ง",
+      "zipcode": "20160"
+   },
+   {
+      "location_code": "200504",
+      "province": "ชลบุรี",
+      "amphur": "พานทอง",
+      "tambol": "หนองกะขะ",
+      "zipcode": "20160"
+   },
+   {
+      "location_code": "200505",
+      "province": "ชลบุรี",
+      "amphur": "พานทอง",
+      "tambol": "หนองหงษ์",
+      "zipcode": "20160"
+   },
+   {
+      "location_code": "200506",
+      "province": "ชลบุรี",
+      "amphur": "พานทอง",
+      "tambol": "โคกขี้หนอน",
+      "zipcode": "20160"
+   },
+   {
+      "location_code": "200507",
+      "province": "ชลบุรี",
+      "amphur": "พานทอง",
+      "tambol": "บ้านเก่า",
+      "zipcode": "20160"
+   },
+   {
+      "location_code": "200508",
+      "province": "ชลบุรี",
+      "amphur": "พานทอง",
+      "tambol": "หน้าประดู่",
+      "zipcode": "20160"
+   },
+   {
+      "location_code": "200509",
+      "province": "ชลบุรี",
+      "amphur": "พานทอง",
+      "tambol": "บางนาง",
+      "zipcode": "20160"
+   },
+   {
+      "location_code": "200510",
+      "province": "ชลบุรี",
+      "amphur": "พานทอง",
+      "tambol": "เกาะลอย",
+      "zipcode": "20160"
+   },
+   {
+      "location_code": "200511",
+      "province": "ชลบุรี",
+      "amphur": "พานทอง",
+      "tambol": "บางหัก",
+      "zipcode": "20160"
+   },
+   {
+      "location_code": "200601",
+      "province": "ชลบุรี",
+      "amphur": "พนัสนิคม",
+      "tambol": "พนัสนิคม",
+      "zipcode": "20140"
+   },
+   {
+      "location_code": "200602",
+      "province": "ชลบุรี",
+      "amphur": "พนัสนิคม",
+      "tambol": "หน้าพระธาตุ",
+      "zipcode": "20140"
+   },
+   {
+      "location_code": "200603",
+      "province": "ชลบุรี",
+      "amphur": "พนัสนิคม",
+      "tambol": "วัดหลวง",
+      "zipcode": "20140"
+   },
+   {
+      "location_code": "200604",
+      "province": "ชลบุรี",
+      "amphur": "พนัสนิคม",
+      "tambol": "บ้านเซิด",
+      "zipcode": "20140"
+   }
+]

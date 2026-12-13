@@ -1,0 +1,439 @@
+{
+  "source": "https://www.motorexpo.co.th/exhibitors/whos_exhibiting",
+  "brands": {
+    "AUDI": {
+      "name": "AUDI",
+      "file": "audi.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3226",
+      "image_source": "https://www.imc.co.th/r3/img/2020110411445832.png"
+    },
+    "AVATR": {
+      "name": "AVATR",
+      "file": "avatr.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3205",
+      "image_source": "https://www.imc.co.th/r3/img/2024100115245217.png"
+    },
+    "BAW": {
+      "name": "BAW",
+      "file": "baw.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3229",
+      "image_source": "https://www.imc.co.th/r3/img/2026102217001215.jpg"
+    },
+    "BMW": {
+      "name": "BMW",
+      "file": "bmw.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3190",
+      "image_source": "https://www.imc.co.th/r3/img/2020112017532861.png"
+    },
+    "BYD": {
+      "name": "BYD",
+      "file": "byd.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3306",
+      "image_source": "https://www.imc.co.th/r3/img/2022052516110029.png"
+    },
+    "CHANGAN": {
+      "name": "CHANGAN",
+      "file": "changan.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3203",
+      "image_source": "https://www.imc.co.th/r3/img/2023053015061173.png"
+    },
+    "CHERY": {
+      "name": "CHERY",
+      "file": "chery.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3330",
+      "image_source": "https://www.imc.co.th/r3/img/2025053011021732.png"
+    },
+    "DENZA": {
+      "name": "DENZA",
+      "file": "denza.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3305",
+      "image_source": "https://www.imc.co.th/r3/img/2025082215002724.jpg"
+    },
+    "FARIZON": {
+      "name": "FARIZON",
+      "file": "farizon.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3230",
+      "image_source": "https://www.imc.co.th/r3/img/2025052910310178.png"
+    },
+    "FIREFLY": {
+      "name": "FIREFLY",
+      "file": "firefly.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3371",
+      "image_source": "https://www.imc.co.th/r3/img/2026060816390179.jpg"
+    },
+    "FORD": {
+      "name": "FORD",
+      "file": "ford.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3299",
+      "image_source": "https://www.imc.co.th/r3/img/2021122113584187.png"
+    },
+    "FORTHING": {
+      "name": "FORTHING",
+      "file": "forthing.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3370",
+      "image_source": "https://www.imc.co.th/r3/img/2026060410004866.jpg"
+    },
+    "GAC": {
+      "name": "GAC",
+      "file": "gac.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3314",
+      "image_source": "https://www.imc.co.th/r3/img/2025102715535552.png"
+    },
+    "GEELY": {
+      "name": "GEELY",
+      "file": "geely.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3210",
+      "image_source": "https://www.imc.co.th/r3/img/2024100114575034.png"
+    },
+    "GEELY RIDDARA": {
+      "name": "GEELY RIDDARA",
+      "file": "geely-riddara.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3213",
+      "image_source": "https://www.imc.co.th/r3/img/2025102214341930.png"
+    },
+    "GWM": {
+      "name": "GWM",
+      "file": "gwm.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3217",
+      "image_source": "https://www.imc.co.th/r3/img/2025092409225034.png"
+    },
+    "HONGQI": {
+      "name": "HONGQI",
+      "file": "hongqi.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3323",
+      "image_source": "https://www.imc.co.th/r3/img/2026060816262416.jpg"
+    },
+    "HONDA": {
+      "name": "HONDA",
+      "file": "honda.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3206",
+      "image_source": "https://www.imc.co.th/r3/img/2026072309500160.jpg"
+    },
+    "HYUNDAI": {
+      "name": "HYUNDAI",
+      "file": "hyundai.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3315",
+      "image_source": "https://www.imc.co.th/r3/img/2020110412032981.png"
+    },
+    "ICAUR": {
+      "name": "iCAUR",
+      "file": "icaur.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3393",
+      "image_source": "https://www.imc.co.th/r3/img/2026070710544174.jpg"
+    },
+    "ISUZU": {
+      "name": "ISUZU",
+      "file": "isuzu.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3215",
+      "image_source": "https://www.imc.co.th/r3/img/2020110412040923.png"
+    },
+    "KIA": {
+      "name": "KIA",
+      "file": "kia.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3295",
+      "image_source": "https://www.imc.co.th/r3/img/2021102911263646.png"
+    },
+    "LEAPMOTOR": {
+      "name": "LEAPMOTOR",
+      "file": "leapmotor.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3227",
+      "image_source": "https://www.imc.co.th/r3/img/2024100115022396.jpg"
+    },
+    "LEPAS": {
+      "name": "LEPAS",
+      "file": "lepas.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3322",
+      "image_source": "https://www.imc.co.th/r3/img/2026060816362225.jpg"
+    },
+    "LEXUS": {
+      "name": "LEXUS",
+      "file": "lexus.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3201",
+      "image_source": "https://www.imc.co.th/r3/img/2026102016480547.jpg"
+    },
+    "LI AUTO": {
+      "name": "LI AUTO",
+      "file": "li-auto.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3369",
+      "image_source": "https://www.imc.co.th/r3/img/2026072009413940.jpg"
+    },
+    "LOTUS": {
+      "name": "LOTUS",
+      "file": "lotus.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3326",
+      "image_source": "https://www.imc.co.th/r3/img/2023102009284330.jpg"
+    },
+    "MAXUS": {
+      "name": "MAXUS",
+      "file": "maxus.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3316",
+      "image_source": "https://www.imc.co.th/r3/img/2025100615585272.png"
+    },
+    "MAZDA": {
+      "name": "MAZDA",
+      "file": "mazda.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3211",
+      "image_source": "https://www.imc.co.th/r3/img/2026110410521076.jpg"
+    },
+    "MERCEDES BENZ": {
+      "name": "MERCEDES-BENZ",
+      "file": "mercedes-benz.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3202",
+      "image_source": "https://www.imc.co.th/r3/img/2025102915143614.png"
+    },
+    "MG": {
+      "name": "MG",
+      "file": "mg.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3198",
+      "image_source": "https://www.imc.co.th/r3/img/2023042616222494.png"
+    },
+    "MINI": {
+      "name": "MINI",
+      "file": "mini.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3199",
+      "image_source": "https://www.imc.co.th/r3/img/2020110412283471.png"
+    },
+    "MITSUBISHI": {
+      "name": "MITSUBISHI",
+      "file": "mitsubishi.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3218",
+      "image_source": "https://www.imc.co.th/r3/img/2026042916014394.jpg"
+    },
+    "NEX": {
+      "name": "NEX",
+      "file": "nex.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/a1404",
+      "image_source": "https://www.imc.co.th/r3/img/2025052916104966.png"
+    },
+    "NISSAN": {
+      "name": "NISSAN",
+      "file": "nissan.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3328",
+      "image_source": "https://www.imc.co.th/r3/img/2025030721290110.png"
+    },
+    "OMODA JAECOO": {
+      "name": "OMODA JAECOO",
+      "file": "omoda-jaecoo.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3321",
+      "image_source": "https://www.imc.co.th/r3/img/2025052916205446.png"
+    },
+    "PORSCHE": {
+      "name": "PORSCHE",
+      "file": "porsche.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3220",
+      "image_source": "https://www.imc.co.th/r3/img/2025092409235572.jpg"
+    },
+    "SINOTRUK": {
+      "name": "SINOTRUK",
+      "file": "sinotruk.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/a2342",
+      "image_source": "https://www.imc.co.th/r3/img/2026102216582621.jpg"
+    },
+    "SMART": {
+      "name": "SMART",
+      "file": "smart.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3325",
+      "image_source": "https://www.imc.co.th/r3/img/2026060816423450.jpg"
+    },
+    "TESLA": {
+      "name": "TESLA",
+      "file": "tesla.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3228",
+      "image_source": "https://www.imc.co.th/r3/img/2026102111003544.jpg"
+    },
+    "TOYOTA": {
+      "name": "TOYOTA",
+      "file": "toyota.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3207",
+      "image_source": "https://www.imc.co.th/r3/img/2022102117473772.png"
+    },
+    "VOLVO": {
+      "name": "VOLVO",
+      "file": "volvo.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3222",
+      "image_source": "https://www.imc.co.th/r3/img/2024101510431794.jpg"
+    },
+    "VOYAH": {
+      "name": "VOYAH",
+      "file": "voyah.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3368",
+      "image_source": "https://www.imc.co.th/r3/img/2026072009401817.jpg"
+    },
+    "WULING": {
+      "name": "WULING",
+      "file": "wuling.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3233",
+      "image_source": "https://www.imc.co.th/r3/img/2023101822072678.jpg"
+    },
+    "XPENG": {
+      "name": "XPENG",
+      "file": "xpeng.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3338",
+      "image_source": "https://www.imc.co.th/r3/img/2024053016281174.jpg"
+    },
+    "ZEEKR": {
+      "name": "ZEEKR",
+      "file": "zeekr.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3216",
+      "image_source": "https://www.imc.co.th/r3/img/2024051510280723.jpg"
+    },
+    "MZ SPEED": {
+      "name": "MZ SPEED",
+      "file": "mz-speed.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3379",
+      "image_source": "https://www.imc.co.th/r3/img/2020110415463643.png"
+    },
+    "POCCO": {
+      "name": "POCCO",
+      "file": "pocco.png",
+      "category": "car",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3378",
+      "image_source": "https://www.imc.co.th/r3/img/2022113016060528.png"
+    },
+    "BMW MOTORRAD": {
+      "name": "BMW MOTORRAD",
+      "file": "bmw-motorrad.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3195",
+      "image_source": "https://www.imc.co.th/r3/img/2020110414102042.png"
+    },
+    "DECO": {
+      "name": "DECO",
+      "file": "deco.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3238",
+      "image_source": "https://www.imc.co.th/r3/img/2025052810512366.png"
+    },
+    "DUCATI": {
+      "name": "DUCATI",
+      "file": "ducati.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3243",
+      "image_source": "https://www.imc.co.th/r3/img/2026102117530982.jpg"
+    },
+    "EM": {
+      "name": "EM",
+      "file": "em.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3241",
+      "image_source": "https://www.imc.co.th/r3/img/2025052810514962.png"
+    },
+    "HARLEY DAVIDSON": {
+      "name": "HARLEY-DAVIDSON",
+      "file": "harley-davidson.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3239",
+      "image_source": "https://www.imc.co.th/r3/img/2024052909374581.jpg"
+    },
+    "I MOTOR": {
+      "name": "I-MOTOR",
+      "file": "i-motor.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3340",
+      "image_source": "https://www.imc.co.th/r3/img/2023091911295488.png"
+    },
+    "LAMBRETTA": {
+      "name": "LAMBRETTA",
+      "file": "lambretta.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3235",
+      "image_source": "https://www.imc.co.th/r3/img/2020110414160533.png"
+    },
+    "ROYAL ALLOY": {
+      "name": "ROYAL ALLOY",
+      "file": "royal-alloy.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3381",
+      "image_source": "https://www.imc.co.th/r3/img/2023060915545373.png"
+    },
+    "ROYAL ENFIELD": {
+      "name": "ROYAL ENFIELD",
+      "file": "royal-enfield.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3312",
+      "image_source": "https://www.imc.co.th/r3/img/2020110414213949.png"
+    },
+    "TRIUMPH": {
+      "name": "TRIUMPH",
+      "file": "triumph.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3236",
+      "image_source": "https://www.imc.co.th/r3/img/2023101822194059.png"
+    },
+    "YADEA": {
+      "name": "YADEA",
+      "file": "yadea.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3395",
+      "image_source": "https://www.imc.co.th/r3/img/2026100813080169.png"
+    },
+    "YAMAHA": {
+      "name": "YAMAHA",
+      "file": "yamaha.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/3237",
+      "image_source": "https://www.imc.co.th/r3/img/2025092409191084.png"
+    },
+    "ZONTES": {
+      "name": "ZONTES",
+      "file": "zontes.png",
+      "category": "motorcycle",
+      "source": "https://www.motorexpo.co.th/exhibitors/profile/a9818",
+      "image_source": "https://www.imc.co.th/r3/img/2024101510390839.jpg"
+    },
+    "SUZUKI": {
+      "name": "SUZUKI",
+      "file": "suzuki.png",
+      "category": "car",
+      "source": "https://en.wikipedia.org/wiki/File:Suzuki_logo_2025.svg",
+      "image_source": "https://commons.wikimedia.org/wiki/Special:FilePath/Suzuki_logo_2025.svg"
+    }
+  }
+}

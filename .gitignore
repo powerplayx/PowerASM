@@ -1,0 +1,31 @@
+# Local secrets and overrides — never commit these
+/config/config.php
+/config/config.local.php
+/config/000-config.php
+.env
+
+# Runtime uploads (keep the folders, not their contents)
+/storage/floorplans/*
+!/storage/floorplans/.gitkeep
+/storage/customer-logos/*
+!/storage/customer-logos/.gitkeep
+/storage/branding/*
+!/storage/branding/.gitkeep
+/storage/app-branding.json
+
+# Private / legacy customer data
+/storage/customer.json
+
+# Working spreadsheets and exports
+*.xlsx
+*.xls
+*.csv
+~$*
+
+# Runtime artefacts
+*.log
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
