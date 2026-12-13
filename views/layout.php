@@ -52,6 +52,7 @@ $navSections = [
         ['key' => 'floorplan', 'label' => 'Floor plan', 'href' => 'floorplan.php', 'icon' => 'layers', 'perm' => 'areas.view'],
     ],
     'Administration' => [
+        ['key' => 'area-types', 'label' => 'Area types', 'href' => 'area-types.php', 'icon' => 'ruler', 'perm' => 'settings.manage'],
         ['key' => 'branding', 'label' => 'Branding', 'href' => 'branding.php', 'icon' => 'settings', 'perm' => 'users.manage'],
         ['key' => 'users', 'label' => 'Users', 'href' => 'users.php', 'icon' => 'users', 'perm' => 'users.view'],
         ['key' => 'roles', 'label' => 'Roles & permissions', 'href' => 'roles.php', 'icon' => 'shield', 'perm' => 'roles.view'],

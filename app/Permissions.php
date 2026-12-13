@@ -41,6 +41,7 @@ final class Permissions
             'users.manage' => 'Create and manage users',
             'roles.view' => 'View roles and permissions',
             'roles.manage' => 'Change role permissions',
+            'settings.manage' => 'Edit area type price formulas',
             'activity.view' => 'View the activity log',
         ],
     ];

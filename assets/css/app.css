@@ -7964,6 +7964,31 @@ input[name="extra_percent"] {
     font-variant-numeric: tabular-nums;
 }
 
+.area-type-table td {
+    vertical-align: middle;
+}
+
+.area-type-table input[type="text"] {
+    width: 100%;
+    min-width: 240px;
+}
+
+.area-type-table input[type="number"] {
+    width: 92px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.alert__list {
+    margin: 6px 0 0;
+    padding-left: 18px;
+}
+
+.form-actions .field__hint {
+    margin-right: auto;
+    text-align: left;
+}
+
 .contract-calc-actions {
     display: flex;
     align-items: center;

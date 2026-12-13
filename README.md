@@ -35,8 +35,8 @@ activity log and CSV export — with no framework or Composer dependencies.
   code, drag-to-align positions and values-only or with-background printing.
 - **Branding** — upload a workspace logo and set the name and tagline shown in the
   sidebar, sign-in page and error screens.
-- **Administration** — areas, users, role/permission matrix, branding, activity log and
-  CSV export of reservations.
+- **Administration** — areas, users, role/permission matrix, editable area-type price
+  formulas, branding, activity log and CSV export of reservations.
 - **Responsive UI** — custom CSS and vanilla JS; works offline, no CDN required.
 
 | Reservations | Calendar |
@@ -54,7 +54,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.4` (`config/config.php`) |
+| Version | `0.5.5` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -202,7 +202,7 @@ The sidebar is grouped by task and every item is permission-gated:
 | **Overview** | Dashboard |
 | **Reservations** | Calendar, Customer records, Customer registration, Auctions, Contracts |
 | **Spaces** | Areas, Floor plan |
-| **Administration** | Branding, Users, Roles & permissions, Activity log |
+| **Administration** | Area types, Branding, Users, Roles & permissions, Activity log |
 
 A page the signed-in role cannot use is hidden from the sidebar and refused by the
 server side (`require_permission()`), so the URL alone never grants access.
@@ -337,6 +337,11 @@ full-price, half-price and free parts:
 | 3.4 | Display focus 4 (under 50 cars) | 20% | 25% | 55% | 22,000 |
 | 1.2 | Commercial focus – Lobby (S,U,X,Y) | 70% | 25% | 5% | 21,500 |
 | SP | Sponsor | 100% | 0% | 0% | 6,000 |
+
+Administrators can change these formulas under **Administration → Area types**: the
+description, the full/half/free percentages (they must add up to 100) and the price per
+m². Saved contracts keep their stored amounts; new contracts and contracts recalculated
+in the editor use the current formula.
 
 Areas are measured from the floor plan and rounded to one decimal (the precision shown
 in the area chips), so the contract's area size always equals the sum of the selected
@@ -534,6 +539,7 @@ rescales all existing shapes.
 ├── contract-preview.php                    # A4 drag-to-align preview
 ├── contract-print.php                      # values-only / with-background printout
 ├── contract-background.php                 # contract form scan endpoint
+├── area-types.php                          # administrator: area type price formulas
 ├── users.php, user-edit.php                # administrator user management
 ├── roles.php                               # role ladder & permission matrix
 ├── branding.php, branding-logo.php         # workspace logo, name and tagline
@@ -777,4 +783,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.4 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.5 · Built for the local `local_ASM` MariaDB instance.
