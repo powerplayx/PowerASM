@@ -72,7 +72,7 @@ final class Auction
         return 'Auction #' . (string) ($auction['code'] ?? '');
     }
 
-    /** "Auction #13/12/2026 19:45" — used for blank names. */
+    /** "Auction #Dec 13, 19:45" — used for blank names. */
     private static function defaultName(?string $at = null): string
     {
         $stamp = $at !== null && $at !== '' ? (int) strtotime($at) : time();
@@ -80,7 +80,7 @@ final class Auction
             $stamp = time();
         }
 
-        return 'Auction #' . date('d/m/Y H:i', $stamp);
+        return 'Auction #' . date('M j, H:i', $stamp);
     }
 
     public static function create(string $name, string $notes, array $shapeIds, int $floorplanId, int $userId): int
