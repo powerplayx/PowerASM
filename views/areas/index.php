@@ -218,7 +218,23 @@ page_head('Areas', implode(' · ', $summary), $headActions);
                                 <?php endif; ?>
                             </td>
                             <td data-label="Registration"><span class="mono"><?= e((string) ($shape['renter_reg_no'] ?? '—')) ?></span></td>
-                            <td data-label="Auction"><?= e((string) ($shape['renter_auction_no'] ?? '') !== '' ? (string) $shape['renter_auction_no'] : '—') ?></td>
+                            <td data-label="Auction">
+                            <?php
+                            $renterAuctionNo = trim((string) ($shape['renter_auction_no'] ?? ''));
+                            $roundName = trim((string) ($shape['auction_round_name'] ?? ''));
+                            $roundCreated = trim((string) ($shape['auction_round_created_at'] ?? ''));
+                            $roundCode = trim((string) ($shape['auction_round_code'] ?? ''));
+                            $roundLabel = $roundCode !== ''
+                                ? \App\Models\Auction::label(['name' => $roundName, 'created_at' => $roundCreated, 'code' => $roundCode])
+                                : '';
+                            ?>
+                            <?php if ($roundLabel !== ''): ?>
+                                <span class="table-title table-title--sm"><?= e($roundLabel) ?></span>
+                                <?php if ($renterAuctionNo !== ''): ?><span class="table-sub">No. <?= e($renterAuctionNo) ?></span><?php endif; ?>
+                            <?php else: ?>
+                                <?= e($renterAuctionNo !== '' ? $renterAuctionNo : '—') ?>
+                            <?php endif; ?>
+                        </td>
                             <td data-label="Actions" class="actions-col">
                                 <?php if ($renterId > 0 && $canSeeCustomers): ?>
                                     <a class="icon-btn" href="<?= e(url('contract-new.php?area_id=' . (int) $shape['id'])) ?>"

@@ -103,7 +103,19 @@ final class Floorplan
                         FROM contract_areas ca
                         INNER JOIN contracts c ON c.id = ca.contract_id
                         WHERE ca.shape_id = s.id AND c.status <> \'cancelled\'
-                    ) AS has_contract
+                    ) AS has_contract,
+                    (SELECT a2.name FROM auction_areas aa2
+                        INNER JOIN auctions a2 ON a2.id = aa2.auction_id
+                        WHERE aa2.shape_id = s.id
+                        ORDER BY a2.id DESC LIMIT 1) AS auction_round_name,
+                    (SELECT a2.created_at FROM auction_areas aa2
+                        INNER JOIN auctions a2 ON a2.id = aa2.auction_id
+                        WHERE aa2.shape_id = s.id
+                        ORDER BY a2.id DESC LIMIT 1) AS auction_round_created_at,
+                    (SELECT a2.code FROM auction_areas aa2
+                        INNER JOIN auctions a2 ON a2.id = aa2.auction_id
+                        WHERE aa2.shape_id = s.id
+                        ORDER BY a2.id DESC LIMIT 1) AS auction_round_code
              FROM floorplan_shapes s
              LEFT JOIN areas a ON a.id = s.area_id
              LEFT JOIN customer_registrations cr ON cr.id = s.customer_registration_id
