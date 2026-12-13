@@ -55,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.21` (`config/config.php`) |
+| Version | `0.5.22` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -678,9 +678,11 @@ mariadb-dump -u deck -p local_ASM > "backup-asm-$(date +%F).sql"
   regenerated on login.
 - Security headers include CSP, `X-Frame-Options: DENY`, `nosniff` and a strict
   referrer policy.
-- `/app`, `/config`, `/database`, `/scripts`, `/storage`, `/tests` and `/views` are
-  blocked by `.htaccess` and by the development router; `README.md`, `router.php` and
-  `*.sql`/`*.md`/`*.ini`/`*.log`/`*.sh` files are refused too.
+- `/app`, `/config`, `/database`, `/lib`, `/scripts`, `/storage`, `/tests` and `/views`
+  are blocked by `.htaccess` and by the development router. Each internal folder also
+  carries its own `Require all denied` rule, so the block holds when the app is served
+  from a subdirectory. `README.md`, `router.php` and `*.sql`/`*.md`/`*.ini`/`*.log`/
+  `*.sh` files are refused too.
 - Uploads are validated by MIME type and kept out of direct web reach.
   `floorplan-image.php`, `customer-logo.php` and `contract-background.php` require a
   signed-in user with the matching permission; `branding-logo.php` and `brand-logo.php`
@@ -800,4 +802,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.21 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.22 · Built for the local `local_ASM` MariaDB instance.

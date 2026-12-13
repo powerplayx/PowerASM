@@ -1,0 +1,2 @@
+# Block direct web access to this internal folder.
+Require all denied
