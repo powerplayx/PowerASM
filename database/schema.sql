@@ -30,6 +30,7 @@ CREATE TABLE IF NOT EXISTS users (
     phone VARCHAR(32) NULL,
     department VARCHAR(120) NULL,
     password_hash VARCHAR(255) NOT NULL,
+    contract_layout_json LONGTEXT NULL,
     is_active TINYINT(1) NOT NULL DEFAULT 1,
     last_login_at DATETIME NULL,
     last_login_ip VARCHAR(45) NULL,

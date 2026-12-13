@@ -114,6 +114,16 @@ if (!in_array('width_m', $shapeColumns, true)) {
     echo "  Added width/height properties to floor plan areas.\n";
 }
 
+// Users keep their own contract field positions (their default layout).
+$userColumns = array_map(
+    static fn (array $column): string => (string) $column['Field'],
+    Database::fetchAll('SHOW COLUMNS FROM users')
+);
+if (!in_array('contract_layout_json', $userColumns, true)) {
+    $pdo->exec('ALTER TABLE users ADD COLUMN contract_layout_json LONGTEXT NULL AFTER password_hash');
+    echo "  Added the per-user contract layout column.\n";
+}
+
 // Contracts gained an area-type based price calculation.
 $contractColumns = array_map(
     static fn (array $column): string => (string) $column['Field'],

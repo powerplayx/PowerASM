@@ -33,7 +33,8 @@ if (is_post()) {
         Contract::update($id, [
             'layout_json' => json_encode($layout, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
         ]);
-        Audit::log('contract.layout', 'Updated contract field positions', 'contract', $id);
+        Contract::rememberLayout((int) $user['id'], $layout);
+        Audit::log('contract.layout', 'Updated contract field positions and saved them as the user default', 'contract', $id);
         flash('success', 'A4 field positions saved.');
         redirect('contract-preview.php?id=' . $id);
     }

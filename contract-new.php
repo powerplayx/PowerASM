@@ -178,6 +178,7 @@ if (is_post()) {
     }
 
     if ($errors === [] && $owner !== null && $estimate !== null) {
+        $layout = Contract::layoutForUser((int) $user['id']);
 
         $customerName = trim((string) ($customer['company_name_en'] ?: $customer['company_name_th'] ?: $customer['reg_no']));
         $areaLabel = mb_substr(implode(', ', $labels), 0, 120);
@@ -223,9 +224,10 @@ if (is_post()) {
                 'pricing' => $estimate + ['area_type_code' => $form['area_type_code']],
                 'background_path' => $background,
                 'data' => $data,
-                'layout' => Contract::normalizeLayout([]),
+                'layout' => $layout,
                 'areas' => $areaRows,
             ], (int) $user['id']);
+            Contract::rememberLayout((int) $user['id'], $layout);
             Audit::log('contract.create', 'Created contract ' . $form['contract_no'], 'contract', $id);
             flash('success', 'Contract created for ' . count($areaRows) . ' ' . (count($areaRows) === 1 ? 'area' : 'areas') . '.');
             redirect('contract.php?id=' . $id);

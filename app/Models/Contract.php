@@ -635,6 +635,70 @@ final class Contract
     }
 
     /**
+     * The field layout a user starts a new contract with.
+     *
+     * Order: the layout saved on their user profile, then the layout of their
+     * most recent contract (which is then stored on the profile), then the
+     * administrator's saved layout, then the built-in defaults.
+     *
+     * @return array<string, array{x: float, y: float, w: float, align: string, size: float}>
+     */
+    public static function layoutForUser(int $userId): array
+    {
+        $saved = Database::value('SELECT contract_layout_json FROM users WHERE id = ?', [$userId]);
+        if (is_string($saved) && trim($saved) !== '') {
+            $decoded = json_decode($saved, true);
+            if (is_array($decoded)) {
+                return self::normalizeLayout($decoded);
+            }
+        }
+
+        $previous = Database::fetch(
+            'SELECT layout_json FROM contracts WHERE created_by = ? ORDER BY id DESC LIMIT 1',
+            [$userId]
+        );
+        if ($previous !== null) {
+            $layout = self::normalizeLayout(json_decode((string) ($previous['layout_json'] ?? ''), true));
+            self::rememberLayout($userId, $layout);
+
+            return $layout;
+        }
+
+        $admin = Database::fetch(
+            "SELECT u.contract_layout_json
+             FROM users u
+             INNER JOIN roles r ON r.id = u.role_id
+             WHERE r.slug = 'administrator' AND u.contract_layout_json IS NOT NULL
+             ORDER BY u.id ASC
+             LIMIT 1"
+        );
+        if ($admin !== null) {
+            $decoded = json_decode((string) $admin['contract_layout_json'], true);
+            if (is_array($decoded)) {
+                return self::normalizeLayout($decoded);
+            }
+        }
+
+        return self::normalizeLayout([]);
+    }
+
+    /**
+     * Store a field layout as the user's default for new contracts.
+     *
+     * @param array<string, array{x: float, y: float, w: float, align: string, size: float}> $layout
+     */
+    public static function rememberLayout(int $userId, array $layout): void
+    {
+        Database::update('users', [
+            'contract_layout_json' => json_encode(
+                self::normalizeLayout($layout),
+                JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES
+            ),
+            'updated_at' => now(),
+        ], 'id = ?', [$userId]);
+    }
+
+    /**
      * @return array<string, array{x: float, y: float, w: float, align: string, size: float}>
      */
     public static function layout(array $contract, bool $normalize = true): array

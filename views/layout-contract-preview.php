@@ -47,7 +47,8 @@ $viewMode = $viewMode ?? false;
             <?php endif; ?>
         <?php else: ?>
             <?php if (!$isCancelled): ?>
-                <button type="submit" form="contract-layout-form" class="btn btn--primary btn--sm">
+                <button type="submit" form="contract-layout-form" class="btn btn--primary btn--sm"
+                        title="Save these positions on the contract and as your default for new contracts">
                     <?= icon('check', 16) ?><span>Save positions</span>
                 </button>
             <?php endif; ?>

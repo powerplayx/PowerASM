@@ -209,6 +209,7 @@ if (is_post()) {
             $changes['pricing_json'] = null;
         }
         Contract::update($id, $changes);
+        Contract::rememberLayout((int) $user['id'], $layout);
 
         Audit::log('contract.update', 'Updated contract ' . $contractNo, 'contract', $id);
         flash('success', 'Contract saved. Field positions are ready for printing.');
