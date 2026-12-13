@@ -24,7 +24,7 @@ foreach ($entries as $entry) {
 }
 $headActions = '<a class="btn btn--ghost" href="' . e(url('auctions.php')) . '">'
     . icon('arrow-left', 17) . '<span>All auctions</span></a>'
-    . '<a class="btn btn--secondary" href="' . e(url('auction-stage.php?id=' . (int) $auction['id'])) . '" target="_blank" rel="noopener">'
+    . '<a class="btn btn--secondary" href="' . e(url('auction-stage.php?id=' . (int) $auction['id'])) . '">'
     . icon('maximize', 17) . '<span>Stage view</span></a>'
     . '<form method="post" action="' . e(url('auction.php?id=' . (int) $auction['id'])) . '" class="inline-form">'
     . csrf_field()
@@ -297,7 +297,7 @@ page_head(\App\Models\Auction::label($auction), (string) $auction['code'] . ' ·
 
         <section class="card">
             <div class="card__body">
-                <a class="btn btn--primary btn--block" href="<?= e(url('auction-stage.php?id=' . (int) $auction['id'])) ?>" target="_blank" rel="noopener">
+                <a class="btn btn--primary btn--block" href="<?= e(url('auction-stage.php?id=' . (int) $auction['id'])) ?>">
                     <?= icon('maximize', 17) ?><span>Open stage view</span>
                 </a>
                 <p class="field__hint center">Show the waiting list on the stage screen. The page refreshes automatically.</p>

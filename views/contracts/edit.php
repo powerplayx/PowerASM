@@ -17,13 +17,13 @@ declare(strict_types=1);
 
 $headActions = '<a class="btn btn--ghost" href="' . e(url('contracts.php')) . '">'
     . icon('arrow-left', 17) . '<span>All contracts</span></a>'
-    . '<a class="btn btn--secondary" href="' . e(url('contract-preview.php?id=' . (int) $contract['id'] . '&view=1')) . '" target="_blank" rel="noopener">'
+    . '<a class="btn btn--secondary" href="' . e(url('contract-preview.php?id=' . (int) $contract['id'] . '&view=1')) . '">'
     . icon('eye', 17) . '<span>Preview with background</span></a>'
-    . '<a class="btn btn--ghost" href="' . e(url('contract-preview.php?id=' . (int) $contract['id'])) . '" target="_blank" rel="noopener">'
+    . '<a class="btn btn--ghost" href="' . e(url('contract-preview.php?id=' . (int) $contract['id'])) . '">'
     . icon('maximize', 17) . '<span>A4 preview &amp; align</span></a>'
-    . '<a class="btn btn--ghost" href="' . e(url('contract-print.php?id=' . (int) $contract['id'])) . '" target="_blank" rel="noopener">'
+    . '<a class="btn btn--ghost" href="' . e(url('contract-print.php?id=' . (int) $contract['id'])) . '">'
     . icon('download', 17) . '<span>Print values only</span></a>'
-    . '<a class="btn btn--ghost" href="' . e(url('contract-print.php?id=' . (int) $contract['id'] . '&bg=1')) . '" target="_blank" rel="noopener">'
+    . '<a class="btn btn--ghost" href="' . e(url('contract-print.php?id=' . (int) $contract['id'] . '&bg=1')) . '">'
     . icon('layers', 17) . '<span>Print with background</span></a>';
 
 if ($canCancel && !$isCancelled) {
@@ -286,7 +286,7 @@ $editable = !$isCancelled;
 
         <div class="form-actions">
             <a class="btn btn--ghost" href="<?= e(url('contracts.php')) ?>">Cancel</a>
-            <a class="btn btn--ghost" href="<?= e(url('contract-preview.php?id=' . (int) $contract['id'])) ?>" target="_blank" rel="noopener">
+            <a class="btn btn--ghost" href="<?= e(url('contract-preview.php?id=' . (int) $contract['id'])) ?>">
                 <?= icon('maximize', 17) ?><span>Open A4 preview</span>
             </a>
             <button type="submit" class="btn btn--primary" <?= $isCancelled ? 'disabled' : '' ?>><?= icon('check', 17) ?><span><?= $isCancelled ? 'Contract cancelled' : 'Save contract' ?></span></button>

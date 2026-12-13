@@ -42,7 +42,7 @@ declare(strict_types=1);
         <a class="btn btn--ghost btn--sm" href="<?= e(url('contract-print.php?id=' . (int) $contract['id'] . '&bg=1')) ?>">With background</a>
         <a class="btn btn--primary btn--sm"
            href="<?= e(url('contract-pdf.php?id=' . (int) $contract['id'] . '&bg=' . ($showBackground ? '1' : '0'))) ?>"
-           target="_blank" rel="noopener">
+          >
             <?= icon('download', 16) ?><span>Print PDF</span>
         </a>
     </div>

@@ -65,8 +65,8 @@ $canManage = $canManage ?? false;
             <a class="btn btn--ghost btn--sm" href="<?= e(url('contract-preview.php?id=' . (int) $contract['id'] . '&view=1')) ?>">
                 <?= icon('eye', 16) ?><span>Preview</span>
             </a>
-            <a class="btn btn--ghost btn--sm" href="<?= e(url('contract-print.php?id=' . (int) $contract['id'])) ?>" target="_blank" rel="noopener">Values only</a>
-            <a class="btn btn--ghost btn--sm" href="<?= e(url('contract-print.php?id=' . (int) $contract['id'] . '&bg=1')) ?>" target="_blank" rel="noopener">With background</a>
+            <a class="btn btn--ghost btn--sm" href="<?= e(url('contract-print.php?id=' . (int) $contract['id'])) ?>">Values only</a>
+            <a class="btn btn--ghost btn--sm" href="<?= e(url('contract-print.php?id=' . (int) $contract['id'] . '&bg=1')) ?>">With background</a>
         <?php endif; ?>
     </div>
 </header>

@@ -71,7 +71,7 @@ page_head(
                         <a class="btn btn--secondary btn--sm" href="<?= e($href) ?>">
                             <?= icon('eye', 16) ?><span>Open auction</span>
                         </a>
-                        <a class="btn btn--ghost btn--sm" href="<?= e(url('auction-stage.php?id=' . (int) $round['id'])) ?>" target="_blank" rel="noopener">
+                        <a class="btn btn--ghost btn--sm" href="<?= e(url('auction-stage.php?id=' . (int) $round['id'])) ?>">
                             <?= icon('maximize', 16) ?><span>Stage</span>
                         </a>
                     </div>

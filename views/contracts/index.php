@@ -55,7 +55,7 @@ page_head('Contracts', count($contracts) . ' exhibition-space ' . (count($contra
                             <td data-label="Status"><span class="badge badge--<?= $statusTone ?>"><?= e(\App\Models\Contract::STATUSES[$contractStatus] ?? ucfirst($contractStatus)) ?></span></td>
                             <td data-label="Actions" class="actions-col">
                                 <a class="icon-btn" href="<?= e(url('contract.php?id=' . (int) $contract['id'])) ?>" title="Edit contract"><?= icon('edit', 17) ?></a>
-                                <a class="icon-btn" href="<?= e(url('contract-print.php?id=' . (int) $contract['id'])) ?>" target="_blank" rel="noopener" title="Print contract"><?= icon('download', 17) ?></a>
+                                <a class="icon-btn" href="<?= e(url('contract-print.php?id=' . (int) $contract['id'])) ?>" title="Print contract"><?= icon('download', 17) ?></a>
                             </td>
                         </tr>
                     <?php endforeach; ?>
