@@ -8067,6 +8067,11 @@ input[name="extra_percent"] {
     font-variant-numeric: tabular-nums;
 }
 
+.dimension-warning {
+    color: #dc2626;
+    font-weight: 600;
+}
+
 .area-type-table td {
     vertical-align: middle;
 }

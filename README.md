@@ -55,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.22` (`config/config.php`) |
+| Version | `0.5.23` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -218,6 +218,9 @@ The **Areas** page (`areas.php`) starts with the **active floor plan**:
 - the **renter / owner** customer assigned to each area (company, registration
   number and auction), or *Vacant / unassigned*;
 - a summary of assigned and vacant areas.
+
+Dimensions are printed without trailing zeros, and any value that is not a whole
+number (for example 51.02 m) is shown in **red** so odd sizes stand out.
 
 Managers and administrators can assign a customer from the customer-registration
 records using the **Area** and **Renter / owner** selectors at the top of the section
@@ -802,4 +805,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.22 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.23 · Built for the local `local_ASM` MariaDB instance.

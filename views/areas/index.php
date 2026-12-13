@@ -24,6 +24,21 @@ if ($floorplan !== null) {
     $summary[] = number_format($floorplanTotal, 1) . ' m² total';
 }
 
+// Dimensions print without trailing zeros; a value that is not a whole number
+// is wrapped in red so odd sizes stand out.
+$formatDimension = static function (?float $value): string {
+    if ($value === null) {
+        return '—';
+    }
+    $rounded = round($value, 2);
+    if (abs($rounded - round($rounded)) < 0.005) {
+        return e(number_format($rounded, 0));
+    }
+    $text = rtrim(rtrim(number_format($rounded, 2, '.', ''), '0'), '.');
+
+    return '<span class="dimension-warning" title="Not a whole number">' . e($text) . '</span>';
+};
+
 $headActions = '<a class="btn btn--ghost" href="' . e(url('floorplan.php')) . '">'
     . icon('layers', 17) . '<span>Floor plan</span></a>';
 if ($summary === []) {
@@ -174,16 +189,21 @@ page_head('Areas', implode(' · ', $summary), $headActions);
                         <?php
                         $renterName = (string) ($shape['renter_company_en'] ?: $shape['renter_company_th'] ?: '');
                         $renterId = (int) ($shape['customer_registration_id'] ?? 0);
-                        $dimensions = $shape['computed_width_m'] !== null && $shape['computed_height_m'] !== null
-                            ? number_format((float) $shape['computed_width_m'], 1) . ' × ' . number_format((float) $shape['computed_height_m'], 1) . ' m'
-                            : '—';
                         ?>
                         <tr>
                             <td data-label="Area" class="cell-primary">
                                 <strong><?= e((string) $shape['label']) ?></strong>
                                 <?php if ((string) ($shape['notes'] ?? '') !== ''): ?><span class="table-sub"><?= e((string) $shape['notes']) ?></span><?php endif; ?>
                             </td>
-                            <td data-label="Dimensions"><?= e($dimensions) ?></td>
+                            <td data-label="Dimensions">
+                                <?php if ($shape['computed_width_m'] !== null && $shape['computed_height_m'] !== null): ?>
+                                    <?= $formatDimension((float) $shape['computed_width_m']) ?>
+                                    ×
+                                    <?= $formatDimension((float) $shape['computed_height_m']) ?> m
+                                <?php else: ?>
+                                    —
+                                <?php endif; ?>
+                            </td>
                             <td data-label="m²" class="num"><?= $shape['computed_area_m2'] !== null ? e(number_format((float) $shape['computed_area_m2'], 1)) : '—' ?></td>
                             <td data-label="Renter / owner">
                                 <?php if ($renterId > 0 && $renterName !== ''): ?>
