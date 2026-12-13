@@ -72,6 +72,7 @@ page_head('Create auction', 'Set up a lucky-draw round and choose every area tha
                     <p class="field__hint auction-selected-count">
                         <strong data-area-selected-count><?= count($selectedIds) ?></strong> selected
                     </p>
+                    <div class="auction-selected-list" data-area-selected-list aria-live="polite"></div>
                     <div class="auction-area-picker">
                         <?php foreach ($shapes as $shape): ?>
                             <?php

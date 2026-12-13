@@ -6,9 +6,30 @@
     }
 
     function updateCounts(scope) {
-        var checked = scope.querySelectorAll('[data-area-checkbox]:checked').length;
+        var checked = scope.querySelectorAll('[data-area-checkbox]:checked');
         scope.querySelectorAll('[data-area-selected-count]').forEach(function (element) {
-            element.textContent = String(checked);
+            element.textContent = String(checked.length);
+        });
+
+        var list = scope.querySelector('[data-area-selected-list]');
+        if (!list) {
+            return;
+        }
+
+        list.innerHTML = '';
+        list.classList.toggle('is-empty', checked.length === 0);
+        if (checked.length === 0) {
+            list.textContent = 'No areas selected yet.';
+            return;
+        }
+
+        checked.forEach(function (box) {
+            var option = box.closest('.auction-area-option');
+            var label = option ? option.querySelector('strong') : null;
+            var chip = document.createElement('span');
+            chip.className = 'auction-selected-chip';
+            chip.textContent = label ? label.textContent.trim() : box.value;
+            list.appendChild(chip);
         });
     }
 
@@ -40,6 +61,10 @@
         box.addEventListener('change', function () {
             updateCounts(scopeFor(box));
         });
+    });
+
+    document.querySelectorAll('.auction-create-form, form.auction-form').forEach(function (form) {
+        updateCounts(form);
     });
 
     var areaFilter = document.getElementById('auction-area-filter');

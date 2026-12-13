@@ -7031,6 +7031,31 @@ body.app-body {
     margin-bottom: 8px;
 }
 
+.auction-selected-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 0 0 10px;
+    min-height: 18px;
+}
+
+.auction-selected-list.is-empty {
+    color: var(--slate-500);
+    font-size: 12px;
+}
+
+.auction-selected-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 9px;
+    border: 1px solid #99f6e4;
+    border-radius: 999px;
+    background: #f0fdfa;
+    color: #0f766e;
+    font-size: 11.5px;
+    font-weight: 600;
+}
+
 .auction-area-picker {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
