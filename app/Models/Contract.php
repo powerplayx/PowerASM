@@ -661,14 +661,21 @@ final class Contract
      */
     public static function saveGlobalLayout(array $layout): void
     {
+        $normalized = self::normalizeLayout($layout);
         $file = BASE_PATH . '/storage/contract-layout.json';
-        $json = json_encode(
-            self::normalizeLayout($layout),
-            JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT
-        );
-        if (file_put_contents($file, $json) === false) {
+        $fileJson = json_encode($normalized, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+        if (file_put_contents($file, $fileJson) === false) {
             throw new \RuntimeException('The contract layout file is not writable.');
         }
+
+        // Keep the stored schema of every contract in step with the global
+        // position, so backups/exports carry the same layout used for printing.
+        Database::update(
+            'contracts',
+            ['layout_json' => json_encode($normalized, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES)],
+            'id > ?',
+            [0]
+        );
     }
 
     /**
