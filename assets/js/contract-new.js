@@ -43,8 +43,48 @@
         updateCount();
     }
 
+    var customerFilter = document.getElementById('contract-customer-filter');
+    var customerOptions = [];
+    if (customer && customerFilter) {
+        customerOptions = Array.prototype.slice.call(customer.options).filter(function (option) {
+            return option.value !== '0' && option.value !== '';
+        });
+    }
+
+    function rebuildCustomers() {
+        if (!customer || !customerFilter) {
+            return;
+        }
+
+        var term = customerFilter.value.trim().toLowerCase();
+        var current = customer.value;
+
+        while (customer.options.length > 1) {
+            customer.remove(1);
+        }
+
+        customerOptions.forEach(function (option) {
+            if (term === '' || option.text.toLowerCase().indexOf(term) !== -1) {
+                customer.appendChild(option);
+            }
+        });
+
+        var stillThere = Array.prototype.some.call(customer.options, function (option) {
+            return option.value === current;
+        });
+        customer.value = stillThere ? current : '0';
+    }
+
+    if (customerFilter) {
+        customerFilter.addEventListener('input', rebuildCustomers);
+    }
+
     ownerSelect.addEventListener('change', function () {
         filterByOwner();
+        if (customerFilter) {
+            customerFilter.value = '';
+            rebuildCustomers();
+        }
         if (customer && (customer.value === '0' || customer.value === '')) {
             customer.value = ownerSelect.value;
         }

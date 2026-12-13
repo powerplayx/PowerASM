@@ -260,6 +260,8 @@ page_head('Create contract', 'Choose the area owner first, then select the areas
             <div class="card__body form-stack">
                 <div class="field<?= isset($errors['customer_registration_id']) ? ' has-error' : '' ?>">
                     <label for="contract-customer">Contract customer</label>
+                    <input id="contract-customer-filter" type="search" autocomplete="off"
+                           placeholder="Filter customers by name…" aria-label="Filter customers by name">
                     <select id="contract-customer" name="customer_registration_id" required>
                         <option value="0">— Choose the contract customer —</option>
                         <?php foreach ($customers as $customer): ?>

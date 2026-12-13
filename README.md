@@ -55,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.12` (`config/config.php`) |
+| Version | `0.5.13` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -306,7 +306,8 @@ first**, then select each available area one by one or use **Select all availabl
 the selected areas are included; other areas owned by the same company remain available
 for separate contracts. Contracts can also be started from the contract icon in the Areas
 table. The company signing the contract can be a different customer or holding company
-from the area owner. The **Contract person** field (the undersigned, “ข้าพเจ้า”) is
+from the area owner; the contract-customer dropdown has a type-to-filter field that
+narrows the list by company name (or Auction No.). The **Contract person** field (the undersigned, “ข้าพเจ้า”) is
 prefilled from the customer's first contact and prints on the line above the company
 name; edit it in **Contract customer**. A **Pre-printed form code** can be stored with each contract for
 tracking the physical carbon form. **Open A4 preview & align** opens a dedicated
@@ -787,4 +788,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.12 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.13 · Built for the local `local_ASM` MariaDB instance.
