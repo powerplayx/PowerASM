@@ -8486,6 +8486,20 @@ input[name="extra_percent"] {
 
 .contract-preview-toolbar__left,
 .contract-preview-toolbar__right,
+.contract-sheet.is-move-all {
+    cursor: move;
+}
+
+.contract-sheet.is-move-all .contract-field {
+    pointer-events: none;
+}
+
+.contract-preview-toolbar .btn.is-active {
+    background: #ccfbf1;
+    border-color: #0d9488;
+    color: #0f766e;
+}
+
 .contract-preview-toolbar__center {
     display: flex;
     align-items: center;

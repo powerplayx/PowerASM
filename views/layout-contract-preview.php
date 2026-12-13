@@ -38,6 +38,12 @@ $canManage = $canManage ?? false;
             <button type="button" class="icon-btn" data-preview-zoom="1" aria-label="Zoom in"><?= icon('zoom-in', 17) ?></button>
             <button type="button" class="btn btn--ghost btn--xs" data-preview-zoom="reset">Reset</button>
         </div>
+        <?php if ($canManage && !$isCancelled): ?>
+            <button type="button" class="btn btn--ghost btn--sm" data-move-all aria-pressed="false"
+                    title="Drag the sheet to move every field together; arrow keys nudge all fields">
+                <?= icon('move', 16) ?><span>Move all</span>
+            </button>
+        <?php endif; ?>
     </div>
     <div class="contract-preview-toolbar__right">
         <?php if ($viewMode): ?>

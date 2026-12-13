@@ -55,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.18` (`config/config.php`) |
+| Version | `0.5.19` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -313,7 +313,8 @@ name; edit it in **Contract customer**. A **Pre-printed form code** can be store
 tracking the physical carbon form. **Open A4 preview & align** opens a dedicated
 full-page A4 workspace (`contract-preview.php`) with zoom controls (50–250%) and
 scrolling. Drag any value on the preview, or use the arrow keys after focusing it, to
-align the printout with a pre-printed carbon form. **Save positions** saves one **global** field layout, shared by every user and every
+align the printout with a pre-printed carbon form. **Move all** shifts every field
+together — drag anywhere on the sheet (or use the arrow keys). **Save positions** saves one **global** field layout, shared by every user and every
 contract. Only an administrator can change it (the button is hidden and the POST is
 refused for other roles); it is stored in `storage/contract-layout.json` so it survives
 without a schema change.
@@ -794,4 +795,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.18 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.19 · Built for the local `local_ASM` MariaDB instance.
