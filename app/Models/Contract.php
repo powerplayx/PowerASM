@@ -385,19 +385,15 @@ final class Contract
      *
      * @return list<array<string, mixed>>
      */
-    public static function forCalendar(string $startDate, string $endDate, ?int $areaId = null): array
+    public static function forCalendar(string $startDate, string $endDate, ?int $ownerId = null): array
     {
         $params = [$startDate, $endDate];
         $sql = 'SELECT c.* FROM contracts c
                 WHERE c.contract_date >= ? AND c.contract_date <= ?
                   AND c.status <> \'cancelled\'';
-        if ($areaId !== null && $areaId > 0) {
-            $sql .= ' AND EXISTS (
-                        SELECT 1 FROM contract_areas ca
-                        INNER JOIN floorplan_shapes s ON s.id = ca.shape_id
-                        WHERE ca.contract_id = c.id AND s.area_id = ?
-                      )';
-            $params[] = $areaId;
+        if ($ownerId !== null && $ownerId > 0) {
+            $sql .= ' AND c.owner_customer_id = ?';
+            $params[] = $ownerId;
         }
         $sql .= ' ORDER BY c.contract_date ASC, c.id ASC';
 
@@ -441,6 +437,28 @@ final class Contract
         unset($row);
 
         return $rows;
+    }
+
+    /**
+     * Distinct contract owners for the calendar filter.
+     *
+     * @return list<array{id: int, name: string}>
+     */
+    public static function calendarOwners(): array
+    {
+        $rows = Database::fetchAll(
+            "SELECT c.owner_customer_id AS id,
+                    COALESCE(NULLIF(MAX(c.owner_name), ''), CONCAT('Customer #', c.owner_customer_id)) AS name
+             FROM contracts c
+             WHERE c.status <> 'cancelled' AND c.owner_customer_id IS NOT NULL
+             GROUP BY c.owner_customer_id
+             ORDER BY name ASC"
+        );
+
+        return array_map(
+            static fn (array $row): array => ['id' => (int) $row['id'], 'name' => (string) $row['name']],
+            $rows
+        );
     }
 
     /**

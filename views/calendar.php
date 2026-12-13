@@ -5,7 +5,8 @@ declare(strict_types=1);
 /** @var DateTimeImmutable $monthStart */
 /** @var array<string, array{date: DateTimeImmutable, events: list<array<string, mixed>>}> $days */
 /** @var list<array<string, mixed>> $areas */
-/** @var int $areaId */
+/** @var array<int, array{id: int, name: string}> $owners */
+/** @var int $ownerId */
 /** @var int $totalEvents */
 /** @var int $totalContracts */
 /** @var bool $showContracts */
@@ -19,9 +20,9 @@ if ($showContracts) {
 
 page_head('Calendar', $summary . ' in view', $headActions);
 
-$monthQuery = static function (array $overrides = []) use ($areaId): string {
+$monthQuery = static function (array $overrides = []) use ($ownerId): string {
     $query = array_filter([
-        'area_id' => $areaId > 0 ? (string) $areaId : '',
+        'owner_id' => $ownerId > 0 ? (string) $ownerId : '',
     ], static fn (string $value): bool => $value !== '');
 
     foreach ($overrides as $key => $value) {
@@ -47,26 +48,28 @@ $monthQuery = static function (array $overrides = []) use ($areaId): string {
         <a class="btn btn--sm btn--ghost" href="<?= e(url('calendar.php' . $monthQuery(['month' => date('Y-m')]))) ?>">Today</a>
     </div>
 
-    <form class="calendar-filter" method="get" action="<?= e(url('calendar.php')) ?>">
-        <input type="hidden" name="month" value="<?= e($monthStart->format('Y-m')) ?>">
-        <label class="sr-only" for="cal-area">Filter by area</label>
-        <select id="cal-area" name="area_id" data-auto-submit>
-            <option value="0">All areas</option>
-            <?php foreach ($areas as $area): ?>
-                <option value="<?= (int) $area['id'] ?>"<?= selected($areaId, $area['id']) ?>><?= e($area['name']) ?></option>
-            <?php endforeach; ?>
-        </select>
-        <noscript><button type="submit" class="btn btn--sm btn--secondary">Apply</button></noscript>
-    </form>
+    <?php if ($showContracts): ?>
+        <form class="calendar-filter" method="get" action="<?= e(url('calendar.php')) ?>">
+            <input type="hidden" name="month" value="<?= e($monthStart->format('Y-m')) ?>">
+            <label class="sr-only" for="cal-owner">Filter by contract owner</label>
+            <select id="cal-owner" name="owner_id" data-auto-submit>
+                <option value="0">All contract owners</option>
+                <?php foreach ($owners as $owner): ?>
+                    <option value="<?= (int) $owner['id'] ?>"<?= selected($ownerId, $owner['id']) ?>><?= e($owner['name']) ?></option>
+                <?php endforeach; ?>
+            </select>
+            <noscript><button type="submit" class="btn btn--sm btn--secondary">Apply</button></noscript>
+        </form>
+    <?php endif; ?>
 </div>
 
 <div class="calendar-legend">
     <?php foreach ($areas as $area): ?>
         <?php if ((int) $area['is_active'] === 1): ?>
-            <a class="legend-item" href="<?= e(url('calendar.php' . $monthQuery(['month' => $monthStart->format('Y-m'), 'area_id' => (int) $area['id']]))) ?>">
+            <span class="legend-item legend-item--static" title="Booking colour for this area">
                 <span class="area-dot"<?= area_color_style((string) $area['color']) ?>></span>
                 <?= e($area['name']) ?>
-            </a>
+            </span>
         <?php endif; ?>
     <?php endforeach; ?>
     <?php if ($showContracts): ?>

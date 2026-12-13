@@ -26,14 +26,14 @@ $monthEnd = $monthStart->modify('+1 month');
 $gridStart = $monthStart->modify('-' . ((int) $monthStart->format('N') - 1) . ' days');
 $gridEnd = $gridStart->modify('+42 days');
 
-$areaId = (int) ($_GET['area_id'] ?? 0);
+$ownerId = (int) ($_GET['owner_id'] ?? 0);
 $viewAll = can('reservations.view_all');
 $userId = (int) $user['id'];
 
 $reservations = Reservation::forCalendar(
     $gridStart->format('Y-m-d H:i:s'),
     $gridEnd->format('Y-m-d H:i:s'),
-    $areaId > 0 ? $areaId : null,
+    null,
     $userId,
     $viewAll
 );
@@ -58,9 +58,10 @@ $contracts = $showContracts
     ? Contract::forCalendar(
         $gridStart->format('Y-m-d'),
         $gridEnd->format('Y-m-d'),
-        $areaId > 0 ? $areaId : null
+        $ownerId > 0 ? $ownerId : null
     )
     : [];
+$owners = $showContracts ? Contract::calendarOwners() : [];
 
 foreach ($contracts as $contract) {
     $key = substr((string) $contract['contract_date'], 0, 10);
@@ -80,7 +81,8 @@ $nextMonth = $monthStart->modify('+1 month')->format('Y-m');
     'monthStart' => $monthStart,
     'days' => $days,
     'areas' => $areas,
-    'areaId' => $areaId,
+    'owners' => $owners,
+    'ownerId' => $ownerId,
     'prevMonth' => $prevMonth,
     'nextMonth' => $nextMonth,
     'totalEvents' => count($reservations),

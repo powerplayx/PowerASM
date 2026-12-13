@@ -22,7 +22,8 @@ activity log and CSV export — with no framework or Composer dependencies.
   double bookings, even under concurrent requests.
 - **Smart rules** — opening hours, capacity, minimum/maximum duration, advance-booking
   limit and same-day scheduling.
-- **Calendar & dashboard** — month view with area colours, today's schedule, pending
+- **Calendar & dashboard** — month view with area colours, booking chips and contract
+  chips (date, owner, m²) filterable by contract owner, today's schedule, pending
   approvals and a seven-day activity chart.
 - **Floor plan editor** — upload a venue map, calibrate pixels-per-metre from a known
   distance, and draw rectangle exhibition areas with metre sizes.
@@ -54,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.6` (`config/config.php`) |
+| Version | `0.5.7` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -783,4 +784,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.6 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.7 · Built for the local `local_ASM` MariaDB instance.
