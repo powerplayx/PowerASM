@@ -5,7 +5,7 @@ declare(strict_types=1);
 /** @var array<string, mixed> $user */
 /** @var array<string, mixed>|null $floorplan */
 /** @var list<array<string, mixed>> $assignedShapes */
-/** @var array<int, array{id: int, name: string}> $owners */
+/** @var array<int, array{id: int, name: string, auction: string}> $owners */
 /** @var list<array<string, mixed>> $customers */
 /** @var array{contract_no: string, contract_date: string, form_code: string, owner_customer_id: int, area_shape_ids: list<int>, customer_registration_id: int, area_type_code: string, discount_other: float, booked: bool, returning: bool, extra_percent: float} $form */
 /** @var list<array<string, mixed>> $areaTypes */
@@ -41,7 +41,7 @@ page_head('Create contract', 'Choose the area owner first, then select the areas
                         <option value="0">— Choose the owner —</option>
                         <?php foreach ($owners as $owner): ?>
                             <option value="<?= (int) $owner['id'] ?>"<?= selected($form['owner_customer_id'], $owner['id']) ?>>
-                                <?= e($owner['name']) ?>
+                                <?= $owner['auction'] !== '' ? e($owner['auction']) . ' : ' : '' ?><?= e($owner['name']) ?>
                             </option>
                         <?php endforeach; ?>
                     </select>
@@ -270,7 +270,7 @@ page_head('Create contract', 'Choose the area owner first, then select the areas
                             $auction = trim((string) ($customer['auction_no'] ?? ''));
                             ?>
                             <option value="<?= (int) $customer['id'] ?>"<?= selected($form['customer_registration_id'], $customer['id']) ?>>
-                                <?= e($name) ?><?= $auction !== '' ? ' · ' . e($auction) : '' ?>
+                                <?= $auction !== '' ? e($auction) . ' : ' : '' ?><?= e($name) ?>
                             </option>
                         <?php endforeach; ?>
                     </select>

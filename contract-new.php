@@ -27,8 +27,11 @@ foreach ($assignedShapes as $shape) {
 }
 $customers = CustomerRegistration::allForContractSelect();
 $customerNames = [];
+$customerAuctions = [];
 foreach ($customers as $customer) {
-    $customerNames[(int) $customer['id']] = trim((string) ($customer['company_name_en'] ?: $customer['company_name_th'] ?: $customer['reg_no']));
+    $customerId = (int) $customer['id'];
+    $customerNames[$customerId] = trim((string) ($customer['company_name_en'] ?: $customer['company_name_th'] ?: $customer['reg_no']));
+    $customerAuctions[$customerId] = trim((string) ($customer['auction_no'] ?? ''));
 }
 
 $owners = [];
@@ -40,6 +43,7 @@ foreach ($assignedShapes as $shape) {
     $owners[$ownerId] = [
         'id' => $ownerId,
         'name' => $customerNames[$ownerId] ?? trim((string) ($shape['renter_company_en'] ?: $shape['renter_company_th'] ?: 'Customer #' . $ownerId)),
+        'auction' => $customerAuctions[$ownerId] ?? trim((string) ($shape['renter_auction_no'] ?? '')),
     ];
 }
 uasort($owners, static fn (array $a, array $b): int => strcasecmp($a['name'], $b['name']));
