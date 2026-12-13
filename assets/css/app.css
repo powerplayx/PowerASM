@@ -4168,6 +4168,16 @@ body.modal-open {
     border-color: var(--primary);
 }
 
+.shape-list__item--dimension-warning {
+    border-color: #fca5a5;
+    background: #fff5f5;
+}
+
+.shape-list__item--dimension-warning .shape-list__dimensions {
+    color: #dc2626;
+    font-weight: 600;
+}
+
 .shape-swatch {
     width: 10px;
     height: 10px;

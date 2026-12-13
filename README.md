@@ -55,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.23` (`config/config.php`) |
+| Version | `0.5.24` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -457,7 +457,8 @@ by 10 px; the final position is saved automatically. Areas are filled solid whit
 neutral grey outline. An area **with an owner** (auction winner or any assigned owner)
 uses the **Auction** border colour, and an area in a non-cancelled contract uses the
 **Contract** border colour — contract wins if the area is both. Both colours are chosen
-in the map toolbar and remembered per floor plan. Every area shows its label, and labels are always
+in the map toolbar and remembered per floor plan. Area cards in the bottom strip turn
+**red** when one of their dimensions is not a whole number. Every area shows its label, and labels are always
 stored and drawn in capitals; the font shrinks to fit the longest word, wraps onto up to
 two lines, and only falls back to an ellipsis when even that will not fit. Owner names
 and measured dimensions need a little more room, so they appear under the label once the
@@ -805,4 +806,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.23 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.24 · Built for the local `local_ASM` MariaDB instance.

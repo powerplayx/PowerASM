@@ -16,6 +16,16 @@ $hasPlan = $plan !== null;
 $imageWidth = $hasPlan ? (int) $plan['image_width'] : 0;
 $imageHeight = $hasPlan ? (int) $plan['image_height'] : 0;
 $scaleLabel = $scale > 0 ? number_format($scale, 2) . ' px/m' : 'Not calibrated';
+
+// A listed area turns red when one of its listed dimensions is not a whole number.
+$dimensionIsWhole = static function (?float $value): bool {
+    if ($value === null) {
+        return true;
+    }
+    $rounded = round($value, 2);
+
+    return abs($rounded - round($rounded)) < 0.005;
+};
 $calibrationMeters = is_array($calibration) && isset($calibration['meters']) ? (float) $calibration['meters'] : null;
 $calibrationP1 = is_array($calibration['p1'] ?? null) && count($calibration['p1']) >= 2 ? $calibration['p1'] : null;
 $calibrationP2 = is_array($calibration['p2'] ?? null) && count($calibration['p2']) >= 2 ? $calibration['p2'] : null;
@@ -453,11 +463,16 @@ $wrapShapeText = static function (string $text, int $maxChars, int $maxLines): a
                         <?php foreach ($shapes as $shape): ?>
                             <?php
                             $filmOwner = trim((string) ($shape['renter_company_en'] ?: $shape['renter_company_th'] ?: ''));
+                            $filmWidth = $shape['stored_width_m'] ?? $shape['measured_width_m'] ?? null;
+                            $filmHeight = $shape['stored_height_m'] ?? $shape['measured_height_m'] ?? null;
+                            $filmWarning = !$dimensionIsWhole($filmWidth !== null ? (float) $filmWidth : null)
+                                || !$dimensionIsWhole($filmHeight !== null ? (float) $filmHeight : null);
                             ?>
-                            <button type="button" class="shape-list__item" data-shape-select="<?= (int) $shape['id'] ?>">
+                            <button type="button" class="shape-list__item<?= $filmWarning ? ' shape-list__item--dimension-warning' : '' ?>"
+                                    data-shape-select="<?= (int) $shape['id'] ?>">
                                 <span class="shape-list__text">
                                     <strong><?= e($shape['label']) ?></strong>
-                                    <small>
+                                    <small class="shape-list__dimensions">
                                         <?= e($shape['dimensions']) ?><?= $shape['area_m2'] !== null ? ' · ' . e(number_format((float) $shape['area_m2'], 1)) . ' m²' : '' ?>
                                     </small>
                                     <?php if ($filmOwner !== ''): ?>

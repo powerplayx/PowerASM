@@ -328,6 +328,22 @@
             + (cfg.scale > 0 && total > 0 ? ' · ' + total.toFixed(1) + ' m² total' : '');
     }
 
+    function dimensionsAreWhole(shape) {
+        function whole(value) {
+            if (value === null || value === undefined || value === '' || !isFinite(Number(value))) {
+                return true;
+            }
+            var rounded = Math.round(Number(value) * 100) / 100;
+
+            return Math.abs(rounded - Math.round(rounded)) < 0.005;
+        }
+
+        var width = shape.width_m !== null && shape.width_m !== undefined ? shape.width_m : shape.measured_width_m;
+        var height = shape.height_m !== null && shape.height_m !== undefined ? shape.height_m : shape.measured_height_m;
+
+        return whole(width) && whole(height);
+    }
+
     function updateShapeListEntry(shape) {
         var item = document.querySelector('.shape-list__item[data-shape-select="' + shape.id + '"]');
         if (!item) {
@@ -343,7 +359,9 @@
         if (shape.area_m2 !== null && shape.area_m2 !== undefined && isFinite(Number(shape.area_m2))) {
             text += ' · ' + Number(shape.area_m2).toFixed(1) + ' m²';
         }
+        small.classList.add('shape-list__dimensions');
         small.textContent = text;
+        item.classList.toggle('shape-list__item--dimension-warning', !dimensionsAreWhole(shape));
     }
 
     function updateShapeDimensionData(polygon, shape) {
@@ -913,7 +931,8 @@
         if (list) {
             var button = document.createElement('button');
             button.type = 'button';
-            button.className = 'shape-list__item';
+            button.className = 'shape-list__item'
+                + (dimensionsAreWhole(shape) ? '' : ' shape-list__item--dimension-warning');
             button.setAttribute('data-shape-select', String(shape.id));
 
             var text = document.createElement('span');
@@ -921,6 +940,7 @@
             var strong = document.createElement('strong');
             strong.textContent = label;
             var small = document.createElement('small');
+            small.className = 'shape-list__dimensions';
             small.textContent = dimensions + (area !== '' ? ' · ' + area + ' m²' : '');
             text.appendChild(strong);
             text.appendChild(small);
@@ -1147,8 +1167,10 @@
                 strong.textContent = label;
             }
             if (small) {
+                small.classList.add('shape-list__dimensions');
                 small.textContent = dimensions + (area !== '' ? ' · ' + area + ' m²' : '');
             }
+            item.classList.toggle('shape-list__item--dimension-warning', !dimensionsAreWhole(shape));
             var ownerSmall = item.querySelector('.shape-list__owner');
             if (ownerName !== '') {
                 if (!ownerSmall) {
