@@ -30,6 +30,7 @@
     var backgroundToggle = document.getElementById('background-toggle');
     var logoToggle = document.getElementById('logo-toggle');
     var contractColorInput = document.getElementById('contract-color');
+    var auctionColorInput = document.getElementById('auction-color');
     var mapSettingsModal = document.getElementById('map-settings-modal');
     var mapSettingsOpeners = Array.prototype.slice.call(document.querySelectorAll('[data-map-settings-open]'));
     var mapSettingsClosers = Array.prototype.slice.call(document.querySelectorAll('[data-map-settings-close]'));
@@ -153,6 +154,7 @@
     var areaMoveMode = false;
     var logoDisplayMode = false;
     var contractBorderColor = '#2563eb';
+    var auctionBorderColor = '#f97316';
     var panState = null;
     var resizeState = null;
     var resizeHandleEl = null;
@@ -597,15 +599,50 @@
         return (polygon.getAttribute('data-has-contract') || '0') === '1';
     }
 
-    // Every area is neutral; only areas under contract get the custom colour.
+    function shapeHasAuction(polygon) {
+        return (polygon.getAttribute('data-has-auction') || '0') === '1';
+    }
+
+    // Contract is the strongest state, then an auction win, then neutral.
     function shapeStrokeFor(polygon) {
-        return shapeHasContract(polygon) ? contractBorderColor : '#94a3b8';
+        if (shapeHasContract(polygon)) {
+            return contractBorderColor;
+        }
+        if (shapeHasAuction(polygon)) {
+            return auctionBorderColor;
+        }
+
+        return '#94a3b8';
     }
 
     function refreshShapeStrokes() {
         document.querySelectorAll('.map-shape').forEach(function (polygon) {
             polygon.setAttribute('stroke', shapeStrokeFor(polygon));
         });
+    }
+
+    function applyAuctionBorderColor(value, remember) {
+        if (!/^#[0-9a-f]{6}$/i.test(value)) {
+            return;
+        }
+
+        auctionBorderColor = value.toLowerCase();
+        if (auctionColorInput) {
+            auctionColorInput.value = auctionBorderColor;
+        }
+        refreshShapeStrokes();
+
+        if (remember) {
+            try {
+                window.localStorage.setItem(
+                    'asm.floorplan.auctionColor.' + (app.getAttribute('data-plan-id') || 'default'),
+                    auctionBorderColor
+                );
+            } catch (error) {
+                /* localStorage can be unavailable */
+            }
+            setHint('Auction area border colour updated.');
+        }
     }
 
     function wrapSvgText(value, maxChars, maxLines) {
@@ -860,6 +897,7 @@
             'data-notes': notes,
             'data-renter-id': renterId,
             'data-has-contract': '0',
+            'data-has-auction': '0',
             'data-renter-name': ownerName,
             'data-renter-logo-url': shapeOwnerLogoUrl(shape),
             'data-shape-type': shape.shape_type || 'rect'
@@ -1073,7 +1111,7 @@
         polygon.setAttribute('points', pointsToAttribute(points));
         polygon.setAttribute('fill', '#ffffff');
         polygon.setAttribute('fill-opacity', '1');
-        polygon.setAttribute('stroke', shapeHasContract(polygon) ? contractBorderColor : '#94a3b8');
+        polygon.setAttribute('stroke', shapeStrokeFor(polygon));
         polygon.setAttribute('aria-label', accessibleLabel);
         polygon.setAttribute('data-label', label);
         polygon.setAttribute('data-color', color);
@@ -3805,6 +3843,30 @@
         });
         contractColorInput.addEventListener('change', function () {
             applyContractBorderColor(contractColorInput.value, true);
+        });
+    }
+
+    if (auctionColorInput) {
+        var storedAuctionColor = null;
+        try {
+            storedAuctionColor = window.localStorage.getItem(
+                'asm.floorplan.auctionColor.' + (app.getAttribute('data-plan-id') || 'default')
+            );
+        } catch (error) {
+            storedAuctionColor = null;
+        }
+
+        if (storedAuctionColor && /^#[0-9a-f]{6}$/i.test(storedAuctionColor)) {
+            applyAuctionBorderColor(storedAuctionColor, false);
+        } else {
+            refreshShapeStrokes();
+        }
+
+        auctionColorInput.addEventListener('input', function () {
+            applyAuctionBorderColor(auctionColorInput.value, false);
+        });
+        auctionColorInput.addEventListener('change', function () {
+            applyAuctionBorderColor(auctionColorInput.value, true);
         });
     }
 
