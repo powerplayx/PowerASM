@@ -22,7 +22,7 @@ if (str_contains($path, '..') || str_contains($path, "\0")) {
     exit('Bad request');
 }
 
-if (preg_match('#^/(app|config|database|scripts|storage|tests|views|\.git)(/|$)#i', $path)
+if (preg_match('#^/(app|config|database|lib|scripts|storage|tests|views|\.git)(/|$)#i', $path)
     || in_array($path, ['/README.md', '/router.php', '/composer.json', '/composer.lock'], true)
     || preg_match('/\.(sql|ini|md|log|sh)$/i', $path)
     || (basename($path) !== '' && str_starts_with(basename($path), '.'))) {

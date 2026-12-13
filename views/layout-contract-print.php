@@ -40,7 +40,11 @@ declare(strict_types=1);
         </form>
         <a class="btn btn--ghost btn--sm" href="<?= e(url('contract-print.php?id=' . (int) $contract['id'])) ?>">Values only</a>
         <a class="btn btn--ghost btn--sm" href="<?= e(url('contract-print.php?id=' . (int) $contract['id'] . '&bg=1')) ?>">With background</a>
-        <button type="button" class="btn btn--primary btn--sm" onclick="window.print()"><?= icon('download', 16) ?><span>Print</span></button>
+        <a class="btn btn--primary btn--sm"
+           href="<?= e(url('contract-pdf.php?id=' . (int) $contract['id'] . '&bg=' . ($showBackground ? '1' : '0'))) ?>"
+           target="_blank" rel="noopener">
+            <?= icon('download', 16) ?><span>Print PDF</span>
+        </a>
     </div>
 </header>
 

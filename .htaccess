@@ -9,7 +9,7 @@ DirectoryIndex index.php
 </IfModule>
 
 # Never serve internal application files or uploaded floor plans directly.
-RedirectMatch 404 ^/(app|config|database|scripts|storage|tests|views)(/|$)
+RedirectMatch 404 ^/(app|config|database|lib|scripts|storage|tests|views)(/|$)
 
 <FilesMatch "^(\.|README\.md$|router\.php$|composer\.(json|lock)$)">
     Require all denied

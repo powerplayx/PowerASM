@@ -55,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.20` (`config/config.php`) |
+| Version | `0.5.21` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -379,9 +379,11 @@ selector to recalculate an existing contract, or **Manual amounts** to type the 
 by hand.
 
 Print **values only** when using pre-printed carbon forms, or **with background** when
-printing the scanned form on plain paper. **Only an administrator can replace the
-contract background** (the upload field is hidden for other roles); scans are kept under
-`storage/contracts/backgrounds/` and served by `contract-background.php`.
+printing the scanned form on plain paper. **Print PDF** builds the A4 file on the server
+(FPDF, with the bundled Thai font), applies your print offset, and opens the PDF ready to
+print. **Only an administrator can replace the contract background** (the upload field is
+hidden for other roles); scans are kept under `storage/contracts/backgrounds/` and served
+by `contract-background.php`.
 
 Administrator, Manager and the **Contract** role can cancel a contract. Cancelled
 contracts remain visible as read-only records. Register and Viewer roles cannot cancel.
@@ -549,6 +551,7 @@ rescales all existing shapes.
 ├── customer-logo.php, brand-logo.php       # customer logo (auth) / brand mark endpoints
 ├── auctions.php, auction-new.php, auction.php, auction-stage.php
 ├── contracts.php, contract-new.php, contract.php
+├── contract-pdf.php                        # server-side A4 PDF (FPDF + Thai font)
 ├── contract-preview.php                    # A4 drag-to-align preview
 ├── contract-print.php                      # values-only / with-background printout
 ├── contract-background.php                 # contract form scan endpoint
@@ -579,6 +582,7 @@ rescales all existing shapes.
 │   ├── contracts/backgrounds/              # scanned contract forms
 │   ├── tb_zipcode-1.json                   # Thai postcode source data
 │   └── customer.json                       # legacy exhibitor export for import
+├── lib/fpdf/                               # bundled FPDF + Angsana New Thai font
 ├── config/config.php                       # credentials & settings
 ├── database/schema.sql                     # schema reference
 ├── scripts/
@@ -796,4 +800,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.20 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.21 · Built for the local `local_ASM` MariaDB instance.
