@@ -515,6 +515,16 @@ final class Contract
         foreach (array_keys(self::FIELDS) as $key) {
             $result[$key] = is_array($data) && isset($data[$key]) ? (string) $data[$key] : '';
         }
+
+        // The printed date always follows the contract's date option, even for
+        // contracts created before the option existed or when it was changed
+        // without touching the stored text.
+        $result['contract_date'] = self::formatDate(
+            (string) ($contract['contract_date'] ?? ''),
+            (string) ($contract['date_style'] ?? 'thai'),
+            (string) ($contract['date_custom'] ?? '')
+        );
+
         return $result;
     }
 
