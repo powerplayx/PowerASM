@@ -103,14 +103,7 @@ final class Floorplan
                         FROM contract_areas ca
                         INNER JOIN contracts c ON c.id = ca.contract_id
                         WHERE ca.shape_id = s.id AND c.status <> \'cancelled\'
-                    ) AS has_contract,
-                    EXISTS (
-                        SELECT 1
-                        FROM auction_areas aa
-                        INNER JOIN auction_entries ae
-                            ON ae.auction_id = aa.auction_id AND ae.status = \'winner\'
-                        WHERE aa.shape_id = s.id
-                    ) AS has_auction_win
+                    ) AS has_contract
              FROM floorplan_shapes s
              LEFT JOIN areas a ON a.id = s.area_id
              LEFT JOIN customer_registrations cr ON cr.id = s.customer_registration_id

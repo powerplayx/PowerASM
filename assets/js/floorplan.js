@@ -599,16 +599,16 @@
         return (polygon.getAttribute('data-has-contract') || '0') === '1';
     }
 
-    function shapeHasAuction(polygon) {
-        return (polygon.getAttribute('data-has-auction') || '0') === '1';
+    function shapeHasOwner(polygon) {
+        return (polygon.getAttribute('data-has-owner') || '0') === '1';
     }
 
-    // Contract is the strongest state, then an auction win, then neutral.
+    // Contract wins, then any owner uses the Auction colour, then neutral.
     function shapeStrokeFor(polygon) {
         if (shapeHasContract(polygon)) {
             return contractBorderColor;
         }
-        if (shapeHasAuction(polygon)) {
+        if (shapeHasOwner(polygon)) {
             return auctionBorderColor;
         }
 
@@ -897,7 +897,7 @@
             'data-notes': notes,
             'data-renter-id': renterId,
             'data-has-contract': '0',
-            'data-has-auction': '0',
+            'data-has-owner': '0',
             'data-renter-name': ownerName,
             'data-renter-logo-url': shapeOwnerLogoUrl(shape),
             'data-shape-type': shape.shape_type || 'rect'

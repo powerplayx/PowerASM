@@ -220,7 +220,7 @@ $wrapShapeText = static function (string $text, int $maxChars, int $maxLines): a
                     <input type="color" id="contract-color" value="#2563eb" aria-label="Contract area border colour">
                 </label>
 
-                <label class="map-owner-color" title="Border colour for areas won at auction">
+                <label class="map-owner-color" title="Border colour for areas with an owner (auction winners and assigned owners)">
                     <span>Auction</span>
                     <input type="color" id="auction-color" value="#f97316" aria-label="Auction winner area border colour">
                 </label>
@@ -311,10 +311,11 @@ $wrapShapeText = static function (string $text, int $maxChars, int $maxLines): a
                             ?>
                             <?php
                             $shapeContracted = (int) ($shape['has_contract'] ?? 0) > 0;
-                            $shapeAuction = (int) ($shape['has_auction_win'] ?? 0) > 0;
+                            $shapeOwned = (int) ($shape['customer_registration_id'] ?? 0) > 0;
+                            // Contract wins, then any owner uses the Auction colour.
                             $shapeStroke = $shapeContracted
                                 ? '#2563eb'
-                                : ($shapeAuction ? '#f97316' : '#94a3b8');
+                                : ($shapeOwned ? '#f97316' : '#94a3b8');
                             ?>
                             <g class="map-shape-group<?= $shapeLogoSize > 0 ? ' has-owner-logo' : '' ?>">
                                 <polygon class="map-shape"
@@ -345,7 +346,7 @@ $wrapShapeText = static function (string $text, int $maxChars, int $maxLines): a
                                          data-notes="<?= e((string) ($shape['notes'] ?? '')) ?>"
                                          data-renter-id="<?= (int) ($shape['customer_registration_id'] ?? 0) ?>"
                                          data-has-contract="<?= $shapeContracted ? '1' : '0' ?>"
-                                         data-has-auction="<?= $shapeAuction ? '1' : '0' ?>"
+                                         data-has-owner="<?= $shapeOwned ? '1' : '0' ?>"
                                          data-renter-name="<?= e($shapeOwner) ?>"
                                          data-renter-logo-url="<?= e((string) ($shape['renter_logo_url'] ?? '')) ?>"
                                          data-shape-type="<?= e((string) $shape['shape_type']) ?>"></polygon>
