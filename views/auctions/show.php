@@ -49,6 +49,7 @@ page_head(\App\Models\Auction::label($auction), (string) $auction['code'] . ' ·
             <header class="card__head auction-areas-head">
                 <div>
                     <h2>Ready areas</h2>
+                    <p class="auction-areas-round"><?= e(\App\Models\Auction::label($auction)) ?></p>
                     <p>Areas available to win in this auction round. You can select more than one.</p>
                 </div>
                 <span class="badge badge--teal"><?= count($areas) ?> selected</span>

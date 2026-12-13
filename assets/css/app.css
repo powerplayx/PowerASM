@@ -7009,6 +7009,13 @@ body.app-body {
     align-items: center;
 }
 
+.auction-areas-round {
+    margin: -2px 0 3px;
+    color: var(--slate-600);
+    font-size: 13px;
+    font-weight: 600;
+}
+
 .auction-area-tools {
     display: flex;
     align-items: center;
