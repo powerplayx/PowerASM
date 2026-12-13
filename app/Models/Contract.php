@@ -380,6 +380,70 @@ final class Contract
     }
 
     /**
+     * Contracts dated inside a calendar range, with their areas summarised for
+     * the month view (owner, labels and total m²).
+     *
+     * @return list<array<string, mixed>>
+     */
+    public static function forCalendar(string $startDate, string $endDate, ?int $areaId = null): array
+    {
+        $params = [$startDate, $endDate];
+        $sql = 'SELECT c.* FROM contracts c
+                WHERE c.contract_date >= ? AND c.contract_date <= ?
+                  AND c.status <> \'cancelled\'';
+        if ($areaId !== null && $areaId > 0) {
+            $sql .= ' AND EXISTS (
+                        SELECT 1 FROM contract_areas ca
+                        INNER JOIN floorplan_shapes s ON s.id = ca.shape_id
+                        WHERE ca.contract_id = c.id AND s.area_id = ?
+                      )';
+            $params[] = $areaId;
+        }
+        $sql .= ' ORDER BY c.contract_date ASC, c.id ASC';
+
+        $rows = Database::fetchAll($sql, $params);
+        if ($rows === []) {
+            return [];
+        }
+
+        $ids = array_map(static fn (array $row): int => (int) $row['id'], $rows);
+        $placeholders = implode(',', array_fill(0, count($ids), '?'));
+        $areas = Database::fetchAll(
+            "SELECT contract_id, label, owner_name, area_size
+             FROM contract_areas WHERE contract_id IN ({$placeholders}) ORDER BY id ASC",
+            $ids
+        );
+
+        $byContract = [];
+        foreach ($areas as $area) {
+            $byContract[(int) $area['contract_id']][] = $area;
+        }
+
+        foreach ($rows as &$row) {
+            $list = $byContract[(int) $row['id']] ?? [];
+            $total = 0.0;
+            $labels = [];
+            $owners = [];
+            foreach ($list as $area) {
+                $total += (float) ($area['area_size'] ?? 0);
+                if (trim((string) $area['label']) !== '') {
+                    $labels[] = (string) $area['label'];
+                }
+                if (trim((string) ($area['owner_name'] ?? '')) !== '') {
+                    $owners[] = (string) $area['owner_name'];
+                }
+            }
+            $row['area_rows'] = $list;
+            $row['area_labels'] = implode(', ', array_unique($labels));
+            $row['area_total'] = $total;
+            $row['owner_label'] = implode(', ', array_unique($owners)) ?: (string) ($row['owner_name'] ?? '');
+        }
+        unset($row);
+
+        return $rows;
+    }
+
+    /**
      * @return list<array<string, mixed>>
      */
     public static function all(): array

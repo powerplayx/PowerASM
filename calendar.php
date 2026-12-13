@@ -5,6 +5,7 @@ declare(strict_types=1);
 require __DIR__ . '/app/bootstrap.php';
 
 use App\Models\Area;
+use App\Models\Contract;
 use App\Models\Reservation;
 
 $user = require_login();
@@ -40,13 +41,31 @@ $reservations = Reservation::forCalendar(
 $days = [];
 for ($i = 0; $i < 42; $i++) {
     $date = $gridStart->modify("+{$i} days");
-    $days[$date->format('Y-m-d')] = ['date' => $date, 'events' => []];
+    $days[$date->format('Y-m-d')] = ['date' => $date, 'events' => [], 'contracts' => []];
 }
 
 foreach ($reservations as $reservation) {
     $key = substr((string) $reservation['starts_at'], 0, 10);
     if (isset($days[$key])) {
         $days[$key]['events'][] = $reservation;
+    }
+}
+
+// Contracts appear on their own date, with owner and area size. They need
+// reservations.create to open, so only show them when the role can.
+$showContracts = can('reservations.create');
+$contracts = $showContracts
+    ? Contract::forCalendar(
+        $gridStart->format('Y-m-d'),
+        $gridEnd->format('Y-m-d'),
+        $areaId > 0 ? $areaId : null
+    )
+    : [];
+
+foreach ($contracts as $contract) {
+    $key = substr((string) $contract['contract_date'], 0, 10);
+    if (isset($days[$key])) {
+        $days[$key]['contracts'][] = $contract;
     }
 }
 
@@ -65,4 +84,6 @@ $nextMonth = $monthStart->modify('+1 month')->format('Y-m');
     'prevMonth' => $prevMonth,
     'nextMonth' => $nextMonth,
     'totalEvents' => count($reservations),
+    'totalContracts' => count($contracts),
+    'showContracts' => $showContracts,
 ]);

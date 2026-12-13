@@ -7,14 +7,17 @@ declare(strict_types=1);
 /** @var list<array<string, mixed>> $areas */
 /** @var int $areaId */
 /** @var int $totalEvents */
+/** @var int $totalContracts */
+/** @var bool $showContracts */
 
 $headActions = '';
 
-page_head(
-    'Calendar',
-    $monthStart->format('F Y') . ' · ' . $totalEvents . ($totalEvents === 1 ? ' booking' : ' bookings') . ' in view',
-    $headActions
-);
+$summary = $monthStart->format('F Y') . ' · ' . $totalEvents . ($totalEvents === 1 ? ' booking' : ' bookings');
+if ($showContracts) {
+    $summary .= ' · ' . $totalContracts . ($totalContracts === 1 ? ' contract' : ' contracts');
+}
+
+page_head('Calendar', $summary . ' in view', $headActions);
 
 $monthQuery = static function (array $overrides = []) use ($areaId): string {
     $query = array_filter([
@@ -66,6 +69,12 @@ $monthQuery = static function (array $overrides = []) use ($areaId): string {
             </a>
         <?php endif; ?>
     <?php endforeach; ?>
+    <?php if ($showContracts): ?>
+        <span class="legend-item legend-item--static">
+            <span class="area-dot"<?= area_color_style('#4338ca') ?>></span>
+            Contracts
+        </span>
+    <?php endif; ?>
 </div>
 
 <div class="calendar-scroll">
@@ -90,6 +99,33 @@ $monthQuery = static function (array $overrides = []) use ($areaId): string {
                 </div>
 
                 <div class="calendar-events">
+                    <?php foreach (array_slice($day['contracts'], 0, 2) as $contract): ?>
+                        <?php
+                        $contractOwner = trim((string) ($contract['owner_label'] ?? ''));
+                        if ($contractOwner === '') {
+                            $contractOwner = trim((string) ($contract['customer_name'] ?? ''));
+                        }
+                        $contractSize = (float) ($contract['area_total'] ?? 0);
+                        $contractStatus = (string) $contract['status'];
+                        $contractMeta = \App\Models\Contract::STATUSES[$contractStatus] ?? ucfirst($contractStatus);
+                        $contractTitle = 'Contract ' . (string) $contract['contract_no']
+                            . ' · ' . fmt_date((string) $contract['contract_date'], 'd M Y')
+                            . ' · ' . ($contractOwner !== '' ? $contractOwner : 'No owner')
+                            . (trim((string) $contract['area_labels']) !== '' ? ' · ' . $contract['area_labels'] : '')
+                            . ' · ' . number_format($contractSize, 1) . ' m²'
+                            . ' · ' . $contractMeta;
+                        ?>
+                        <a class="cal-chip cal-chip--contract"
+                           href="<?= e(url('contract.php?id=' . (int) $contract['id'])) ?>"
+                           title="<?= e($contractTitle) ?>">
+                            <span class="cal-chip__icon"><?= icon('file-text', 11) ?></span>
+                            <span class="cal-chip__title"><?= e($contractOwner !== '' ? $contractOwner : 'Contract') ?> · <?= e(number_format($contractSize, 1)) ?> m²</span>
+                        </a>
+                    <?php endforeach; ?>
+                    <?php if (count($day['contracts']) > 2): ?>
+                        <span class="cal-more">+<?= count($day['contracts']) - 2 ?> contracts</span>
+                    <?php endif; ?>
+
                     <?php foreach (array_slice($day['events'], 0, 4) as $event): ?>
                         <?php $status = status_meta((string) $event['status']); ?>
                         <a class="cal-chip cal-chip--<?= e($status['tone']) ?>"
