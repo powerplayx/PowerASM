@@ -110,7 +110,7 @@ page_head('Create contract', 'Choose the area owner first, then select the areas
                                    data-type-price="<?= e((string) $typePrice) ?>"
                                    <?= selected($form['area_type_code'], $typeCode) ?>>
                             <span>
-                                <strong><?= e($typeCode) ?> · <?= e((string) $type['description']) ?></strong>
+                                <strong><?= e(\App\Models\Contract::typeLabel($type)) ?></strong>
                                 <small>
                                     <?= e(rtrim(rtrim(number_format($typeFull, 2, '.', ''), '0'), '.')) ?>% full ·
                                     <?= e(rtrim(rtrim(number_format($typeHalf, 2, '.', ''), '0'), '.')) ?>% half ·

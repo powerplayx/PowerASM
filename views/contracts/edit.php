@@ -200,7 +200,7 @@ $editable = !$isCancelled;
                                         data-type-free="<?= e((string) $typeFree) ?>"
                                         data-type-price="<?= e((string) $typePrice) ?>"
                                         <?= selected((string) ($contract['area_type_code'] ?? ''), $typeCode) ?>>
-                                    <?= e($typeCode) ?> · <?= e((string) $type['description']) ?> (<?= e(number_format($typePrice, 2, '.', ',')) ?> ฿/m²)
+                                    <?= e(\App\Models\Contract::typeLabel($type)) ?> (<?= e(number_format($typePrice, 2, '.', ',')) ?> ฿/m²)
                                 </option>
                             <?php endforeach; ?>
                         </select>

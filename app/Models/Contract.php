@@ -112,6 +112,30 @@ final class Contract
     }
 
     /**
+     * Label for an area type without repeating the code: the seeded
+     * descriptions already start with it ("1.1 หมวด…").
+     *
+     * @param array<string, mixed> $type
+     */
+    public static function typeLabel(array $type): string
+    {
+        $code = trim((string) ($type['code'] ?? ''));
+        $description = trim((string) ($type['description'] ?? ''));
+
+        if ($code === '') {
+            return $description;
+        }
+        if ($description === '') {
+            return $code;
+        }
+        if (preg_match('/^' . preg_quote($code, '/') . '(\s|$)/u', $description) === 1) {
+            return $description;
+        }
+
+        return $code . ' · ' . $description;
+    }
+
+    /**
      * @return array<string, mixed>|null
      */
     public static function areaType(?string $code): ?array
