@@ -55,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.30` (`config/config.php`) |
+| Version | `0.5.31` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -296,7 +296,7 @@ rounds. **Declare winner** accepts the winning Auction No. after a confirmation 
 assigns the round's ready areas to that customer — this changes the area owner, so the
 confirmation is required. The winner must already be on the lucky-draw list; the previous
 winner, if any, returns to the waiting list. A blank auction name is saved as
-**Auction #date time** (for example `Auction #Dec 13, 19:45`), and older rounds with an
+**Auction #date time** (for example `Auction # Dec 13, 19:45`), and older rounds with an
 empty name display the same fallback. Create a round, select one or more floor-plan areas that are ready for auction
 (the ready-area list can be filtered by area name or owner), then check customers in by entering their **Auction No.** The customer must already
 exist in Customer records. Each round keeps its own waiting list, prevents the same
@@ -810,4 +810,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.30 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.31 · Built for the local `local_ASM` MariaDB instance.
