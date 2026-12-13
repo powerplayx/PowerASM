@@ -54,7 +54,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.1` (`config/config.php`) |
+| Version | `0.5.2` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -309,6 +309,11 @@ full-page A4 workspace (`contract-preview.php`) with zoom controls (50–250%) a
 scrolling. Drag any value on the preview, or use the arrow keys after focusing it, to
 align the printout with a pre-printed carbon form. **Save positions** stores the layout
 per contract.
+
+**Contract date option** — choose how the date prints: **Thai** (`1 ธ.ค. 2569`),
+**English** (`Dec 1, 2026`) or **Custom** (any text, e.g. for a special signing day). The
+editor and the create form show a live preview of the printed date; a custom style needs
+its text. Existing contracts keep their stored date until saved again.
 
 **Preview with background** (`contract-preview.php?id=…&view=1`) shows the finished
 contract over the scanned form on screen — read-only, with zoom, and without any print
@@ -772,4 +777,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.1 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.2 · Built for the local `local_ASM` MariaDB instance.

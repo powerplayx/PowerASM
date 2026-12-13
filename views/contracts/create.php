@@ -222,6 +222,30 @@ page_head('Create contract', 'Choose the area owner first, then select the areas
                         <?php if (isset($errors['contract_date'])): ?><p class="field__error"><?= e($errors['contract_date']) ?></p><?php endif; ?>
                     </div>
                 </div>
+                <div class="form-row">
+                    <div class="field<?= isset($errors['date_style']) ? ' has-error' : '' ?>">
+                        <label for="contract-date-style">Contract date option</label>
+                        <select id="contract-date-style" name="date_style">
+                            <?php foreach (\App\Models\Contract::DATE_STYLES as $styleKey => $styleLabel): ?>
+                                <option value="<?= e($styleKey) ?>"<?= selected($form['date_style'], $styleKey) ?>>
+                                    <?= e($styleLabel) ?> — <?= e(match ($styleKey) {
+                                        'thai' => '1 ธ.ค. 2569',
+                                        'english' => 'Dec 1, 2026',
+                                        default => 'your own text',
+                                    }) ?>
+                                </option>
+                            <?php endforeach; ?>
+                        </select>
+                        <?php if (isset($errors['date_style'])): ?><p class="field__error"><?= e($errors['date_style']) ?></p><?php endif; ?>
+                        <p class="field__hint">Prints as <strong data-date-preview>—</strong></p>
+                    </div>
+                    <div class="field<?= isset($errors['date_custom']) ? ' has-error' : '' ?>">
+                        <label for="contract-date-custom">Custom date text <span class="optional">used when Custom</span></label>
+                        <input id="contract-date-custom" name="date_custom" type="text" maxlength="120"
+                               value="<?= e($form['date_custom']) ?>" placeholder="e.g. 1 December 2026">
+                        <?php if (isset($errors['date_custom'])): ?><p class="field__error"><?= e($errors['date_custom']) ?></p><?php endif; ?>
+                    </div>
+                </div>
                 <div class="field<?= isset($errors['form_code']) ? ' has-error' : '' ?>">
                     <label for="contract-form-code">Pre-printed form code <span class="optional">optional</span></label>
                     <input id="contract-form-code" name="form_code" type="text" maxlength="80" value="<?= e($form['form_code']) ?>" placeholder="e.g. MTX2026-CAR-001">
@@ -265,4 +289,5 @@ page_head('Create contract', 'Choose the area owner first, then select the areas
 </form>
 
 <script src="<?= e(asset('js/contract-pricing.js')) ?>" defer></script>
+<script src="<?= e(asset('js/contract-date.js')) ?>" defer></script>
 <script src="<?= e(asset('js/contract-new.js')) ?>" defer></script>

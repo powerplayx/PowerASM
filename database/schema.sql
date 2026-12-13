@@ -225,6 +225,8 @@ CREATE TABLE IF NOT EXISTS contracts (
     id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
     contract_no VARCHAR(40) NOT NULL,
     contract_date DATE NOT NULL,
+    date_style VARCHAR(10) NOT NULL DEFAULT 'thai',
+    date_custom VARCHAR(120) NULL,
     form_code VARCHAR(80) NULL,
     area_shape_id BIGINT UNSIGNED NULL,
     owner_customer_id BIGINT UNSIGNED NULL,

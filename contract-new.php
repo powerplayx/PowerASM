@@ -63,6 +63,8 @@ $form = [
     'owner_customer_id' => $initialOwnerId,
     'area_shape_ids' => $initialAreaIds,
     'customer_registration_id' => $initialOwnerId,
+    'date_style' => 'thai',
+    'date_custom' => '',
     'area_type_code' => '',
     'discount_other' => 0.0,
     'booked' => false,
@@ -80,6 +82,8 @@ if (is_post()) {
     $form['owner_customer_id'] = (int) ($_POST['owner_customer_id'] ?? 0);
     $form['area_shape_ids'] = array_values(array_unique(array_filter(array_map('intval', (array) ($_POST['area_shape_ids'] ?? [])))));
     $form['customer_registration_id'] = (int) ($_POST['customer_registration_id'] ?? 0);
+    $form['date_style'] = (string) ($_POST['date_style'] ?? 'thai');
+    $form['date_custom'] = trim((string) ($_POST['date_custom'] ?? ''));
     $form['area_type_code'] = trim((string) ($_POST['area_type_code'] ?? ''));
     $form['discount_other'] = max(0.0, (float) str_replace(',', '', (string) ($_POST['discount_other'] ?? '0')));
     $form['booked'] = isset($_POST['booked']);
@@ -96,6 +100,15 @@ if (is_post()) {
     }
     if (mb_strlen($form['form_code']) > 80) {
         $errors['form_code'] = 'The form code cannot be longer than 80 characters.';
+    }
+    if (!array_key_exists($form['date_style'], Contract::DATE_STYLES)) {
+        $errors['date_style'] = 'Choose a contract date option.';
+    }
+    if ($form['date_style'] === 'custom' && $form['date_custom'] === '') {
+        $errors['date_custom'] = 'Enter the custom date text.';
+    }
+    if (mb_strlen($form['date_custom']) > 120) {
+        $errors['date_custom'] = 'The custom date cannot be longer than 120 characters.';
     }
     if (!isset($owners[$form['owner_customer_id']])) {
         $errors['owner_customer_id'] = 'Choose the owner whose areas are being contracted.';
@@ -167,7 +180,7 @@ if (is_post()) {
         $areaSize = $totalM2 > 0 ? number_format($totalM2, 2, '.', '') : '';
         $data = Contract::normalizeData(array_merge([
             'contract_no' => $form['contract_no'],
-            'contract_date' => date('d/m/Y', strtotime($form['contract_date'])),
+            'contract_date' => Contract::formatDate($form['contract_date'], $form['date_style'], $form['date_custom']),
             'contract_person' => (string) (($customer['contact1_name'] ?? '') !== ''
                 ? $customer['contact1_name']
                 : ($customer['acc_contact_name'] ?? '')),
@@ -189,6 +202,8 @@ if (is_post()) {
             $id = Contract::create([
                 'contract_no' => $form['contract_no'],
                 'contract_date' => $form['contract_date'],
+                'date_style' => $form['date_style'],
+                'date_custom' => $form['date_custom'] !== '' ? $form['date_custom'] : null,
                 'form_code' => $form['form_code'] !== '' ? $form['form_code'] : null,
                 'area_shape_id' => (int) $selectedShapes[0]['id'],
                 'owner_customer_id' => $form['owner_customer_id'],

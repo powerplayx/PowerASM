@@ -120,6 +120,8 @@ $contractColumns = array_map(
     Database::fetchAll('SHOW COLUMNS FROM contracts')
 );
 $contractAdditions = [
+    'date_style' => "ADD COLUMN date_style VARCHAR(10) NOT NULL DEFAULT 'thai' AFTER contract_date",
+    'date_custom' => 'ADD COLUMN date_custom VARCHAR(120) NULL AFTER date_style',
     'area_type_code' => 'ADD COLUMN area_type_code VARCHAR(8) NULL AFTER area_size',
     'total_sqm' => 'ADD COLUMN total_sqm DECIMAL(10,2) NULL AFTER area_type_code',
     'price_per_sqm' => 'ADD COLUMN price_per_sqm DECIMAL(12,2) NULL AFTER total_sqm',

@@ -29,3 +29,6 @@
 # Editors
 .idea/
 .vscode/
+
+# Scratch files from local testing
+/_*

@@ -69,6 +69,23 @@ final class Contract
 
     public const VAT_RATE = 0.07;
 
+    /** How the contract date is printed. */
+    public const DATE_STYLES = [
+        'thai' => 'Thai date',
+        'english' => 'English date',
+        'custom' => 'Custom text',
+    ];
+
+    public const THAI_MONTHS = [
+        1 => 'ม.ค.', 2 => 'ก.พ.', 3 => 'มี.ค.', 4 => 'เม.ย.', 5 => 'พ.ค.', 6 => 'มิ.ย.',
+        7 => 'ก.ค.', 8 => 'ส.ค.', 9 => 'ก.ย.', 10 => 'ต.ค.', 11 => 'พ.ย.', 12 => 'ธ.ค.',
+    ];
+
+    public const ENGLISH_MONTHS = [
+        1 => 'Jan', 2 => 'Feb', 3 => 'Mar', 4 => 'Apr', 5 => 'May', 6 => 'Jun',
+        7 => 'Jul', 8 => 'Aug', 9 => 'Sep', 10 => 'Oct', 11 => 'Nov', 12 => 'Dec',
+    ];
+
     /** Old SRS defaults for the two special discounts (percent). */
     public const BOOKED_DISCOUNT = 15.0;
 
@@ -265,6 +282,36 @@ final class Contract
         return is_array($stored) ? $stored : [];
     }
 
+    /**
+     * Render the contract date for printing.
+     *
+     *   thai     1 ธ.ค. 2569
+     *   english  Dec 1, 2026
+     *   custom   the text typed by the user
+     */
+    public static function formatDate(string $isoDate, string $style, string $custom = ''): string
+    {
+        $style = array_key_exists($style, self::DATE_STYLES) ? $style : 'thai';
+        if ($style === 'custom') {
+            return trim($custom);
+        }
+
+        $time = strtotime($isoDate);
+        if ($time === false) {
+            return '';
+        }
+
+        $day = (int) date('j', $time);
+        $month = (int) date('n', $time);
+        $year = (int) date('Y', $time);
+
+        if ($style === 'thai') {
+            return $day . ' ' . self::THAI_MONTHS[$month] . ' ' . ($year + 543);
+        }
+
+        return self::ENGLISH_MONTHS[$month] . ' ' . $day . ', ' . $year;
+    }
+
     private static function percent(float|int|string $value): float
     {
         return round(max(0.0, min(100.0, (float) $value)), 2);
@@ -359,6 +406,8 @@ final class Contract
             $id = Database::insert('contracts', [
             'contract_no' => $data['contract_no'],
             'contract_date' => $data['contract_date'],
+            'date_style' => $data['date_style'] ?? 'thai',
+            'date_custom' => $data['date_custom'] ?? null,
             'form_code' => $data['form_code'] ?? null,
             'area_shape_id' => $data['area_shape_id'],
             'owner_customer_id' => $data['owner_customer_id'],
@@ -423,7 +472,7 @@ final class Contract
     public static function update(int $id, array $data): void
     {
         $allowed = [
-            'contract_no', 'contract_date', 'form_code', 'owner_name', 'customer_name', 'area_label',
+            'contract_no', 'contract_date', 'date_style', 'date_custom', 'form_code', 'owner_name', 'customer_name', 'area_label',
             'area_size', 'area_type_code', 'total_sqm', 'price_per_sqm',
             'total_amount', 'pricing_json', 'status', 'background_path', 'layout_json', 'data_json',
             'area_shape_id', 'owner_customer_id', 'customer_registration_id',

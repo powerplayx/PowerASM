@@ -92,6 +92,31 @@ $editable = !$isCancelled;
                         <?php if (isset($errors['contract_date'])): ?><p class="field__error"><?= e($errors['contract_date']) ?></p><?php endif; ?>
                     </div>
                 </div>
+                <div class="form-row">
+                    <div class="field<?= isset($errors['date_style']) ? ' has-error' : '' ?>">
+                        <label for="contract-date-style">Contract date option</label>
+                        <select id="contract-date-style" name="date_style" <?= $isCancelled ? 'disabled' : '' ?>>
+                            <?php foreach (\App\Models\Contract::DATE_STYLES as $styleKey => $styleLabel): ?>
+                                <option value="<?= e($styleKey) ?>"<?= selected((string) ($contract['date_style'] ?? 'thai'), $styleKey) ?>>
+                                    <?= e($styleLabel) ?> — <?= e(match ($styleKey) {
+                                        'thai' => '1 ธ.ค. 2569',
+                                        'english' => 'Dec 1, 2026',
+                                        default => 'your own text',
+                                    }) ?>
+                                </option>
+                            <?php endforeach; ?>
+                        </select>
+                        <?php if (isset($errors['date_style'])): ?><p class="field__error"><?= e($errors['date_style']) ?></p><?php endif; ?>
+                        <p class="field__hint">Prints as <strong data-date-preview>—</strong></p>
+                    </div>
+                    <div class="field<?= isset($errors['date_custom']) ? ' has-error' : '' ?>">
+                        <label for="contract-date-custom">Custom date text <span class="optional">used when Custom</span></label>
+                        <input id="contract-date-custom" name="date_custom" type="text" maxlength="120"
+                               value="<?= e((string) ($contract['date_custom'] ?? '')) ?>" placeholder="e.g. 1 December 2026"
+                               <?= $isCancelled ? 'disabled' : '' ?>>
+                        <?php if (isset($errors['date_custom'])): ?><p class="field__error"><?= e($errors['date_custom']) ?></p><?php endif; ?>
+                    </div>
+                </div>
                 <div class="field<?= isset($errors['form_code']) ? ' has-error' : '' ?>">
                     <label for="contract-form-code">Pre-printed form code <span class="optional">optional</span></label>
                     <input id="contract-form-code" name="form_code" type="text" maxlength="80"
@@ -266,4 +291,5 @@ $editable = !$isCancelled;
 </form>
 
 <script src="<?= e(asset('js/contract-pricing.js')) ?>" defer></script>
+<script src="<?= e(asset('js/contract-date.js')) ?>" defer></script>
 <script src="<?= e(asset('js/contract-form.js')) ?>" defer></script>

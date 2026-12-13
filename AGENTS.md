@@ -49,6 +49,13 @@ Verify with `php scripts/publish.php --dry-run` (must report no changes) and by 
   runtime uploads or `*.xlsx`; `.gitignore` covers them. `config/config.example.php`
   is the tracked template.
 
+## Contract printing
+
+- The contract date prints in the format chosen per contract: Thai (`1 ธ.ค. 2569`),
+  English (`Dec 1, 2026`) or custom text (`date_style` / `date_custom` columns).
+  `App\Models\Contract::formatDate()` is the single formatter; keep the JS preview
+  in `assets/js/contract-date.js` in step with it.
+
 ## Other conventions
 
 - Database: `local_ASM` on `127.0.0.1`, credentials in `config/config.php`.

@@ -52,6 +52,8 @@ if (is_post()) {
     $contractNo = trim((string) ($_POST['contract_no'] ?? ''));
     $contractDate = trim((string) ($_POST['contract_date'] ?? ''));
     $formCode = trim((string) ($_POST['form_code'] ?? ''));
+    $dateStyle = (string) ($_POST['date_style'] ?? ($contract['date_style'] ?? 'thai'));
+    $dateCustom = trim((string) ($_POST['date_custom'] ?? ($contract['date_custom'] ?? '')));
     $status = (string) ($_POST['status'] ?? 'draft');
     $data = Contract::normalizeData($_POST['data'] ?? []);
     $layout = Contract::normalizeLayout(json_decode((string) ($_POST['layout_json'] ?? ''), true));
@@ -65,7 +67,9 @@ if (is_post()) {
     $pricing = null;
 
     $data['contract_no'] = $contractNo;
-    $data['contract_date'] = $contractDate !== '' ? date('d/m/Y', strtotime($contractDate)) : '';
+    $data['contract_date'] = $contractDate !== ''
+        ? Contract::formatDate($contractDate, $dateStyle, $dateCustom)
+        : '';
 
     if ($contractNo === '') {
         $errors['contract_no'] = 'Enter a contract number.';
@@ -80,6 +84,15 @@ if (is_post()) {
     }
     if (mb_strlen($formCode) > 80) {
         $errors['form_code'] = 'The form code cannot be longer than 80 characters.';
+    }
+    if (!array_key_exists($dateStyle, Contract::DATE_STYLES)) {
+        $errors['date_style'] = 'Choose a contract date option.';
+    }
+    if ($dateStyle === 'custom' && $dateCustom === '') {
+        $errors['date_custom'] = 'Enter the custom date text.';
+    }
+    if (mb_strlen($dateCustom) > 120) {
+        $errors['date_custom'] = 'The custom date cannot be longer than 120 characters.';
     }
     if (!in_array($status, ['draft', 'final'], true)) {
         $status = 'draft';
@@ -166,6 +179,8 @@ if (is_post()) {
         $changes = [
             'contract_no' => $contractNo,
             'contract_date' => $contractDate,
+            'date_style' => $dateStyle,
+            'date_custom' => $dateCustom !== '' ? $dateCustom : null,
             'form_code' => $formCode !== '' ? $formCode : null,
             'customer_name' => $data['customer_name'],
             'area_label' => $data['area_label'],
@@ -203,6 +218,8 @@ if (is_post()) {
     $contract = array_merge($contract, [
         'contract_no' => $contractNo,
         'contract_date' => $contractDate,
+        'date_style' => $dateStyle,
+        'date_custom' => $dateCustom !== '' ? $dateCustom : null,
         'form_code' => $formCode !== '' ? $formCode : null,
         'status' => $status,
         'background_path' => $backgroundPath,
