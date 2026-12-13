@@ -56,11 +56,38 @@ final class Auction
     /**
      * @param list<int> $shapeIds
      */
+    /** Fallback label shown when an auction has no name. */
+    public static function label(array $auction): string
+    {
+        $name = trim((string) ($auction['name'] ?? ''));
+        if ($name !== '') {
+            return $name;
+        }
+
+        $created = trim((string) ($auction['created_at'] ?? ''));
+        if ($created !== '') {
+            return self::defaultName($created);
+        }
+
+        return 'Auction #' . (string) ($auction['code'] ?? '');
+    }
+
+    /** "Auction #13/12/2026 19:45" — used for blank names. */
+    private static function defaultName(?string $at = null): string
+    {
+        $stamp = $at !== null && $at !== '' ? (int) strtotime($at) : time();
+        if ($stamp <= 0) {
+            $stamp = time();
+        }
+
+        return 'Auction #' . date('d/m/Y H:i', $stamp);
+    }
+
     public static function create(string $name, string $notes, array $shapeIds, int $floorplanId, int $userId): int
     {
         $name = trim($name);
         if ($name === '') {
-            $name = 'Auction round ' . date('d M Y H:i');
+            $name = self::defaultName();
         }
 
         return Database::transaction(function () use ($name, $notes, $shapeIds, $floorplanId, $userId): int {

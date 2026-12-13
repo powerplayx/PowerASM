@@ -53,7 +53,7 @@ page_head(
                     </div>
 
                     <h2 class="auction-card__title">
-                        <a href="<?= e($href) ?>"><?= e((string) $round['name']) ?></a>
+                        <a href="<?= e($href) ?>"><?= e(\App\Models\Auction::label($round)) ?></a>
                     </h2>
 
                     <div class="auction-card__stats">

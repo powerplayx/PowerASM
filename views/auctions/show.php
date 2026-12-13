@@ -34,7 +34,7 @@ $headActions = '<a class="btn btn--ghost" href="' . e(url('auctions.php')) . '">
     . icon($isOpen ? 'lock' : 'refresh', 17) . '<span>' . ($isOpen ? 'Close auction' : 'Reopen auction') . '</span></button>'
     . '</form>';
 
-page_head((string) $auction['name'], (string) $auction['code'] . ' · lucky-draw round', $headActions);
+page_head(\App\Models\Auction::label($auction), (string) $auction['code'] . ' · lucky-draw round', $headActions);
 ?>
 <?php if (!$isOpen): ?>
     <div class="alert alert--warning" role="alert">

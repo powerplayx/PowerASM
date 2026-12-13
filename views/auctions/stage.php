@@ -14,7 +14,7 @@ $waitingCount = count($waiting);
 <section class="stage-hero">
     <div>
         <p class="stage-eyebrow"><?= $winner !== null ? 'Winner announced' : 'Lucky draw · waiting list' ?></p>
-        <h1><?= e((string) $auction['name']) ?></h1>
+        <h1><?= e(\App\Models\Auction::label($auction)) ?></h1>
         <p class="stage-code"><?= e((string) $auction['code']) ?> · <?= $isOpen ? 'Open' : 'Closed' ?></p>
     </div>
     <div class="stage-counter">
