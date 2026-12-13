@@ -55,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.31` (`config/config.php`) |
+| Version | `0.5.32` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -428,6 +428,21 @@ Customer passwords and logo bytes (which were not present in the legacy file) ar
 imported. Old records without an auction code remain viewable with `—` displayed; they
 must be given a unique Auction No. before they can be saved, and every new or edited
 record requires one.
+
+### Replacing from the legacy database
+
+To replace the live registrations with the registration-desk table
+`local_mtxsrs.tb_customer` (only rows whose `reg_status` is not `X`):
+
+```bash
+php scripts/import-customers-db.php --dry-run
+php scripts/import-customers-db.php --replace
+```
+
+The current table is copied to `customer_registrations_backup_<timestamp>` first, and
+every area, contract and auction reference is remapped to the matching legacy customer
+(the legacy `cid` embedded in the old registration number, verified against the company
+name or tax ID). Rows without a registration number are skipped and reported.
 
 ![Customer record detail](docs/screenshots/customer-record.png)
 
@@ -810,4 +825,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.31 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.32 · Built for the local `local_ASM` MariaDB instance.
