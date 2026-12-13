@@ -267,6 +267,13 @@ final class Auction
                 throw new \DomainException('That entry is not linked to a customer record.');
             }
 
+            // Without ready areas there is nothing to hand over, so the floor
+            // plan would silently stay unchanged.
+            $areaRows = self::areas($auctionId);
+            if ($areaRows === []) {
+                throw new \DomainException('This round has no ready areas. Select the areas for the auction and save them before declaring a winner.');
+            }
+
             $company = trim((string) $entry['company_name']);
             if ($company === '') {
                 $customer = self::customerByAuctionNo($auctionNo);
@@ -288,7 +295,7 @@ final class Auction
             );
 
             $areasChanged = 0;
-            foreach (self::areas($auctionId) as $area) {
+            foreach ($areaRows as $area) {
                 $shapeId = (int) ($area['shape_id'] ?? 0);
                 if ($shapeId <= 0) {
                     continue;

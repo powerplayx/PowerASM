@@ -154,6 +154,13 @@ page_head((string) $auction['name'], (string) $auction['code'] . ' · lucky-draw
                     </div>
                 <?php endif; ?>
 
+                <?php if ($areas === []): ?>
+                    <div class="alert alert--warning" role="alert">
+                        <span class="alert__icon"><?= icon('alert-triangle', 20) ?></span>
+                        <p>This round has no ready areas, so declaring a winner cannot change any owner. Add the areas in <a href="#areas">Ready areas</a> above, save them, then declare the winner.</p>
+                    </div>
+                <?php endif; ?>
+
                 <?php if ($winnerEntry !== null): ?>
                     <div class="auction-winner-banner">
                         <span class="auction-winner-banner__badge"><?= icon('check', 14) ?> Winner</span>
@@ -179,10 +186,11 @@ page_head((string) $auction['name'], (string) $auction['code'] . ' · lucky-draw
                     <div class="field">
                         <label for="winner-auction-no">Winner Auction No.</label>
                         <input id="winner-auction-no" name="winner_auction_no" type="text" maxlength="64" required
-                               value="<?= e($winnerAuctionNo) ?>" placeholder="e.g. 229">
+                               value="<?= e($winnerAuctionNo) ?>" placeholder="e.g. 229"
+                               <?= $areas === [] ? 'disabled' : '' ?>>
                         <p class="field__hint">Numbers not on the lucky-draw list are rejected. The current owner is replaced on every ready area.</p>
                     </div>
-                    <button type="submit" class="btn btn--primary">
+                    <button type="submit" class="btn btn--primary" <?= $areas === [] ? 'disabled' : '' ?>>
                         <?= icon('check', 17) ?><span>Set winner…</span>
                     </button>
                 </form>
