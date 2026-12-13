@@ -5,7 +5,8 @@ declare(strict_types=1);
 /**
  * Bump the application version everywhere it is written down.
  *
- *   php scripts/version-bump.php            patch: 0.5.0 -> 0.5.1
+ *   php scripts/version-bump.php            next release: 0.5.0 -> 0.5.1
+ *                                            (0.5.99 -> 0.6.0, one minor per 100 updates)
  *   php scripts/version-bump.php --minor    0.5.1 -> 0.6.0
  *   php scripts/version-bump.php --major    0.6.0 -> 1.0.0
  *   php scripts/version-bump.php --set=0.5.0
@@ -57,7 +58,11 @@ if (isset($options['set']) && is_string($options['set'])) {
 } elseif (isset($options['minor'])) {
     $next = $major . '.' . ($minor + 1) . '.0';
 } else {
-    $next = $major . '.' . $minor . '.' . ($patch + 1);
+    // One release per update: 0.5.0 -> 0.5.1 ... -> 0.5.99, then 0.6.0.
+    // Every 100 updates the minor number moves up by 0.1 and the patch resets.
+    $next = $patch >= 99
+        ? $major . '.' . ($minor + 1) . '.0'
+        : $major . '.' . $minor . '.' . ($patch + 1);
 }
 
 $config = preg_replace(

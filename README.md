@@ -54,7 +54,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.0` (`config/config.php`) |
+| Version | `0.5.1` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -748,8 +748,9 @@ published update:
 php scripts/release.php               # bump + publish + commit + tag + push
 ```
 
-The individual steps are `php scripts/version-bump.php` (0.5.0 → 0.5.1, with
-`--minor`/`--major` for bigger jumps), `php scripts/publish.php`, then
+Each update gets the next patch (`0.5.0 → 0.5.1 … → 0.5.99 → 0.6.0`): every 100
+updates the minor number rises by 0.1 and the patch returns to 0. The individual steps are
+`php scripts/version-bump.php`, `php scripts/publish.php`, then
 `git add -A && git commit -m "PowerASM 0.5.1" && git tag v0.5.1`.
 
 The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gmail.com).
@@ -771,4 +772,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.0 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.1 · Built for the local `local_ASM` MariaDB instance.

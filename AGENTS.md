@@ -34,9 +34,10 @@ Verify with `php scripts/publish.php --dry-run` (must report no changes) and by 
 
 ## Versioning and GitHub
 
-- `config/config.php` holds `app.version` (currently **0.5.0**); it is shown in the sidebar
-  and busts the CSS/JS cache. It is the release version.
-- Every published update bumps the patch version:
+- `config/config.php` holds `app.version` — the release version. It is shown in the
+  sidebar and busts the CSS/JS cache; always read it, never hard-code it here.
+- Every published update gets the next version: `0.5.0 → 0.5.1 … → 0.5.99 → 0.6.0`
+  — one patch per update, and every 100 updates the minor goes up by 0.1 (patch 0).
 
   ```bash
   php scripts/release.php               # bump + publish + commit + tag + push
