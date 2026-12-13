@@ -215,11 +215,6 @@ $wrapShapeText = static function (string $text, int $maxChars, int $maxLines): a
                     <span>Logo</span>
                 </label>
 
-                <label class="map-owner-color" title="Border colour for areas with an owner">
-                    <span>Owner</span>
-                    <input type="color" id="owner-color" value="#f59e0b" aria-label="Owner area border colour">
-                </label>
-
                 <label class="map-owner-color" title="Border colour for areas under a contract">
                     <span>Contract</span>
                     <input type="color" id="contract-color" value="#2563eb" aria-label="Contract area border colour">
@@ -310,13 +305,8 @@ $wrapShapeText = static function (string $text, int $maxChars, int $maxLines): a
                             $ownerLogoY = $ownerTop + (($ownerBlockHeight - $shapeLogoSize) / 2);
                             ?>
                             <?php
-                            $shapeAssigned = (int) ($shape['customer_registration_id'] ?? 0) > 0;
                             $shapeContracted = (int) ($shape['has_contract'] ?? 0) > 0;
-                            $shapeStroke = $shapeContracted
-                                ? '#2563eb'
-                                : ($shapeAssigned
-                                    ? '#f59e0b'
-                                    : (strtolower((string) $shape['color']) === '#ffffff' ? '#94a3b8' : (string) $shape['color']));
+                            $shapeStroke = $shapeContracted ? '#2563eb' : '#94a3b8';
                             ?>
                             <g class="map-shape-group<?= $shapeLogoSize > 0 ? ' has-owner-logo' : '' ?>">
                                 <polygon class="map-shape"
@@ -455,7 +445,6 @@ $wrapShapeText = static function (string $text, int $maxChars, int $maxLines): a
                             $filmOwner = trim((string) ($shape['renter_company_en'] ?: $shape['renter_company_th'] ?: ''));
                             ?>
                             <button type="button" class="shape-list__item" data-shape-select="<?= (int) $shape['id'] ?>">
-                                <span class="shape-swatch" style="--shape-color:<?= e($shape['color']) ?>"></span>
                                 <span class="shape-list__text">
                                     <strong><?= e($shape['label']) ?></strong>
                                     <small>
@@ -543,13 +532,6 @@ $wrapShapeText = static function (string $text, int $maxChars, int $maxLines): a
                         <p class="field__hint shape-nudge-hint">Drag the selected area on the map to move it, or use the arrow keys to nudge it by 1 px. Hold Shift for 10 px.</p>
 
                         <div class="form-row">
-                            <div class="field">
-                                <label for="shape-color">Colour</label>
-                                <div class="color-field">
-                                    <input id="shape-color" name="color" type="color" value="#ffffff">
-                                    <span class="mono" id="shape-color-value">#ffffff</span>
-                                </div>
-                            </div>
                             <div class="field">
                                 <label for="shape-notes">Note <span class="optional">optional</span></label>
                                 <input id="shape-notes" name="notes" type="text" maxlength="255" placeholder="e.g. corner booth">

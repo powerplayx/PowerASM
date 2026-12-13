@@ -29,7 +29,6 @@
     var areaMoveToggle = document.querySelector('[data-move-area-toggle]');
     var backgroundToggle = document.getElementById('background-toggle');
     var logoToggle = document.getElementById('logo-toggle');
-    var ownerColorInput = document.getElementById('owner-color');
     var contractColorInput = document.getElementById('contract-color');
     var mapSettingsModal = document.getElementById('map-settings-modal');
     var mapSettingsOpeners = Array.prototype.slice.call(document.querySelectorAll('[data-map-settings-open]'));
@@ -153,7 +152,6 @@
     var bulkState = null;
     var areaMoveMode = false;
     var logoDisplayMode = false;
-    var ownerBorderColor = '#f59e0b';
     var contractBorderColor = '#2563eb';
     var panState = null;
     var resizeState = null;
@@ -595,83 +593,19 @@
         return String(shape.renter_logo_url || '').trim();
     }
 
-    function shapeStrokeColor(color) {
-        return String(color || '#ffffff').toLowerCase() === '#ffffff' ? '#94a3b8' : String(color || '#94a3b8');
-    }
-
-    function shapeHasOwner(polygon) {
-        return (polygon.getAttribute('data-renter-id') || '0') !== '0';
-    }
-
     function shapeHasContract(polygon) {
         return (polygon.getAttribute('data-has-contract') || '0') === '1';
     }
 
-    // A contract is the most specific state, so it wins over an owner colour.
+    // Every area is neutral; only areas under contract get the custom colour.
     function shapeStrokeFor(polygon) {
-        var color = polygon.getAttribute('data-color') || '#ffffff';
-        if (shapeHasContract(polygon)) {
-            return contractBorderColor;
-        }
-        if (shapeHasOwner(polygon)) {
-            return ownerBorderColor;
-        }
-
-        return shapeStrokeColor(color);
+        return shapeHasContract(polygon) ? contractBorderColor : '#94a3b8';
     }
 
     function refreshShapeStrokes() {
         document.querySelectorAll('.map-shape').forEach(function (polygon) {
             polygon.setAttribute('stroke', shapeStrokeFor(polygon));
         });
-    }
-
-    function applyOwnerBorderColor(value, remember) {
-        if (!/^#[0-9a-f]{6}$/i.test(value)) {
-            return;
-        }
-
-        ownerBorderColor = value.toLowerCase();
-        if (ownerColorInput) {
-            ownerColorInput.value = ownerBorderColor;
-        }
-        refreshShapeStrokes();
-
-        if (remember) {
-            try {
-                window.localStorage.setItem(
-                    'asm.floorplan.ownerColor.' + (app.getAttribute('data-plan-id') || 'default'),
-                    ownerBorderColor
-                );
-            } catch (error) {
-                /* localStorage can be unavailable */
-            }
-            setHint('Owner area border colour updated.');
-        }
-    }
-
-    function applyContractBorderColor(value, remember) {
-        if (!/^#[0-9a-f]{6}$/i.test(value)) {
-            return;
-        }
-
-        contractBorderColor = value.toLowerCase();
-        if (contractColorInput) {
-            contractColorInput.value = contractBorderColor;
-        }
-        refreshShapeStrokes();
-
-        if (remember) {
-            try {
-                window.localStorage.setItem(
-                    'asm.floorplan.contractColor.' + (app.getAttribute('data-plan-id') || 'default'),
-                    contractBorderColor
-                );
-            } catch (error) {
-                /* localStorage can be unavailable */
-            }
-            setHint('Contract area border colour updated.');
-        }
     }
 
     function wrapSvgText(value, maxChars, maxLines) {
@@ -902,7 +836,7 @@
             points: pointsToAttribute(points),
             fill: '#ffffff',
             'fill-opacity': '1',
-            stroke: renterId !== '0' ? ownerBorderColor : shapeStrokeColor(color),
+            stroke: '#94a3b8',
             'stroke-width': '2',
             'vector-effect': 'non-scaling-stroke',
             tabindex: '0',
@@ -944,10 +878,6 @@
             button.className = 'shape-list__item';
             button.setAttribute('data-shape-select', String(shape.id));
 
-            var swatch = document.createElement('span');
-            swatch.className = 'shape-swatch';
-            swatch.style.setProperty('--shape-color', color);
-
             var text = document.createElement('span');
             text.className = 'shape-list__text';
             var strong = document.createElement('strong');
@@ -963,7 +893,6 @@
                 text.appendChild(ownerSmall);
             }
 
-            button.appendChild(swatch);
             button.appendChild(text);
             list.appendChild(button);
             bindShapeListButton(button);
@@ -1144,9 +1073,7 @@
         polygon.setAttribute('points', pointsToAttribute(points));
         polygon.setAttribute('fill', '#ffffff');
         polygon.setAttribute('fill-opacity', '1');
-        polygon.setAttribute('stroke', shapeHasContract(polygon)
-            ? contractBorderColor
-            : (renterId !== '0' ? ownerBorderColor : shapeStrokeColor(color)));
+        polygon.setAttribute('stroke', shapeHasContract(polygon) ? contractBorderColor : '#94a3b8');
         polygon.setAttribute('aria-label', accessibleLabel);
         polygon.setAttribute('data-label', label);
         polygon.setAttribute('data-color', color);
@@ -1177,7 +1104,6 @@
         if (item) {
             var strong = item.querySelector('strong');
             var small = item.querySelector('small');
-            var swatch = item.querySelector('.shape-swatch');
 
             if (strong) {
                 strong.textContent = label;
@@ -1198,9 +1124,6 @@
                 ownerSmall.textContent = 'Owner: ' + ownerName;
             } else if (ownerSmall) {
                 ownerSmall.remove();
-            }
-            if (swatch) {
-                swatch.style.setProperty('--shape-color', color);
             }
         }
 
@@ -1830,7 +1753,7 @@
             points: pointsToAttribute(points),
             fill: '#ffffff',
             'fill-opacity': 1,
-            stroke: shapeStrokeColor(color || '#ffffff'),
+            stroke: '#94a3b8',
             'stroke-width': 2,
             'vector-effect': 'non-scaling-stroke',
             'class': 'draft-shape'
@@ -3645,7 +3568,7 @@
                 var draftPolygon = draftLayer.querySelector('polygon');
                 if (draftPolygon) {
                     draftPolygon.setAttribute('fill', '#ffffff');
-                    draftPolygon.setAttribute('stroke', shapeStrokeColor(colorInput.value));
+                    draftPolygon.setAttribute('stroke', '#94a3b8');
                 }
             }
         });
@@ -3858,30 +3781,6 @@
         setLogoMode(logoStored === '1', false);
         logoToggle.addEventListener('change', function () {
             setLogoMode(logoToggle.checked, true);
-        });
-    }
-
-    if (ownerColorInput) {
-        var storedOwnerColor = null;
-        try {
-            storedOwnerColor = window.localStorage.getItem(
-                'asm.floorplan.ownerColor.' + (app.getAttribute('data-plan-id') || 'default')
-            );
-        } catch (error) {
-            storedOwnerColor = null;
-        }
-
-        if (storedOwnerColor && /^#[0-9a-f]{6}$/i.test(storedOwnerColor)) {
-            applyOwnerBorderColor(storedOwnerColor, false);
-        } else {
-            refreshShapeStrokes();
-        }
-
-        ownerColorInput.addEventListener('input', function () {
-            applyOwnerBorderColor(ownerColorInput.value, false);
-        });
-        ownerColorInput.addEventListener('change', function () {
-            applyOwnerBorderColor(ownerColorInput.value, true);
         });
     }
 

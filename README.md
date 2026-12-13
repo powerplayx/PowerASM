@@ -55,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.7` (`config/config.php`) |
+| Version | `0.5.8` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -435,12 +435,9 @@ editor disables Width/Height; label, colour, note and renter can still be edited
 renter to **Vacant / no renter** to unlock resizing. Assigned area labels also show the
 owner name on the map, and the Areas on the map list shows the full owner under each area.
 With an area open in the editor, the **arrow keys nudge it by 1 px** and **Shift + arrow**
-by 10 px; the final position is saved automatically. Areas are filled solid white; the
-colour picker controls the outline, and new areas default to white with a neutral grey
-outline. Owner-assigned areas use a separate **Owner** border colour, selectable from the
-toolbar and remembered per floor plan. A **Contract** colour does the same for areas
-that appear in a contract that is not cancelled; it takes priority over the owner
-colour. Both pickers sit in the map toolbar and remember their choice per floor plan. Every area shows its label, and labels are always
+by 10 px; the final position is saved automatically. Areas are filled solid white with a neutral grey outline. The map no longer uses per-area or owner colours: every area has the same
+neutral grey outline, and areas that appear in a non-cancelled contract use the single
+**Contract** border colour chosen in the map toolbar (remembered per floor plan). Every area shows its label, and labels are always
 stored and drawn in capitals; the font shrinks to fit the longest word, wraps onto up to
 two lines, and only falls back to an ellipsis when even that will not fit. Owner names
 and measured dimensions need a little more room, so they appear under the label once the
@@ -784,4 +781,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.7 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.8 · Built for the local `local_ASM` MariaDB instance.
