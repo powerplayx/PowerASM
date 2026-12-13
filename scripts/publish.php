@@ -42,6 +42,7 @@ const DEFAULT_TARGET = '/home/deck/Documents/www/powerplayx.com/PowerASM';
 
 const EXCLUDED_PATHS = [
     '/storage/app-branding.json',
+    '/storage/contract-layout.json',
     '/storage/branding/',
     '/storage/customer-logos/',
     '/storage/floorplans/',

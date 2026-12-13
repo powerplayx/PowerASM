@@ -12,6 +12,7 @@
 /storage/branding/*
 !/storage/branding/.gitkeep
 /storage/app-branding.json
+/storage/contract-layout.json
 
 # Private / legacy customer data
 /storage/customer.json

@@ -8275,6 +8275,41 @@ input[name="extra_percent"] {
 
 .contract-print-sheet {
     width: 210mm;
+    /* Per-user printer calibration: negative X = left, positive Y = down. */
+    transform: translate(var(--print-offset-x, 0mm), var(--print-offset-y, 0mm));
+}
+
+.print-offset-form {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 8px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: #fff;
+}
+
+.print-offset-form__hint {
+    color: var(--slate-500);
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.print-offset-form label {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--slate-600);
+    font-size: 11.5px;
+    font-weight: 600;
+}
+
+.print-offset-form input[type="number"] {
+    width: 66px;
+    height: 28px;
+    padding: 3px 6px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
 }
 
 .contract-print-sheet .contract-sheet {

@@ -55,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.17` (`config/config.php`) |
+| Version | `0.5.18` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -313,10 +313,14 @@ name; edit it in **Contract customer**. A **Pre-printed form code** can be store
 tracking the physical carbon form. **Open A4 preview & align** opens a dedicated
 full-page A4 workspace (`contract-preview.php`) with zoom controls (50–250%) and
 scrolling. Drag any value on the preview, or use the arrow keys after focusing it, to
-align the printout with a pre-printed carbon form. **Save positions** stores the layout per contract and also as that user's default for
-new contracts. New contracts start from the user's saved layout; when they have none, the
-layout of their most recent contract is used and stored, otherwise the administrator's
-saved layout (or the built-in defaults) applies.
+align the printout with a pre-printed carbon form. **Save positions** saves one **global** field layout, shared by every user and every
+contract. Only an administrator can change it (the button is hidden and the POST is
+refused for other roles); it is stored in `storage/contract-layout.json` so it survives
+without a schema change.
+
+When printing, each user can set a **print offset in millimetres — X and Y separately**
+(e.g. `-2` = move 2 mm left, `3` = move 3 mm down) to correct an old or imprecise
+printer. The offset is remembered on their user account and shifts the whole sheet.
 
 **Contract date option** — choose how the date prints: **Thai** (`1 ธ.ค. 2569`),
 **English** (`Dec 1, 2026`) or **Custom** (any text, e.g. for a special signing day). The
@@ -790,4 +794,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.17 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.18 · Built for the local `local_ASM` MariaDB instance.

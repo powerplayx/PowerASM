@@ -7,8 +7,10 @@ declare(strict_types=1);
 /** @var array<string, mixed> $contract */
 /** @var bool $isCancelled */
 /** @var bool $viewMode */
+/** @var bool $canManage */
 
 $viewMode = $viewMode ?? false;
+$canManage = $canManage ?? false;
 ?>
 <!doctype html>
 <html lang="en">
@@ -40,17 +42,19 @@ $viewMode = $viewMode ?? false;
     <div class="contract-preview-toolbar__right">
         <?php if ($viewMode): ?>
             <span class="contract-preview-toolbar__hint">On-screen preview on the scanned form</span>
-            <?php if (!$isCancelled): ?>
+            <?php if (!$isCancelled && $canManage): ?>
                 <a class="btn btn--ghost btn--sm" href="<?= e(url('contract-preview.php?id=' . (int) $contract['id'])) ?>">
                     <?= icon('move', 16) ?><span>Edit &amp; align</span>
                 </a>
             <?php endif; ?>
         <?php else: ?>
-            <?php if (!$isCancelled): ?>
+            <?php if (!$isCancelled && $canManage): ?>
                 <button type="submit" form="contract-layout-form" class="btn btn--primary btn--sm"
-                        title="Save these positions on the contract and as your default for new contracts">
-                    <?= icon('check', 16) ?><span>Save positions</span>
+                        title="Save these positions for every user and every contract">
+                    <?= icon('check', 16) ?><span>Save global positions</span>
                 </button>
+            <?php elseif (!$canManage): ?>
+                <span class="contract-preview-toolbar__hint">Only an administrator can change the global positions.</span>
             <?php endif; ?>
             <a class="btn btn--ghost btn--sm" href="<?= e(url('contract-preview.php?id=' . (int) $contract['id'] . '&view=1')) ?>">
                 <?= icon('eye', 16) ?><span>Preview</span>

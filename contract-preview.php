@@ -24,18 +24,22 @@ if (is_post()) {
     $action = (string) ($_POST['action'] ?? '');
 
     if ($action === 'save_layout' && !$viewMode) {
+        if (!can('settings.manage')) {
+            http_response_code(403);
+            exit('Only an administrator can change the global contract positions.');
+        }
         if ($isCancelled) {
             flash('error', 'A cancelled contract cannot be edited.');
             redirect('contract-preview.php?id=' . $id);
         }
 
         $layout = Contract::normalizeLayout(json_decode((string) ($_POST['layout_json'] ?? ''), true));
+        Contract::saveGlobalLayout($layout);
         Contract::update($id, [
             'layout_json' => json_encode($layout, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES),
         ]);
-        Contract::rememberLayout((int) $user['id'], $layout);
-        Audit::log('contract.layout', 'Updated contract field positions and saved them as the user default', 'contract', $id);
-        flash('success', 'A4 field positions saved.');
+        Audit::log('contract.layout', 'Updated the global contract field positions', 'contract', $id);
+        flash('success', 'Global contract positions saved for every user.');
         redirect('contract-preview.php?id=' . $id);
     }
 }
@@ -56,5 +60,6 @@ if (!is_file(Contract::backgroundDirectory() . '/' . basename($background))) {
     'contractLayout' => Contract::layout($contract),
     'background' => $background,
     'isCancelled' => $isCancelled,
+    'canManage' => can('settings.manage'),
     'user' => $user,
 ], 'layout-contract-preview');

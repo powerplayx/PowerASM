@@ -635,45 +635,17 @@ final class Contract
     }
 
     /**
-     * The field layout a user starts a new contract with.
-     *
-     * Order: the layout saved on their user profile, then the layout of their
-     * most recent contract (which is then stored on the profile), then the
-     * administrator's saved layout, then the built-in defaults.
+     * The global contract field positions, shared by every user. Only an
+     * administrator can change them (see contract-preview.php); they live in
+     * storage/contract-layout.json so they survive without a schema change.
      *
      * @return array<string, array{x: float, y: float, w: float, align: string, size: float}>
      */
-    public static function layoutForUser(int $userId): array
+    public static function globalLayout(): array
     {
-        $saved = Database::value('SELECT contract_layout_json FROM users WHERE id = ?', [$userId]);
-        if (is_string($saved) && trim($saved) !== '') {
-            $decoded = json_decode($saved, true);
-            if (is_array($decoded)) {
-                return self::normalizeLayout($decoded);
-            }
-        }
-
-        $previous = Database::fetch(
-            'SELECT layout_json FROM contracts WHERE created_by = ? ORDER BY id DESC LIMIT 1',
-            [$userId]
-        );
-        if ($previous !== null) {
-            $layout = self::normalizeLayout(json_decode((string) ($previous['layout_json'] ?? ''), true));
-            self::rememberLayout($userId, $layout);
-
-            return $layout;
-        }
-
-        $admin = Database::fetch(
-            "SELECT u.contract_layout_json
-             FROM users u
-             INNER JOIN roles r ON r.id = u.role_id
-             WHERE r.slug = 'administrator' AND u.contract_layout_json IS NOT NULL
-             ORDER BY u.id ASC
-             LIMIT 1"
-        );
-        if ($admin !== null) {
-            $decoded = json_decode((string) $admin['contract_layout_json'], true);
+        $file = BASE_PATH . '/storage/contract-layout.json';
+        if (is_file($file)) {
+            $decoded = json_decode((string) file_get_contents($file), true);
             if (is_array($decoded)) {
                 return self::normalizeLayout($decoded);
             }
@@ -683,41 +655,31 @@ final class Contract
     }
 
     /**
-     * Store a field layout as the user's default for new contracts.
+     * Store the global positions used by every contract printout.
      *
      * @param array<string, array{x: float, y: float, w: float, align: string, size: float}> $layout
      */
-    public static function rememberLayout(int $userId, array $layout): void
+    public static function saveGlobalLayout(array $layout): void
     {
-        Database::update('users', [
-            'contract_layout_json' => json_encode(
-                self::normalizeLayout($layout),
-                JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES
-            ),
-            'updated_at' => now(),
-        ], 'id = ?', [$userId]);
+        $file = BASE_PATH . '/storage/contract-layout.json';
+        $json = json_encode(
+            self::normalizeLayout($layout),
+            JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT
+        );
+        if (file_put_contents($file, $json) === false) {
+            throw new \RuntimeException('The contract layout file is not writable.');
+        }
     }
 
     /**
+     * Positions used to render a contract. Every user prints the same global
+     * position; the parameter is kept for callers that pass a contract row.
+     *
      * @return array<string, array{x: float, y: float, w: float, align: string, size: float}>
      */
-    public static function layout(array $contract, bool $normalize = true): array
+    public static function layout(array $contract = [], bool $normalize = true): array
     {
-        $stored = json_decode((string) ($contract['layout_json'] ?? 'null'), true);
-        $layout = [];
-        foreach (self::FIELDS as $key => $field) {
-            $saved = is_array($stored) && isset($stored[$key]) && is_array($stored[$key]) ? $stored[$key] : [];
-            $layout[$key] = [
-                'x' => $normalize ? self::clamp(isset($saved['x']) ? (float) $saved['x'] : $field['x'], 0, 96) : (float) ($saved['x'] ?? $field['x']),
-                'y' => $normalize ? self::clamp(isset($saved['y']) ? (float) $saved['y'] : $field['y'], 0, 98) : (float) ($saved['y'] ?? $field['y']),
-                'w' => $normalize ? self::clamp(isset($saved['w']) ? (float) $saved['w'] : $field['w'], 5, 96) : (float) ($saved['w'] ?? $field['w']),
-                'align' => in_array($key, self::NUMERIC_FIELDS, true)
-                    ? 'right'
-                    : (in_array(($saved['align'] ?? $field['align']), ['left', 'center', 'right'], true) ? ($saved['align'] ?? $field['align']) : $field['align']),
-                'size' => $normalize ? self::clamp(isset($saved['size']) ? (float) $saved['size'] : $field['size'], 5, 24) : (float) ($saved['size'] ?? $field['size']),
-            ];
-        }
-        return $layout;
+        return self::globalLayout();
     }
 
     /**

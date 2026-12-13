@@ -8,10 +8,11 @@ declare(strict_types=1);
 /** @var string $background */
 /** @var bool $isCancelled */
 /** @var bool $viewMode */
+/** @var bool $canManage */
 
 $data = $contractData;
 $sheetLayout = $contractLayout;
-$editable = !$isCancelled && !$viewMode;
+$editable = !$isCancelled && !$viewMode && $canManage;
 $backgroundUrl = $background !== '' ? url('contract-background.php?id=' . (int) $contract['id']) : '';
 $initialZoom = 1.0;
 ?>

@@ -6,6 +6,8 @@ declare(strict_types=1);
 /** @var string $title */
 /** @var array<string, mixed> $contract */
 /** @var bool $showBackground */
+/** @var float $offsetX */
+/** @var float $offsetY */
 ?>
 <!doctype html>
 <html lang="en">
@@ -25,6 +27,17 @@ declare(strict_types=1);
         <span class="print-toolbar__hint"><?= $showBackground ? 'Background preview' : 'Values-only preview for pre-printed forms' ?></span>
     </div>
     <div class="print-toolbar__actions">
+        <form method="post" class="print-offset-form"
+              action="<?= e(url('contract-print.php?id=' . (int) $contract['id'] . ($showBackground ? '&bg=1' : ''))) ?>">
+            <?= csrf_field() ?>
+            <input type="hidden" name="action" value="save_offset">
+            <span class="print-offset-form__hint" title="Negative X moves the printout left, positive Y moves it down">Print offset (mm)</span>
+            <label>X <input name="offset_x_mm" type="number" step="0.5" min="-50" max="50"
+                             value="<?= e(number_format($offsetX, 2, '.', '')) ?>" aria-label="X offset in millimetres"></label>
+            <label>Y <input name="offset_y_mm" type="number" step="0.5" min="-50" max="50"
+                             value="<?= e(number_format($offsetY, 2, '.', '')) ?>" aria-label="Y offset in millimetres"></label>
+            <button type="submit" class="btn btn--ghost btn--sm">Apply</button>
+        </form>
         <a class="btn btn--ghost btn--sm" href="<?= e(url('contract-print.php?id=' . (int) $contract['id'])) ?>">Values only</a>
         <a class="btn btn--ghost btn--sm" href="<?= e(url('contract-print.php?id=' . (int) $contract['id'] . '&bg=1')) ?>">With background</a>
         <button type="button" class="btn btn--primary btn--sm" onclick="window.print()"><?= icon('download', 16) ?><span>Print</span></button>

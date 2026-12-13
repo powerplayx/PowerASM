@@ -31,6 +31,8 @@ CREATE TABLE IF NOT EXISTS users (
     department VARCHAR(120) NULL,
     password_hash VARCHAR(255) NOT NULL,
     contract_layout_json LONGTEXT NULL,
+    print_offset_x_mm DECIMAL(6,2) NOT NULL DEFAULT 0,
+    print_offset_y_mm DECIMAL(6,2) NOT NULL DEFAULT 0,
     is_active TINYINT(1) NOT NULL DEFAULT 1,
     last_login_at DATETIME NULL,
     last_login_ip VARCHAR(45) NULL,

@@ -123,6 +123,15 @@ if (!in_array('contract_layout_json', $userColumns, true)) {
     $pdo->exec('ALTER TABLE users ADD COLUMN contract_layout_json LONGTEXT NULL AFTER password_hash');
     echo "  Added the per-user contract layout column.\n";
 }
+if (!in_array('print_offset_x_mm', $userColumns, true)) {
+    $pdo->exec('ALTER TABLE users ADD COLUMN print_offset_x_mm DECIMAL(6,2) NOT NULL DEFAULT 0 AFTER contract_layout_json');
+}
+if (!in_array('print_offset_y_mm', $userColumns, true)) {
+    $pdo->exec('ALTER TABLE users ADD COLUMN print_offset_y_mm DECIMAL(6,2) NOT NULL DEFAULT 0 AFTER print_offset_x_mm');
+}
+if (!in_array('print_offset_x_mm', $userColumns, true)) {
+    echo "  Added the per-user print offset columns.\n";
+}
 
 // Contracts gained an area-type based price calculation.
 $contractColumns = array_map(
