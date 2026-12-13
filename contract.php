@@ -23,6 +23,7 @@ if ($contract === null) {
 }
 
 $errors = [];
+$canManageBackground = can('settings.manage');
 
 if (is_post()) {
     csrf_verify();
@@ -147,7 +148,9 @@ if (is_post()) {
     $backgroundPath = $contract['background_path'] !== null ? (string) $contract['background_path'] : null;
     $upload = $_FILES['background'] ?? null;
     if (is_array($upload) && (int) ($upload['error'] ?? UPLOAD_ERR_NO_FILE) !== UPLOAD_ERR_NO_FILE) {
-        if ((int) $upload['error'] !== UPLOAD_ERR_OK) {
+        if (!$canManageBackground) {
+            $errors['background'] = 'Only an administrator can replace the contract background.';
+        } elseif ((int) $upload['error'] !== UPLOAD_ERR_OK) {
             $errors['background'] = 'The background image could not be uploaded.';
         } elseif ((int) $upload['size'] > 8 * 1024 * 1024) {
             $errors['background'] = 'The background image must be 8 MB or smaller.';
@@ -256,5 +259,6 @@ if (!is_file(Contract::backgroundDirectory() . '/' . basename($background))) {
     'background' => $background,
     'errors' => $errors,
     'canCancel' => can('contracts.cancel'),
+    'canManageBackground' => $canManageBackground,
     'isCancelled' => (string) $contract['status'] === 'cancelled',
 ]);

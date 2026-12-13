@@ -12,6 +12,7 @@ declare(strict_types=1);
 /** @var array<string, mixed> $contractPricing */
 /** @var array<string, string> $errors */
 /** @var bool $canCancel */
+/** @var bool $canManageBackground */
 /** @var bool $isCancelled */
 
 $headActions = '<a class="btn btn--ghost" href="' . e(url('contracts.php')) . '">'
@@ -138,8 +139,12 @@ $editable = !$isCancelled;
                     </div>
                     <div class="field">
                         <label for="contract-background">Pre-printed form background</label>
-                        <input id="contract-background" name="background" type="file" accept="image/jpeg,image/png,image/webp" <?= $isCancelled ? 'disabled' : '' ?>>
-                        <p class="field__hint">JPG, PNG or WebP, max 8 MB. The current background remains if no file is chosen.</p>
+                        <?php if ($canManageBackground): ?>
+                            <input id="contract-background" name="background" type="file" accept="image/jpeg,image/png,image/webp" <?= $isCancelled ? 'disabled' : '' ?>>
+                            <p class="field__hint">JPG, PNG or WebP, max 8 MB. The current background remains if no file is chosen.</p>
+                        <?php else: ?>
+                            <p class="field__hint">Only an administrator can replace the contract background.</p>
+                        <?php endif; ?>
                         <?php if (isset($errors['background'])): ?><p class="field__error"><?= e($errors['background']) ?></p><?php endif; ?>
                     </div>
                 </div>

@@ -55,7 +55,7 @@ Snapshot of the local working copy on **2026-12-08**:
 
 | Item | Value |
 | --- | --- |
-| Version | `0.5.16` (`config/config.php`) |
+| Version | `0.5.17` (`config/config.php`) |
 | Runtime | PHP 8.5.13, MariaDB 13.1.2 |
 | Database | `local_ASM` — 16 tables, schema in `database/schema.sql` |
 | End-to-end suite | 74 checks, 0 failures (verified against a clean install) |
@@ -373,8 +373,8 @@ selector to recalculate an existing contract, or **Manual amounts** to type the 
 by hand.
 
 Print **values only** when using pre-printed carbon forms, or **with background** when
-printing the scanned form on plain paper. Upload a blank contract scan if the default
-background does not match the current form; scans are kept under
+printing the scanned form on plain paper. **Only an administrator can replace the
+contract background** (the upload field is hidden for other roles); scans are kept under
 `storage/contracts/backgrounds/` and served by `contract-background.php`.
 
 Administrator, Manager and the **Contract** role can cancel a contract. Cancelled
@@ -790,4 +790,4 @@ The source is kept in a **private** GitHub repository (`PowerASM`, powerplayx@gm
 
 ---
 
-© 2026 Area Smart Reservation · PowerASM 0.5.16 · Built for the local `local_ASM` MariaDB instance.
+© 2026 Area Smart Reservation · PowerASM 0.5.17 · Built for the local `local_ASM` MariaDB instance.
