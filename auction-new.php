@@ -13,6 +13,11 @@ require_permission('reservations.create');
 
 $floorplan = Floorplan::current();
 $shapes = $floorplan !== null ? Floorplan::shapes((int) $floorplan['id']) : [];
+// Only unowned areas can be put up for auction.
+$shapes = array_values(array_filter(
+    $shapes,
+    static fn (array $shape): bool => (int) ($shape['customer_registration_id'] ?? 0) === 0
+));
 $errors = [];
 $form = [
     'name' => '',

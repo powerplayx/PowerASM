@@ -51,7 +51,7 @@ page_head('Create auction', 'Set up a lucky-draw round and choose every area tha
             <header class="card__head auction-areas-head">
                 <div>
                     <h2>Ready areas</h2>
-                    <p>Select one or more areas that can be won in this round.</p>
+                    <p>Select one or more unowned areas that can be won in this round.</p>
                 </div>
                 <?php if ($shapes !== []): ?>
                     <div class="auction-area-tools">
@@ -67,7 +67,7 @@ page_head('Create auction', 'Set up a lucky-draw round and choose every area tha
                 <?php if ($floorplan === null): ?>
                     <p class="auction-empty-note">Upload a floor plan before creating an auction round.</p>
                 <?php elseif ($shapes === []): ?>
-                    <p class="auction-empty-note">The current floor plan has no areas yet.</p>
+                    <p class="auction-empty-note">The current floor plan has no unowned areas available for auction.</p>
                 <?php else: ?>
                     <p class="field__hint auction-selected-count">
                         <strong data-area-selected-count><?= count($selectedIds) ?></strong> selected

@@ -23,6 +23,17 @@ if ($auction === null) {
 
 $floorplan = Floorplan::current();
 $shapes = $floorplan !== null ? Floorplan::shapes((int) $floorplan['id']) : [];
+// Ready areas are unowned areas, plus whatever this round already has selected
+// (so an area that gained an owner can still be removed).
+$attachedShapeIds = array_map(
+    static fn (array $area): int => (int) ($area['shape_id'] ?? 0),
+    Auction::areas($id)
+);
+$shapes = array_values(array_filter(
+    $shapes,
+    static fn (array $shape): bool => (int) ($shape['customer_registration_id'] ?? 0) === 0
+        || in_array((int) $shape['id'], $attachedShapeIds, true)
+));
 $entryError = null;
 $entryAuctionNo = '';
 $winnerError = null;
