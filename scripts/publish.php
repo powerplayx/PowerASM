@@ -48,6 +48,7 @@ const EXCLUDED_PATHS = [
     '/storage/floorplans/',
     '/storage/contracts/',
     '/.git/',
+    '/.gh/',
     // Working files that can land in the project root but are not part of the app.
     '/*.xlsx',
     '/*.xls',
